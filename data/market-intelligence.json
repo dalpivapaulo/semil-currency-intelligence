@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:47:07.053534+00:00",
+  "generated_at": "2026-12-04T10:49:56.532019+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 0.0,
   "market_move": {
@@ -11,21 +11,20 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 19 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Fed / juros dos EUA, Dólar global / DXY, Dados econômicos dos EUA.",
+    "summary": "A leitura reuniu 29 evidência(s) em 18 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Fed / juros dos EUA, Dólar global / DXY, Dados econômicos dos EUA.",
     "today_summary": "USD/BRL no último pregão: +0,27%; momento em 5 pregões: -2,40%. Pressões de alta: Treasuries, Fed / juros dos EUA, Dólar global / DXY.",
     "factors": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 6.71,
-        "evidence_count": 17,
+        "score": 7.29,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "FXEmpire",
           "Investing.com",
           "Reuters",
-          "The Economic Times",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
@@ -43,8 +42,8 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 4.77,
-        "evidence_count": 15,
+        "score": 6.21,
+        "evidence_count": 16,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
@@ -70,15 +69,14 @@
       {
         "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 4.68,
-        "evidence_count": 16,
+        "score": 5.26,
+        "evidence_count": 15,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "FXEmpire",
           "Investing.com",
           "Reuters",
-          "The Economic Times",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
@@ -88,7 +86,7 @@
         "examples": [
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "AI stocks rebound, yields rise",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA | Finanças"
+          "Dólar global vai ao maior nível em dois anos com Fed e IA"
         ],
         "horizon": "10d"
       },
@@ -165,35 +163,20 @@
           "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros"
         ],
         "horizon": "90d"
-      },
-      {
-        "factor": "Commodities / petróleo",
-        "impact": "neutro",
-        "score": 0.0,
-        "evidence_count": 1,
-        "quantitative_count": 0,
-        "sources": [
-          "The Economic Times"
-        ],
-        "examples": [
-          "Yuan slips against dollar as US-China bond yield gap widens, hits 4-year high against currency basket"
-        ],
-        "horizon": "10d"
       }
     ],
     "future_drivers": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 6.71,
-        "evidence_count": 17,
+        "score": 7.29,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "FXEmpire",
           "Investing.com",
           "Reuters",
-          "The Economic Times",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
@@ -211,8 +194,8 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 4.77,
-        "evidence_count": 15,
+        "score": 6.21,
+        "evidence_count": 16,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
@@ -238,15 +221,14 @@
       {
         "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 4.68,
-        "evidence_count": 16,
+        "score": 5.26,
+        "evidence_count": 15,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "FXEmpire",
           "Investing.com",
           "Reuters",
-          "The Economic Times",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
@@ -256,7 +238,7 @@
         "examples": [
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "AI stocks rebound, yields rise",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA | Finanças"
+          "Dólar global vai ao maior nível em dois anos com Fed e IA"
         ],
         "horizon": "10d"
       },
@@ -310,8 +292,7 @@
       "The Star",
       "www.tmgm.com",
       "www.equiti.com",
-      "TradingPedia",
-      "The Economic Times"
+      "TradingPedia"
     ]
   },
   "future_outlook": {
@@ -321,15 +302,14 @@
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 6.71,
-        "evidence_count": 17,
+        "score": 7.29,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "FXEmpire",
           "Investing.com",
           "Reuters",
-          "The Economic Times",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
@@ -347,8 +327,8 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 4.77,
-        "evidence_count": 15,
+        "score": 6.21,
+        "evidence_count": 16,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
@@ -374,15 +354,14 @@
       {
         "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 4.68,
-        "evidence_count": 16,
+        "score": 5.26,
+        "evidence_count": 15,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "FXEmpire",
           "Investing.com",
           "Reuters",
-          "The Economic Times",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
@@ -392,7 +371,7 @@
         "examples": [
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "AI stocks rebound, yields rise",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA | Finanças"
+          "Dólar global vai ao maior nível em dois anos com Fed e IA"
         ],
         "horizon": "10d"
       },
@@ -427,7 +406,7 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 15,
-    "raw_news_results": 196,
+    "raw_news_results": 200,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
@@ -446,8 +425,7 @@
       "The Star",
       "www.tmgm.com",
       "www.equiti.com",
-      "TradingPedia",
-      "The Economic Times"
+      "TradingPedia"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -510,9 +488,6 @@
     },
     {
       "name": "TradingPedia"
-    },
-    {
-      "name": "The Economic Times"
     }
   ],
   "sources_checked": [
@@ -572,18 +547,15 @@
     },
     {
       "name": "TradingPedia"
-    },
-    {
-      "name": "The Economic Times"
     }
   ],
   "source_analysis": [
     {
       "source": "www.tmgm.com",
-      "count": 5,
+      "count": 4,
       "score": 0.0,
       "status": "material",
-      "summary": "5 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "4 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
       "source": "Reuters",
@@ -600,18 +572,25 @@
       "summary": "3 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
+      "source": "BigGo Finance",
+      "count": 3,
+      "score": 1.74,
+      "status": "material",
+      "summary": "3 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+    },
+    {
+      "source": "InfoMoney",
+      "count": 2,
+      "score": 0.86,
+      "status": "material",
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+    },
+    {
       "source": "Agência Brasil",
       "count": 2,
       "score": 0.0,
       "status": "material",
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: misto."
-    },
-    {
-      "source": "BigGo Finance",
-      "count": 2,
-      "score": 1.16,
-      "status": "material",
-      "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "WSJ",
@@ -622,13 +601,6 @@
     },
     {
       "source": "Valor Econômico",
-      "count": 1,
-      "score": 0.0,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
-    },
-    {
-      "source": "CNBC",
       "count": 1,
       "score": 0.0,
       "status": "material",
@@ -671,7 +643,7 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 18 fonte(s) aproveitada(s), 15/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 17 fonte(s) aproveitada(s), 15/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -738,10 +710,10 @@
       ]
     },
     {
-      "title": "Dólar global vai ao maior nível em dois anos com Fed e IA | Finanças",
+      "title": "Dólar global vai ao maior nível em dois anos com Fed e IA",
       "source": "Valor Econômico",
       "published": "04/12/2026 05:13",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUV3eXBNVkVnX3loT0stVGpuSm9RVkI3S04wTkFmR3VTSkNBbHYzS1hxSWk5T0cwYlpMZVdWa0VpZ3Q0ZVZYdDd1ZkRqWFUwek5UUEFYbnVCdzZicDZvZENpMmNVUTNQdHRpaU5fQnJac2JfeFNnVDZxNDRsZlRnR2RVc1FiV2RZS0FYeldya0h3RzFGVFJDMlNxR3FDOGJMSjJXRmxEWnVEVnRFZHJEWEdKV3VUdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUV3eXBNVkVnX3loT0stVGpuSm9RVkI3S04wTkFmR3VTSkNBbHYzS1hxSWk5T0cwYlpMZVdWa0VpZ3Q0ZVZYdDd1ZkRqWFUwek5UUEFYbnVCdzZicDZvZENpMmNVUTNQdHRpaU5fQnJac2JfeFNnVDZxNDRsZlRnR2RVc1FiV2RZS0FYeldya0h3RzFGVFJDMlNxR3FDOGJMSjJXRmxEWnVEVnRFZHJEWEdKV3VUd9IBxAFBVV95cUxQTjlLeDF3MnNncUozVjdOcGRFQTlyVlNlNmI1V09Ec0twMzdZeHc2MVBqaUx5eUxIOW9zMUp2WWM3MnE4RGp6bUc1eEF3NC1MaHdXdHRfMGttMWdmcFFSd3BETHE2NGE2M2ZlclhXYTVES3ZfT3U3UjM4Y3ZoMkwxNHRLODNES1pPZ0gxVVJOUmY2aGVYU1MwQ2JfR3pNNVpGeEtIOUxzcVZwOG12Rnp2Vkc2Q2hIMUd6NllaRjFFclNMNHBs?oc=5",
       "relevance": "alta",
       "credibility": 0.92,
       "impact": "neutro",
@@ -829,6 +801,20 @@
       ]
     },
     {
+      "title": "Ibovespa repete pregão da véspera e perde mais de 1%; dólar sobe a R$ 5,68",
+      "source": "InfoMoney",
+      "published": "03/12/2026 18:25",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGhMLTY2emdZRWxaemdPcGNOdW9ZS1dVNEo4bGRFUnA4UVN6a3hVMERfVG5MQzdXWFFhbE5tdERkNjBvczJzeGFXdEwyX3FVVUpsZFBJWEh5aGp3a3N1eHdyenJnM0VKbUpJdVFybFdxODRHeFItR215VEVJcG9zMENLSEFaVHBCQk1IWVJ3SQ?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA"
+      ]
+    },
+    {
       "title": "Ibovespa perde mais 1%, com PIB mais fraco; dólar segue em R$ 5,587",
       "source": "InfoMoney",
       "published": "02/12/2026 18:28",
@@ -875,7 +861,7 @@
     {
       "title": "Bolsa pode ir a 300 mil pontos e dólar a R$ 4,50 com Trabuco, diz gestor",
       "source": "UOL Economia",
-      "published": "03/12/2026 10:30",
+      "published": "03/12/2026 05:30",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdnV4eTFKLTlWU1Q2VlgyZnNaUlNyOVdMeW9zNENFSlJQSmhQNTJ1WU13VF9BRmFkQ1ZPRGtKM3VpeGlBb1dqNEZsMmF0enFQbzVDdW9lejlOM3ZlM192dXpPNTcwRTRRcjVvSU9ka3RaYW1IdVEzemZHM1dxOGpoeG1ET21LYWxTeG9KX3dWZHhBeVJubHZnMVc1ZmdxNjJnbExxQVRJVjRaNHNNSjhiN2ZfekJicWMtS283TGNhZFN1NWFhcUMxbmh3?oc=5",
       "relevance": "alta",
       "credibility": 0.82,
@@ -949,6 +935,22 @@
       ]
     },
     {
+      "title": "Dollar-Yen Holds Firm in Upper 160s as Fed Rate Hike Bets, Bitcoin Plunge Pull in Opposite Directions",
+      "source": "BigGo Finance",
+      "published": "03/12/2026 18:25",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NZ3dHaWs5YzN1TXhRcmNOUE85M3pJZmtVMFB5NUhtZDVBMU5JWTV1Sy1OZkhZeWwxWlVSSmw3RjBlbDZZbV80UEhjYU5wcFFSaGgtLVNUbFdrZXA0eFRDN0FCMFJvR2tLbDBYN3oyMGRabWZidGc?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
       "source": "FXEmpire",
       "published": "02/12/2026 22:08",
@@ -997,42 +999,10 @@
       ]
     },
     {
-      "title": "Strong US JOLTS data lifts dollar; Eurozone inflation decelerates",
-      "source": "www.equiti.com",
-      "published": "02/12/2026 05:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkNVbVhZZFZ6MFNCMzNOZ19iNk1LNVd5SWFIMzdSc0hjbm50Z04xdDlrbUR2eEFRRmtJanVwcU9ZcGpvZXViZ1ppeFpfXzNwOGpwb1VmSzVjZG1vN3V5YjQ3Q2N3bDlXN0xfZ3I3QXREQjlKTnZWNVdmeTJLZ3FaeXN2TDVPbklwNFY4QjhiQk93NkoxdC1XTVM0RzU2VEpyazlKNVZibkdOMWhrQ2VJZQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
       "title": "21-month highs: US Dollar Index (DXY) reaches new peaks ahead of ADP jobs data",
       "source": "www.tmgm.com",
       "published": "02/12/2026 09:04",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOXy1fR1h0THdUUDZaMGhzNEU0SU5zRE8tVEVjRGF6dU9LOVpfd2xVQ1RMRlk4bUVCVVBNX2JCLUR1aUVMRXVma2VZM1A1dDlPYjFhejhSVW82MHRoQ0ozdVJTUTVyVXpBRlF3VV9qM2doMnR4OElZTlVaR0RxZW5LMENzc25UczRLWGhxS3ZfelN4cDNLakZiTHh0Q19jQjMtd3ZCWmFQQ2NzSVF4Y2lnOUd3aE82OGdYZWdpYW1fNnJEazhkMmx5c1gydk5zOHFQSHBZSQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "Silver Nears $46 Despite Firm Dollar Ahead of US Jobs",
-      "source": "TradingPedia",
-      "published": "03/12/2026 04:54",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1FIWm00Rmh0c0xsQkpRSU51eVVlS0dMcG5VOVZuNldCZXZuT00wWEhMdG1fN1pPNHhRRV9pRjh3eWtsTU9GSEt0QnY4VTNULUtvOHNqcjNVWC1SYUpiMFRJNFo0TldOY0F4bmozVC03ZFNjaG5jSlM5Qkl3b2VnMjJQQXJzby0zYm9zZndGa29ZcEYyMFNBaw?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
