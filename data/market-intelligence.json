@@ -1,68 +1,41 @@
 {
-  "generated_at": "2026-12-04T10:49:56.532019+00:00",
+  "generated_at": "2026-12-04T20:58:06.886318+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
-  "score10": 0.0,
+  "score10": 5.0,
   "market_move": {
     "material": true,
-    "day_variation_pct": 0.2736442981828624,
-    "momentum_5_pct": -2.4039967969919696,
-    "momentum_10_pct": -3.505903411242306,
+    "day_variation_pct": 1.5499866226701187,
+    "momentum_5_pct": 2.713332130615176,
+    "momentum_10_pct": -3.319805056971592,
     "explanation_status": "material"
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 18 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Fed / juros dos EUA, Dólar global / DXY, Dados econômicos dos EUA.",
-    "today_summary": "USD/BRL no último pregão: +0,27%; momento em 5 pregões: -2,40%. Pressões de alta: Treasuries, Fed / juros dos EUA, Dólar global / DXY.",
+    "summary": "A leitura reuniu 29 evidência(s) em 17 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Dados econômicos dos EUA.",
+    "today_summary": "USD/BRL no último pregão: +1,55%; momento em 5 pregões: +2,71%. Pressões de alta: Treasuries, Dólar global / DXY, Fed / juros dos EUA.",
     "factors": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 7.29,
-        "evidence_count": 16,
+        "score": 5.26,
+        "evidence_count": 15,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
+          "CNN Brasil",
           "FXEmpire",
           "Investing.com",
           "Reuters",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
-          "WSJ",
           "www.equiti.com",
           "www.tmgm.com"
         ],
         "examples": [
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "AI stocks rebound, yields rise",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Fed / juros dos EUA",
-        "impact": "alta",
-        "score": 6.21,
-        "evidence_count": 16,
-        "quantitative_count": 1,
-        "sources": [
-          "BigGo Finance",
-          "CNBC",
-          "FXEmpire",
-          "Federal Reserve",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Reuters",
-          "The Star",
-          "Valor Econômico",
-          "WSJ",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
+          "Dólar global vai ao maior nível em dois anos com Fed e IA"
         ],
         "horizon": "10d"
       },
@@ -70,7 +43,7 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 5.26,
-        "evidence_count": 15,
+        "evidence_count": 14,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
@@ -91,62 +64,88 @@
         "horizon": "10d"
       },
       {
-        "factor": "Dados econômicos dos EUA",
+        "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 2.03,
-        "evidence_count": 12,
-        "quantitative_count": 0,
+        "score": 3.32,
+        "evidence_count": 11,
+        "quantitative_count": 1,
         "sources": [
-          "Agência Brasil",
-          "CNBC",
-          "Estadão",
-          "Folha de S.Paulo",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+          "BigGo Finance",
+          "CNN Brasil",
+          "FXEmpire",
+          "Federal Reserve",
+          "InfoMoney",
           "Reuters",
-          "TradingPedia",
-          "WSJ",
-          "www.equiti.com",
-          "www.tmgm.com"
+          "The Star",
+          "Valor Econômico"
         ],
         "examples": [
-          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-          "Gold gains as soft jobs data eases higher-for-longer rates outlook"
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
         ],
         "horizon": "10d"
       },
       {
-        "factor": "BCB / Selic / Copom",
-        "impact": "neutro",
-        "score": 0.0,
-        "evidence_count": 6,
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 1.85,
+        "evidence_count": 12,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "CNN Brasil",
+          "Estadão",
+          "Folha PE",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "TradingPedia",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros",
+          "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Brasil — fiscal",
+        "impact": "alta",
+        "score": 1.85,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Agência Brasil",
           "Estadão",
-          "Folha de S.Paulo",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
-          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros"
-        ],
-        "horizon": "90d"
-      },
-      {
-        "factor": "Brasil — fiscal",
-        "impact": "neutro",
-        "score": 0.0,
-        "evidence_count": 2,
-        "quantitative_count": 0,
-        "sources": [
-          "Agência Brasil",
+          "Folha PE",
           "Folha de S.Paulo"
         ],
         "examples": [
           "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
-          "Dívida Pública sobe 1,25% em outubro e chega a R$ 9,5 trilhões"
+          "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban",
+          "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "alta",
+        "score": 0.58,
+        "evidence_count": 7,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "Folha PE",
+          "Folha de S.Paulo",
+          "UOL Economia"
+        ],
+        "examples": [
+          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
+          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros"
         ],
         "horizon": "90d"
       },
@@ -169,52 +168,25 @@
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 7.29,
-        "evidence_count": 16,
+        "score": 5.26,
+        "evidence_count": 15,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
+          "CNN Brasil",
           "FXEmpire",
           "Investing.com",
           "Reuters",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
-          "WSJ",
           "www.equiti.com",
           "www.tmgm.com"
         ],
         "examples": [
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "AI stocks rebound, yields rise",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Fed / juros dos EUA",
-        "impact": "alta",
-        "score": 6.21,
-        "evidence_count": 16,
-        "quantitative_count": 1,
-        "sources": [
-          "BigGo Finance",
-          "CNBC",
-          "FXEmpire",
-          "Federal Reserve",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Reuters",
-          "The Star",
-          "Valor Econômico",
-          "WSJ",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
+          "Dólar global vai ao maior nível em dois anos com Fed e IA"
         ],
         "horizon": "10d"
       },
@@ -222,7 +194,7 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 5.26,
-        "evidence_count": 15,
+        "evidence_count": 14,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
@@ -243,52 +215,112 @@
         "horizon": "10d"
       },
       {
+        "factor": "Fed / juros dos EUA",
+        "impact": "alta",
+        "score": 3.32,
+        "evidence_count": 11,
+        "quantitative_count": 1,
+        "sources": [
+          "BigGo Finance",
+          "CNN Brasil",
+          "FXEmpire",
+          "Federal Reserve",
+          "InfoMoney",
+          "Reuters",
+          "The Star",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 2.03,
+        "score": 1.85,
         "evidence_count": 12,
         "quantitative_count": 0,
         "sources": [
           "Agência Brasil",
-          "CNBC",
+          "CNN Brasil",
           "Estadão",
+          "Folha PE",
           "Folha de S.Paulo",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Reuters",
+          "InfoMoney",
           "TradingPedia",
-          "WSJ",
           "www.equiti.com",
           "www.tmgm.com"
         ],
         "examples": [
-          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-          "Gold gains as soft jobs data eases higher-for-longer rates outlook"
+          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros",
+          "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "Brasil — fiscal",
+        "impact": "alta",
+        "score": 1.85,
+        "evidence_count": 5,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "Folha PE",
+          "Folha de S.Paulo"
+        ],
+        "examples": [
+          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
+          "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban",
+          "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "alta",
+        "score": 0.58,
+        "evidence_count": 7,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "Folha PE",
+          "Folha de S.Paulo",
+          "UOL Economia"
+        ],
+        "examples": [
+          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
+          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros"
+        ],
+        "horizon": "90d"
       }
     ]
   },
   "outlook10": {
-    "bias": "NEUTRO — FORÇAS EQUILIBRADAS",
-    "confidence": 75,
-    "summary": "Score técnico consolidado: +0.0. PTAX: último pregão +0,27%; 5 pregões -2,40%; 10 pregões -3,51%. USD/BRL no último pregão: +0,27%; momento em 5 pregões: -2,40%. Pressões de alta: Treasuries, Fed / juros dos EUA, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Fed / juros dos EUA, Dólar global / DXY, Dados econômicos dos EUA.",
+    "bias": "ALTA MODERADA",
+    "confidence": 82,
+    "summary": "Score técnico consolidado: +5.0. PTAX: último pregão +1,55%; 5 pregões +2,71%; 10 pregões -3,32%. USD/BRL no último pregão: +1,55%; momento em 5 pregões: +2,71%. Pressões de alta: Treasuries, Dólar global / DXY, Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Dados econômicos dos EUA.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
       "Reuters",
-      "WSJ",
       "Valor Econômico",
-      "CNBC",
-      "Estadão",
       "Folha de S.Paulo",
+      "Estadão",
+      "CNN Brasil",
       "InfoMoney",
       "Agência Brasil",
       "UOL Economia",
       "Investing.com",
-      "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "BigGo Finance",
       "FXEmpire",
+      "Folha PE",
       "The Star",
       "www.tmgm.com",
       "www.equiti.com",
@@ -297,57 +329,30 @@
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Fed / juros dos EUA, Dólar global / DXY, Dados econômicos dos EUA.",
+    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Dados econômicos dos EUA.",
     "drivers": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 7.29,
-        "evidence_count": 16,
+        "score": 5.26,
+        "evidence_count": 15,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
+          "CNN Brasil",
           "FXEmpire",
           "Investing.com",
           "Reuters",
           "The Star",
           "TradingPedia",
           "Valor Econômico",
-          "WSJ",
           "www.equiti.com",
           "www.tmgm.com"
         ],
         "examples": [
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "AI stocks rebound, yields rise",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Fed / juros dos EUA",
-        "impact": "alta",
-        "score": 6.21,
-        "evidence_count": 16,
-        "quantitative_count": 1,
-        "sources": [
-          "BigGo Finance",
-          "CNBC",
-          "FXEmpire",
-          "Federal Reserve",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Reuters",
-          "The Star",
-          "Valor Econômico",
-          "WSJ",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data"
+          "Dólar global vai ao maior nível em dois anos com Fed e IA"
         ],
         "horizon": "10d"
       },
@@ -355,7 +360,7 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 5.26,
-        "evidence_count": 15,
+        "evidence_count": 14,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
@@ -376,52 +381,112 @@
         "horizon": "10d"
       },
       {
+        "factor": "Fed / juros dos EUA",
+        "impact": "alta",
+        "score": 3.32,
+        "evidence_count": 11,
+        "quantitative_count": 1,
+        "sources": [
+          "BigGo Finance",
+          "CNN Brasil",
+          "FXEmpire",
+          "Federal Reserve",
+          "InfoMoney",
+          "Reuters",
+          "The Star",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 2.03,
+        "score": 1.85,
         "evidence_count": 12,
         "quantitative_count": 0,
         "sources": [
           "Agência Brasil",
-          "CNBC",
+          "CNN Brasil",
           "Estadão",
+          "Folha PE",
           "Folha de S.Paulo",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Reuters",
+          "InfoMoney",
           "TradingPedia",
-          "WSJ",
           "www.equiti.com",
           "www.tmgm.com"
         ],
         "examples": [
-          "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-          "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-          "Gold gains as soft jobs data eases higher-for-longer rates outlook"
+          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros",
+          "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "Brasil — fiscal",
+        "impact": "alta",
+        "score": 1.85,
+        "evidence_count": 5,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "Folha PE",
+          "Folha de S.Paulo"
+        ],
+        "examples": [
+          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
+          "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban",
+          "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "alta",
+        "score": 0.58,
+        "evidence_count": 7,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "Folha PE",
+          "Folha de S.Paulo",
+          "UOL Economia"
+        ],
+        "examples": [
+          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
+          "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+          "Lula despeja R$ 240 bi em créditos por reeleição, limita BC contra inflação e dificulta queda de juros"
+        ],
+        "horizon": "90d"
       }
     ],
-    "confidence": 75
+    "confidence": 82
   },
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 15,
-    "raw_news_results": 200,
+    "raw_news_results": 228,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
-      "WSJ",
       "Valor Econômico",
-      "CNBC",
-      "Estadão",
       "Folha de S.Paulo",
+      "Estadão",
+      "CNN Brasil",
       "InfoMoney",
       "Agência Brasil",
       "UOL Economia",
       "Investing.com",
-      "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "BigGo Finance",
       "FXEmpire",
+      "Folha PE",
       "The Star",
       "www.tmgm.com",
       "www.equiti.com",
@@ -442,19 +507,16 @@
       "name": "Reuters"
     },
     {
-      "name": "WSJ"
-    },
-    {
       "name": "Valor Econômico"
     },
     {
-      "name": "CNBC"
+      "name": "Folha de S.Paulo"
     },
     {
       "name": "Estadão"
     },
     {
-      "name": "Folha de S.Paulo"
+      "name": "CNN Brasil"
     },
     {
       "name": "InfoMoney"
@@ -469,13 +531,13 @@
       "name": "Investing.com"
     },
     {
-      "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-    },
-    {
       "name": "BigGo Finance"
     },
     {
       "name": "FXEmpire"
+    },
+    {
+      "name": "Folha PE"
     },
     {
       "name": "The Star"
@@ -501,19 +563,16 @@
       "name": "Reuters"
     },
     {
-      "name": "WSJ"
-    },
-    {
       "name": "Valor Econômico"
     },
     {
-      "name": "CNBC"
+      "name": "Folha de S.Paulo"
     },
     {
       "name": "Estadão"
     },
     {
-      "name": "Folha de S.Paulo"
+      "name": "CNN Brasil"
     },
     {
       "name": "InfoMoney"
@@ -528,13 +587,13 @@
       "name": "Investing.com"
     },
     {
-      "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-    },
-    {
       "name": "BigGo Finance"
     },
     {
       "name": "FXEmpire"
+    },
+    {
+      "name": "Folha PE"
     },
     {
       "name": "The Star"
@@ -551,21 +610,21 @@
   ],
   "source_analysis": [
     {
-      "source": "www.tmgm.com",
-      "count": 4,
+      "source": "Folha de S.Paulo",
+      "count": 3,
       "score": 0.0,
       "status": "material",
-      "summary": "4 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "3 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Reuters",
+      "source": "Estadão",
       "count": 3,
-      "score": 2.94,
+      "score": 1.27,
       "status": "material",
       "summary": "3 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Folha de S.Paulo",
+      "source": "InfoMoney",
       "count": 3,
       "score": 0.0,
       "status": "material",
@@ -579,9 +638,16 @@
       "summary": "3 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "InfoMoney",
+      "source": "www.tmgm.com",
+      "count": 3,
+      "score": 0.0,
+      "status": "material",
+      "summary": "3 evidência(s) aproveitada(s); impacto predominante: misto."
+    },
+    {
+      "source": "Reuters",
       "count": 2,
-      "score": 0.86,
+      "score": 2.94,
       "status": "material",
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
@@ -591,13 +657,6 @@
       "score": 0.0,
       "status": "material",
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: misto."
-    },
-    {
-      "source": "WSJ",
-      "count": 1,
-      "score": 2.03,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Valor Econômico",
@@ -632,8 +691,8 @@
   "signals": [
     {
       "name": "Momento da PTAX",
-      "score": -4,
-      "detail": "5 pregões -2,40%; 10 pregões -3,51%; último pregão +0,27%."
+      "score": 1,
+      "detail": "5 pregões +2,71%; 10 pregões -3,32%; último pregão +1,55%."
     },
     {
       "name": "Sinalização do Federal Reserve",
@@ -643,7 +702,7 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 17 fonte(s) aproveitada(s), 15/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 16 fonte(s) aproveitada(s), 15/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -679,37 +738,6 @@
       ]
     },
     {
-      "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-      "source": "Reuters",
-      "published": "01/12/2026 09:22",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5",
-      "relevance": "média",
-      "credibility": 0.98,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-      "source": "WSJ",
-      "published": "01/12/2026 17:03",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5",
-      "relevance": "média",
-      "credibility": 0.94,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
       "title": "Dólar global vai ao maior nível em dois anos com Fed e IA",
       "source": "Valor Econômico",
       "published": "04/12/2026 05:13",
@@ -723,36 +751,6 @@
         "Dólar global / DXY",
         "Fed / juros dos EUA",
         "Treasuries"
-      ]
-    },
-    {
-      "title": "Gold gains as soft jobs data eases higher-for-longer rates outlook",
-      "source": "CNBC",
-      "published": "02/12/2026 01:39",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRDJVWkp1YWRfdk1FSVh0TFJRRzM3ZE1KblRsY0xiQk9LbUVCdEpHUTI2dnZfV3VOdjU5S3JlY2hqUENCWW9PVGdNUnlzT0ZRTC12azNSQnFKcnlqdlBtSDFmMUpNUXhLWU5rVnNZajJuWXdYMDNnS0wtZzPSAYIBQVVfeXFMT0ZmanJnNlczZnZOcWpGVmJiTWN1b0hrb0gyenNZRGo0Y1dpS0I0dVIyYlFKbjdMSmdaNlMtd2NJLXRLRTRHYXhFNkdJb1JkUVFqRS1IVWpMMHQ4cFE0V0ltSDJVVHR3NjZ6cE10ak15MmMwall0UFgyMlBTdXBObEpJdw?oc=5",
-      "relevance": "média",
-      "credibility": 0.9,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
-      "source": "Estadão",
-      "published": "30/11/2026 09:24",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnFwNEpKWHoxYk9CRmlzd3ZaQlVKMkRIWHNZb2RwLXd5clhISlNRMjJTd05RMk5GNXZSb3hyczlOTlMyX080MkpEQW04QWpZVkJDd3NqUEFGM3M1UGZxOGNSZFlDQlJFUWRtZ3lfRUpxTTFVdnEwR2s0NlUwVGZza1k1N000ZTVncUs2Y1IwdEZHeExrZ0Q2YTk1YUcwWFprZ2E1VS130gGrAUFVX3lxTE5hak9Cb0NxQUpaQ3I3R0NweWc4SzJyaHBwRXJNZ2lsWnpTY25lMEl5bDBLbVkzeWg4cmpYX0pXNGxpOUV3Tnk4TDYySDhsRGFqNG1MSXRiSzBsTDdhSktNem9LdFc4VHVxZTNWRVdKM2hOX0RnVzZUQk9FNWJ0SlNWTk1nczlQWDdET2NuM0Z3UTcxcEV4MTA5bzc2THFFekQyZ2w2ZkVoLTRYRQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.88,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "Dados econômicos dos EUA",
-        "BCB / Selic / Copom"
       ]
     },
     {
@@ -771,17 +769,32 @@
       ]
     },
     {
-      "title": "Bolsa recua 2% com pressão de bancos e incertezas do governo Lula; dólar fecha em alta, a R$ 5,59",
-      "source": "Folha de S.Paulo",
-      "published": "01/12/2026 09:42",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFdrRlEzSTUyU040eGQ2QlBhMVI3MEt3V1dxR092Sm9yTE11RldWcUZtdk1zWVVOb1NxWmJXSjlNR0lxN19pU3JFSXVXSHlJVUV4RWhvTDh2bW00eGY3dTFiclBROHdPVjlpQmpiMTdWeE9adVowUUVNYk50RUNUVmJRWXFrcG5pTDdNelpUZ2JPS2NmRFFkZV8xTUUtdXlEVU9oTXZKakZkQ0RNal9MMkxYcmdnbWFDTmFPc0Q5NllNaUhmSEtoQ1pB?oc=5",
+      "title": "Mercado eleva projeção para o dólar no ano e espera inflação maior em 2027",
+      "source": "Estadão",
+      "published": "30/11/2026 09:24",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnFwNEpKWHoxYk9CRmlzd3ZaQlVKMkRIWHNZb2RwLXd5clhISlNRMjJTd05RMk5GNXZSb3hyczlOTlMyX080MkpEQW04QWpZVkJDd3NqUEFGM3M1UGZxOGNSZFlDQlJFUWRtZ3lfRUpxTTFVdnEwR2s0NlUwVGZza1k1N000ZTVncUs2Y1IwdEZHeExrZ0Q2YTk1YUcwWFprZ2E1VS130gGrAUFVX3lxTE5hak9Cb0NxQUpaQ3I3R0NweWc4SzJyaHBwRXJNZ2lsWnpTY25lMEl5bDBLbVkzeWg4cmpYX0pXNGxpOUV3Tnk4TDYySDhsRGFqNG1MSXRiSzBsTDdhSktNem9LdFc4VHVxZTNWRVdKM2hOX0RnVzZUQk9FNWJ0SlNWTk1nczlQWDdET2NuM0Z3UTcxcEV4MTA5bzc2THFFekQyZ2w2ZkVoLTRYRQ?oc=5",
       "relevance": "alta",
       "credibility": 0.88,
       "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
       "factors": [
-        "Fed / juros dos EUA"
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban",
+      "source": "Estadão",
+      "published": "01/12/2026 18:25",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzNvMHAtbGRkWWJVWmg1U0FwT2cyY1p0eHdmSDNqZEVnWFJuWEd1YUlGbGExem5MQ0dSWTRJU2ZhbGEtbEUxOGJlTE5VVW1RWTNxYzVhaDVOZnUzaDA4SHZZS2dfTEFhRmV6TWFyYllFNGQybmpKWDRoLTFPU1ZieW92RjR6ajdOWFFfT2RTRlg4UHhqWXBZblpFdlJmcXotdFdPUVVvSmViZW1vTEJPTmJQTnRXdklrT2ZmeUNjRXl1Qml4VTV0QWgwSjNpTGwtRzM4bVNpY21CVGlZVGfSAeMBQVVfeXFMTWkyVy1DSTJrLUNNdl9lcnNOUXhTNVprQVpacFVVWlVzRmlza094SEVVZUVoeTZEZjJCSjl6QnZEd1lBOG5pa3Yza3FTVWxvc2F0NjJvQWRyWUFiYmJFSmhFMUlKeVRYV2VSUlYxU0VLT19JVUl2eXN0NmJlaXpOdnZvd1NRSURQSkU1TmhCamVlSTlhZVQ5WjNmZEhRU05DRUxRdlVvclNrS085d3RWRUpGOWhKSEt2Sm1zb2dRQ2pIam1xaTI5RVN2VnA3dDJkQnVPSm50MTBlOW12VUxUZ2xKVkU?oc=5",
+      "relevance": "alta",
+      "credibility": 0.88,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "Brasil — fiscal",
+      "factors": [
+        "Brasil — fiscal"
       ]
     },
     {
@@ -801,17 +814,46 @@
       ]
     },
     {
-      "title": "Ibovespa repete pregão da véspera e perde mais de 1%; dólar sobe a R$ 5,68",
-      "source": "InfoMoney",
-      "published": "03/12/2026 18:25",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGhMLTY2emdZRWxaemdPcGNOdW9ZS1dVNEo4bGRFUnA4UVN6a3hVMERfVG5MQzdXWFFhbE5tdERkNjBvczJzeGFXdEwyX3FVVUpsZFBJWEh5aGp3a3N1eHdyenJnM0VKbUpJdVFybFdxODRHeFItR215VEVJcG9zMENLSEFaVHBCQk1IWVJ3SQ?oc=5",
+      "title": "Ibovespa reduz alta com receio fiscal e piora em NY, enquanto payroll fica em segundo plano",
+      "source": "Estadão",
+      "published": "04/12/2026 14:45",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5",
+      "relevance": "média",
+      "credibility": 0.88,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Dados econômicos dos EUA",
+      "factors": [
+        "Dados econômicos dos EUA",
+        "Brasil — fiscal"
+      ]
+    },
+    {
+      "title": "Dólar fecha semana a R$ 5,70 após dados de emprego nos EUA; Bolsa oscila",
+      "source": "Folha de S.Paulo",
+      "published": "04/12/2026 09:52",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVXVhOUJQY29JRkxsWm9JMXVoRXFWZFpUODQwUVBURkFYSjQwWjd4RW52aE5jQjVhRVBuT2U5YnNtY1d6T3liUWVsbWNUc2lQVFZwS2xnV3h3Z3VjSEVBaUxQd3hoX1VITmNBRzFQNmtrNllTUmlBblppV3UwUHdjLTk3bXJhcEpWVXZJMzdLV3I3QnBEV0Yzd0dtYUk1M0ZRbmx4X1hnSGV0TndCbWdtdWRYT01tajVmdmtRWjlJbENxYjB2V1oyRTE5TDk5NWJHRlE?oc=5",
+      "relevance": "média",
+      "credibility": 0.88,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dados econômicos dos EUA",
+      "factors": []
+    },
+    {
+      "title": "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
+      "source": "CNN Brasil",
+      "published": "04/12/2026 16:51",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV19WRnB3M0hRR3hPZGVmdzNQQXdVNnh1OTRDOUZIMVdCeG5mSlZBbVd0SDFFWTRqaTJlZVY3MzFFRFVRQnZLX0hqaVNUbGJXeDRHZEY5ZEp1NkxMUEZBOXdHSjdzUlhEVExYR09UWlptcnNxbXo3QWxodEJKMl9TZDNfTk10c3RCeDFONEJvZEx0MTNwQ040ZGtSRUtSYm1vOUNwZTNTSjEzaW16eUVwbjk5QV95TER2ZHIzSXladk1Oc2tKWEN2VmZ0Xzk?oc=5",
       "relevance": "alta",
       "credibility": 0.86,
-      "impact": "alta",
+      "impact": "neutro",
       "horizon": "10d",
       "theme": "Fed / juros dos EUA",
       "factors": [
-        "Fed / juros dos EUA"
+        "Fed / juros dos EUA",
+        "Treasuries",
+        "Dados econômicos dos EUA"
       ]
     },
     {
@@ -827,6 +869,33 @@
       "factors": [
         "Fed / juros dos EUA"
       ]
+    },
+    {
+      "title": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
+      "source": "InfoMoney",
+      "published": "04/12/2026 13:49",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUk4tNFlXNGVvdEdNcUliMXdKTlNZV01sWnFkb1oyZlhmX0ZPTmRtMmhoZHNsbV8ySjZvQmtoQ3FjdGxlaVQ0RDV5YS1zeTgxSkdfRGxveFZ6T3NzRTZfeDVZaFg0TXdFWEI3SWpjWEU2SHFvcDdDNzZ2MW4xOEFxWdIBhgFBVV95cUxQZlhCeHdScnJ2NmFGbG5OOHZsZ09VTGhlazgxSElLMDdkLUhidTlYZ3pRX1BTNjVjMW1JandQV0FFX0lEZzc4MVB0Q0xYR2FnTmtZT2lydUhvQllFVV80Zm5uM0xoVTVMa2ZrOUZSNkliZVZteElnQnViUVhOek0wUXRJdmVuUQ?oc=5",
+      "relevance": "média",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
+        "Dados econômicos dos EUA"
+      ]
+    },
+    {
+      "title": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+      "source": "InfoMoney",
+      "published": "04/12/2026 13:50",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5",
+      "relevance": "média",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dados econômicos dos EUA",
+      "factors": []
     },
     {
       "title": "Mercado eleva projeções de inflação e dólar para 2026",
@@ -888,21 +957,6 @@
       ]
     },
     {
-      "title": "Dólar atinge máxima de 20 meses com payroll e alta de juros no radar",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "published": "04/12/2026 02:10",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaW1VQmFwZ2Z0bEZxalpsTmNIRllfa1czSmw3YjZfcHN1cEVWaW9Yall0c2ZIS0ZJLVZhbWJCUXJqaE1TN0NZbURjM1BRNzFwd2tGb1ZlVU9BVUhTdHBVdlAxTm5ZSGczekxldnpqYzVkZ1NRZFc4cmlZalhRWHNfOVcycnJucG5OV2FqaU03ZGJvYmw4dmF4MTFLeGc0b0dWU3ZDNFIxZGE0cjNQNDQtWWo4NFdvZmg5WjJZ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.8,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dados econômicos dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
       "title": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161",
       "source": "BigGo Finance",
       "published": "04/12/2026 02:35",
@@ -935,6 +989,22 @@
       ]
     },
     {
+      "title": "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
+      "source": "FXEmpire",
+      "published": "02/12/2026 22:08",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVNVM20yYkdiR0pwLU04U0VtaGh1U18tQVpLcWZHTXlRM0F4R1E0MUxTdXlpRk13VWk0OVNYY2JPV2FmMUtVM1FaamtlMTZDQS10SDNzVG0wYU9UQndnV2hLZ0NlSzBlZ3VYVWNDSmdzYTdPQjE3TThCVnhWUzBkalB4UnR6a0ozNkJUbUtVX0xIbkM5WDFfQ2UydUJpX1o1OFh2My16QkdWRmlUV2g3bzZ2RTdOandYSzVFLS1nNnJtbS1LZ21uZmVYWEFlZzJkR2stQ3hNOHdRVkV4RmwxTnJGbUpheE0?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "Dollar-Yen Holds Firm in Upper 160s as Fed Rate Hike Bets, Bitcoin Plunge Pull in Opposite Directions",
       "source": "BigGo Finance",
       "published": "03/12/2026 18:25",
@@ -951,19 +1021,19 @@
       ]
     },
     {
-      "title": "U.S. Dollar Tests New Highs As Traders Bet On Hawkish Fed: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
-      "source": "FXEmpire",
-      "published": "02/12/2026 22:08",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLVNVM20yYkdiR0pwLU04U0VtaGh1U18tQVpLcWZHTXlRM0F4R1E0MUxTdXlpRk13VWk0OVNYY2JPV2FmMUtVM1FaamtlMTZDQS10SDNzVG0wYU9UQndnV2hLZ0NlSzBlZ3VYVWNDSmdzYTdPQjE3TThCVnhWUzBkalB4UnR6a0ozNkJUbUtVX0xIbkM5WDFfQ2UydUJpX1o1OFh2My16QkdWRmlUV2g3bzZ2RTdOandYSzVFLS1nNnJtbS1LZ21uZmVYWEFlZzJkR2stQ3hNOHdRVkV4RmwxTnJGbUpheE0?oc=5",
+      "title": "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+      "source": "Folha PE",
+      "published": "04/12/2026 09:56",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeEJ4azFNNm9LamJpNU5Vd2xkWk40MFY1aVJWanNmdXJEWndlSHpDaHdwRDFDNlBhXy1DY2lMdHB3NmhrQjZTTU5BN3BzOC1FXzRmMlRneTZYejhURGdZYkFoRElpMzU0VmNFUXpZekNuRVJmZTVteEwybWxkVkdJVGF2czkxaFFZanRlclRzQl93My01cE9MdWU0WmM5VFZwaFBoYTd0Sm84QdIBqgFBVV95cUxOeEJ4azFNNm9LamJpNU5Vd2xkWk40MFY1aVJWanNmdXJEWndlSHpDaHdwRDFDNlBhXy1DY2lMdHB3NmhrQjZTTU5BN3BzOC1FXzRmMlRneTZYejhURGdZYkFoRElpMzU0VmNFUXpZekNuRVJmZTVteEwybWxkVkdJVGF2czkxaFFZanRlclRzQl93My01cE9MdWU0WmM5VFZwaFBoYTd0Sm84QQ?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
       "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom",
+        "Brasil — fiscal"
       ]
     },
     {
@@ -987,22 +1057,6 @@
       "source": "www.tmgm.com",
       "published": "02/12/2026 08:44",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0FlcmpPbU5ucEhINzJ2THdfZkplY0hXbGxKbFZHVlFvZ3g3QlQteEtXYVN5NEZHRFZ5ZWxqRDJEcXgxb1lEWmJBRVBxRUtYNUVLanVrOXBFSVMzYmZ3MzVUVXNNREdtRjBENXFNelNjOHNwTFpLMTlGY2RDVi11Y3JEQ2tLUzdqVW1NTFFPZ2REOFpuMFFKZWFGaHRydXhPYTVuamhraWhucXcwalEtZ0NDUzdWVVRfWnBjZGx0WUYwWUk0Zm1LVkxaejRSQWRfbkNGM0xtQQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "21-month highs: US Dollar Index (DXY) reaches new peaks ahead of ADP jobs data",
-      "source": "www.tmgm.com",
-      "published": "02/12/2026 09:04",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOXy1fR1h0THdUUDZaMGhzNEU0SU5zRE8tVEVjRGF6dU9LOVpfd2xVQ1RMRlk4bUVCVVBNX2JCLUR1aUVMRXVma2VZM1A1dDlPYjFhejhSVW82MHRoQ0ozdVJTUTVyVXpBRlF3VV9qM2doMnR4OElZTlVaR0RxZW5LMENzc25UczRLWGhxS3ZfelN4cDNLakZiTHh0Q19jQjMtd3ZCWmFQQ2NzSVF4Y2lnOUd3aE82OGdYZWdpYW1fNnJEazhkMmx5c1gydk5zOHFQSHBZSQ?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
