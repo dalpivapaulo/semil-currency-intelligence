@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:58:11.283386+00:00",
+  "generated_at": "2026-12-05T03:03:44.209763+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 5.0,
   "market_move": {
@@ -11,23 +11,23 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 17 fonte(s) independente(s). Principais vetores de ALTA/risco: Fed / juros dos EUA, Brasil — fiscal, Treasuries, Dólar global / DXY.",
+    "summary": "A leitura reuniu 29 evidência(s) em 17 fonte(s) independente(s). Principais vetores de ALTA/risco: Fed / juros dos EUA, Treasuries, Dólar global / DXY, Brasil — fiscal.",
     "today_summary": "USD/BRL no último pregão: +1,55%; momento em 5 pregões: +2,71%. Pressões de alta: Fed / juros dos EUA, Treasuries, Dólar global / DXY.",
     "factors": [
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 3.32,
+        "score": 4.48,
         "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
           "CNN Brasil",
-          "EBC Financial Group",
           "FXEmpire",
           "Federal Reserve",
           "InfoMoney",
           "Reuters",
+          "VT Markets",
           "Valor Econômico",
           "www.tmgm.com"
         ],
@@ -35,6 +35,55 @@
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "Dólar global vai ao maior nível em dois anos com Fed e IA",
           "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Treasuries",
+        "impact": "alta",
+        "score": 3.48,
+        "evidence_count": 15,
+        "quantitative_count": 0,
+        "sources": [
+          "BigGo Finance",
+          "CNN Brasil",
+          "FXEmpire",
+          "Investing.com",
+          "Reuters",
+          "TradingPedia",
+          "VT Markets",
+          "Valor Econômico",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Dólar global / DXY",
+        "impact": "alta",
+        "score": 3.48,
+        "evidence_count": 14,
+        "quantitative_count": 0,
+        "sources": [
+          "BigGo Finance",
+          "FXEmpire",
+          "Investing.com",
+          "Reuters",
+          "TradingPedia",
+          "VT Markets",
+          "Valor Econômico",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows By Reuters"
         ],
         "horizon": "10d"
       },
@@ -57,55 +106,6 @@
           "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban"
         ],
         "horizon": "90d"
-      },
-      {
-        "factor": "Treasuries",
-        "impact": "alta",
-        "score": 2.32,
-        "evidence_count": 15,
-        "quantitative_count": 0,
-        "sources": [
-          "BigGo Finance",
-          "CNN Brasil",
-          "EBC Financial Group",
-          "FXEmpire",
-          "Investing.com",
-          "Reuters",
-          "TradingPedia",
-          "Valor Econômico",
-          "www.equiti.com",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 2.32,
-        "evidence_count": 14,
-        "quantitative_count": 0,
-        "sources": [
-          "BigGo Finance",
-          "EBC Financial Group",
-          "FXEmpire",
-          "Investing.com",
-          "Reuters",
-          "TradingPedia",
-          "Valor Econômico",
-          "www.equiti.com",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA",
-          "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows By Reuters"
-        ],
-        "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
@@ -155,17 +155,17 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 3.32,
+        "score": 4.48,
         "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
           "CNN Brasil",
-          "EBC Financial Group",
           "FXEmpire",
           "Federal Reserve",
           "InfoMoney",
           "Reuters",
+          "VT Markets",
           "Valor Econômico",
           "www.tmgm.com"
         ],
@@ -173,6 +173,55 @@
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "Dólar global vai ao maior nível em dois anos com Fed e IA",
           "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Treasuries",
+        "impact": "alta",
+        "score": 3.48,
+        "evidence_count": 15,
+        "quantitative_count": 0,
+        "sources": [
+          "BigGo Finance",
+          "CNN Brasil",
+          "FXEmpire",
+          "Investing.com",
+          "Reuters",
+          "TradingPedia",
+          "VT Markets",
+          "Valor Econômico",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Dólar global / DXY",
+        "impact": "alta",
+        "score": 3.48,
+        "evidence_count": 14,
+        "quantitative_count": 0,
+        "sources": [
+          "BigGo Finance",
+          "FXEmpire",
+          "Investing.com",
+          "Reuters",
+          "TradingPedia",
+          "VT Markets",
+          "Valor Econômico",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows By Reuters"
         ],
         "horizon": "10d"
       },
@@ -195,55 +244,6 @@
           "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban"
         ],
         "horizon": "90d"
-      },
-      {
-        "factor": "Treasuries",
-        "impact": "alta",
-        "score": 2.32,
-        "evidence_count": 15,
-        "quantitative_count": 0,
-        "sources": [
-          "BigGo Finance",
-          "CNN Brasil",
-          "EBC Financial Group",
-          "FXEmpire",
-          "Investing.com",
-          "Reuters",
-          "TradingPedia",
-          "Valor Econômico",
-          "www.equiti.com",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 2.32,
-        "evidence_count": 14,
-        "quantitative_count": 0,
-        "sources": [
-          "BigGo Finance",
-          "EBC Financial Group",
-          "FXEmpire",
-          "Investing.com",
-          "Reuters",
-          "TradingPedia",
-          "Valor Econômico",
-          "www.equiti.com",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA",
-          "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows By Reuters"
-        ],
-        "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
@@ -270,7 +270,7 @@
   "outlook10": {
     "bias": "ALTA MODERADA",
     "confidence": 82,
-    "summary": "Score técnico consolidado: +5.0. PTAX: último pregão +1,55%; 5 pregões +2,71%; 10 pregões -3,32%. USD/BRL no último pregão: +1,55%; momento em 5 pregões: +2,71%. Pressões de alta: Fed / juros dos EUA, Treasuries, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Brasil — fiscal, Treasuries, Dólar global / DXY.",
+    "summary": "Score técnico consolidado: +5.0. PTAX: último pregão +1,55%; 5 pregões +2,71%; 10 pregões -3,32%. USD/BRL no último pregão: +1,55%; momento em 5 pregões: +2,71%. Pressões de alta: Fed / juros dos EUA, Treasuries, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Treasuries, Dólar global / DXY, Brasil — fiscal.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
@@ -283,33 +283,33 @@
       "Agência Brasil",
       "UOL Economia",
       "Investing.com",
+      "VT Markets",
       "BigGo Finance",
       "FXEmpire",
       "Folha PE",
       "www.tmgm.com",
       "www.equiti.com",
-      "TradingPedia",
-      "EBC Financial Group"
+      "TradingPedia"
     ]
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Brasil — fiscal, Treasuries, Dólar global / DXY.",
+    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Treasuries, Dólar global / DXY, Brasil — fiscal.",
     "drivers": [
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 3.32,
+        "score": 4.48,
         "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
           "CNN Brasil",
-          "EBC Financial Group",
           "FXEmpire",
           "Federal Reserve",
           "InfoMoney",
           "Reuters",
+          "VT Markets",
           "Valor Econômico",
           "www.tmgm.com"
         ],
@@ -317,6 +317,55 @@
           "Tech stocks lag as traders weigh AI trade, Fed path",
           "Dólar global vai ao maior nível em dois anos com Fed e IA",
           "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Treasuries",
+        "impact": "alta",
+        "score": 3.48,
+        "evidence_count": 15,
+        "quantitative_count": 0,
+        "sources": [
+          "BigGo Finance",
+          "CNN Brasil",
+          "FXEmpire",
+          "Investing.com",
+          "Reuters",
+          "TradingPedia",
+          "VT Markets",
+          "Valor Econômico",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Dólar global / DXY",
+        "impact": "alta",
+        "score": 3.48,
+        "evidence_count": 14,
+        "quantitative_count": 0,
+        "sources": [
+          "BigGo Finance",
+          "FXEmpire",
+          "Investing.com",
+          "Reuters",
+          "TradingPedia",
+          "VT Markets",
+          "Valor Econômico",
+          "www.equiti.com",
+          "www.tmgm.com"
+        ],
+        "examples": [
+          "Tech stocks lag as traders weigh AI trade, Fed path",
+          "Dólar global vai ao maior nível em dois anos com Fed e IA",
+          "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows By Reuters"
         ],
         "horizon": "10d"
       },
@@ -339,55 +388,6 @@
           "Ibovespa tomba 2% e dólar vai a R$ 5,58, com repercussão no mercado de falas de Trabuco na Febraban"
         ],
         "horizon": "90d"
-      },
-      {
-        "factor": "Treasuries",
-        "impact": "alta",
-        "score": 2.32,
-        "evidence_count": 15,
-        "quantitative_count": 0,
-        "sources": [
-          "BigGo Finance",
-          "CNN Brasil",
-          "EBC Financial Group",
-          "FXEmpire",
-          "Investing.com",
-          "Reuters",
-          "TradingPedia",
-          "Valor Econômico",
-          "www.equiti.com",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 2.32,
-        "evidence_count": 14,
-        "quantitative_count": 0,
-        "sources": [
-          "BigGo Finance",
-          "EBC Financial Group",
-          "FXEmpire",
-          "Investing.com",
-          "Reuters",
-          "TradingPedia",
-          "Valor Econômico",
-          "www.equiti.com",
-          "www.tmgm.com"
-        ],
-        "examples": [
-          "Tech stocks lag as traders weigh AI trade, Fed path",
-          "Dólar global vai ao maior nível em dois anos com Fed e IA",
-          "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows By Reuters"
-        ],
-        "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
@@ -415,7 +415,7 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 15,
-    "raw_news_results": 231,
+    "raw_news_results": 232,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
@@ -427,13 +427,13 @@
       "Agência Brasil",
       "UOL Economia",
       "Investing.com",
+      "VT Markets",
       "BigGo Finance",
       "FXEmpire",
       "Folha PE",
       "www.tmgm.com",
       "www.equiti.com",
-      "TradingPedia",
-      "EBC Financial Group"
+      "TradingPedia"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -474,6 +474,9 @@
       "name": "Investing.com"
     },
     {
+      "name": "VT Markets"
+    },
+    {
       "name": "BigGo Finance"
     },
     {
@@ -490,9 +493,6 @@
     },
     {
       "name": "TradingPedia"
-    },
-    {
-      "name": "EBC Financial Group"
     }
   ],
   "sources_checked": [
@@ -530,6 +530,9 @@
       "name": "Investing.com"
     },
     {
+      "name": "VT Markets"
+    },
+    {
       "name": "BigGo Finance"
     },
     {
@@ -546,9 +549,6 @@
     },
     {
       "name": "TradingPedia"
-    },
-    {
-      "name": "EBC Financial Group"
     }
   ],
   "source_analysis": [
@@ -885,6 +885,22 @@
       ]
     },
     {
+      "title": "Gold hits two-week high as risk aversion lifts bullion despite firm dollar and hawkish Fed bets",
+      "source": "VT Markets",
+      "published": "03/12/2026 22:35",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYS0tUVM0ZFFqMDczRHkyT2ozTjRJekxIVzlySFZVaUhlWW1aQkxoeW5adEZVSFIzVTJONVZZR0R1REt6LU0ycFhsMXdCRGp2dGRxTWV5c2hrSUFfZkNjb3R1emV4Y0EzM19wRnFnTThWUGV1VUp6YkFuNlZ2WWh0N19zYWdkMnFJa1M0UjZtcUJlSzhKd2VUOUg1VnE1S2pLQUxBVmZZaUFha3hEVWI1bUx2Yi1wNTlqTWM5S25qc2ZQMFFHeVd0TGhnMzFjNEl6SzREcGp1VEo?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "Dollar Pushes to 20-Month High as Fed Rate Hike Bets Build; Yen Hovers Near 161",
       "source": "BigGo Finance",
       "published": "04/12/2026 02:35",
@@ -985,22 +1001,6 @@
       "source": "www.equiti.com",
       "published": "02/12/2026 05:00",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkNVbVhZZFZ6MFNCMzNOZ19iNk1LNVd5SWFIMzdSc0hjbm50Z04xdDlrbUR2eEFRRmtJanVwcU9ZcGpvZXViZ1ppeFpfXzNwOGpwb1VmSzVjZG1vN3V5YjQ3Q2N3bDlXN0xfZ3I3QXREQjlKTnZWNVdmeTJLZ3FaeXN2TDVPbklwNFY4QjhiQk93NkoxdC1XTVM0RzU2VEpyazlKNVZibkdOMWhrQ2VJZQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "21-month highs: US Dollar Index (DXY) reaches new peaks ahead of ADP jobs data",
-      "source": "www.tmgm.com",
-      "published": "02/12/2026 09:04",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOXy1fR1h0THdUUDZaMGhzNEU0SU5zRE8tVEVjRGF6dU9LOVpfd2xVQ1RMRlk4bUVCVVBNX2JCLUR1aUVMRXVma2VZM1A1dDlPYjFhejhSVW82MHRoQ0ozdVJTUTVyVXpBRlF3VV9qM2doMnR4OElZTlVaR0RxZW5LMENzc25UczRLWGhxS3ZfelN4cDNLakZiTHh0Q19jQjMtd3ZCWmFQQ2NzSVF4Y2lnOUd3aE82OGdYZWdpYW1fNnJEazhkMmx5c1gydk5zOHFQSHBZSQ?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
