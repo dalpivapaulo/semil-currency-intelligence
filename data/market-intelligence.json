@@ -1,55 +1,76 @@
 {
-  "generated_at": "2026-12-08T07:18:29.050967+00:00",
+  "generated_at": "2026-12-08T23:38:45.464567+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
-  "score10": 1.12,
+  "score10": 5.0,
   "market_move": {
     "material": true,
-    "day_variation_pct": -0.40046369480449817,
-    "momentum_5_pct": 2.1711320516747623,
-    "momentum_10_pct": -5.027801969585299,
+    "day_variation_pct": 1.7987514548724937,
+    "momentum_5_pct": 3.6633983406960446,
+    "momentum_10_pct": -1.4460587642770695,
     "explanation_status": "material"
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 21 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Commodities / petróleo. Principais vetores de ALTA/risco: BCB / Selic / Copom, Brasil — fiscal.",
-    "today_summary": "USD/BRL no último pregão: -0,40%; momento em 5 pregões: +2,17%. Pressões de baixa: Treasuries, Dólar global / DXY, Fed / juros dos EUA. Pressões de alta: Brasil — fiscal.",
+    "summary": "A leitura reuniu 29 evidência(s) em 18 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: Treasuries, Dólar global / DXY, Fluxo / apetite a risco, Fed / juros dos EUA. Principais vetores de ALTA/risco: BCB / Selic / Copom, Brasil — fiscal, Dados econômicos dos EUA.",
+    "today_summary": "USD/BRL no último pregão: +1,80%; momento em 5 pregões: +3,66%. Pressões de baixa: Treasuries, Dólar global / DXY, Fluxo / apetite a risco. Pressões de alta: Dados econômicos dos EUA.",
     "factors": [
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.48,
-        "evidence_count": 7,
+        "score": 6.84,
+        "evidence_count": 8,
         "quantitative_count": 0,
         "sources": [
+          "ADVFN",
+          "Estadão",
           "Folha de S.Paulo",
           "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "Times Brasil | CNBC",
-          "UOL Economia"
+          "Valor Econômico"
         ],
         "examples": [
+          "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
           "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai"
+          "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "Brasil — fiscal",
+        "impact": "alta",
+        "score": 5.74,
+        "evidence_count": 9,
+        "quantitative_count": 0,
+        "sources": [
+          "Estadão",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "Times Brasil | CNBC",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
+          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+          "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua"
         ],
         "horizon": "90d"
       },
       {
         "factor": "Treasuries",
         "impact": "baixa",
-        "score": -3.12,
+        "score": -2.54,
         "evidence_count": 13,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
-          "Forbes Middle East",
+          "Hindusthan Samachar English",
           "Reuters",
           "StoneX",
           "The Times of India",
           "TipRanks",
+          "Valor Econômico",
           "WSJ",
           "Wisevoter",
           "www.tmgm.com"
@@ -57,21 +78,20 @@
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
           "U.S. Treasury Yields Steady",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+          "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
-        "score": -3.12,
-        "evidence_count": 12,
+        "score": -2.54,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
-          "Forbes Middle East",
+          "Hindusthan Samachar English",
           "Reuters",
           "StoneX",
           "The Times of India",
@@ -83,90 +103,79 @@
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
           "U.S. Treasury Yields Steady",
-          "GLOBAL MARKETS-Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed"
+          "Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 2.06,
+        "evidence_count": 6,
+        "quantitative_count": 0,
+        "sources": [
+          "ADVFN",
+          "CNN Brasil",
+          "InfoMoney",
+          "StoneX",
+          "Times Brasil | CNBC"
+        ],
+        "examples": [
+          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
+          "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Fluxo / apetite a risco",
+        "impact": "baixa",
+        "score": -0.98,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "Reuters"
+        ],
+        "examples": [
+          "Dollar near 21-month high as risk appetite stays fragile, Fed awaited"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Fed / juros dos EUA",
         "impact": "baixa",
-        "score": -2.4,
+        "score": -0.78,
         "evidence_count": 13,
         "quantitative_count": 1,
         "sources": [
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
           "Federal Reserve",
           "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "Reuters",
           "The Times of India",
-          "Times Brasil | CNBC",
           "TipRanks",
-          "Wisevoter",
-          "tmgm.com"
+          "Valor Econômico",
+          "Wisevoter"
         ],
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-          "Ibovespa fecha em queda, com anúncio de novo pacote fiscal; dólar cai a R$ 5,69"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Brasil — fiscal",
-        "impact": "alta",
-        "score": 2.1,
-        "evidence_count": 7,
-        "quantitative_count": 0,
-        "sources": [
-          "Estadão",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Money Times",
-          "Times Brasil | CNBC"
-        ],
-        "examples": [
-          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
-          "Ibovespa tem 4ª queda seguida com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70"
+          "Dollar near 21-month high as risk appetite stays fragile, Fed awaited",
+          "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Commodities / petróleo",
-        "impact": "baixa",
-        "score": -0.58,
+        "impact": "neutro",
+        "score": 0.0,
         "evidence_count": 1,
         "quantitative_count": 0,
         "sources": [
-          "tmgm.com"
+          "Hindusthan Samachar English"
         ],
         "examples": [
-          "Canadian Dollar weakens as crude oil drops on robust global supply"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "baixa",
-        "score": -0.54,
-        "evidence_count": 8,
-        "quantitative_count": 0,
-        "sources": [
-          "CNN Brasil",
-          "InfoMoney",
-          "Money Times",
-          "StoneX",
-          "Times Brasil | CNBC",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
-          "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?"
+          "Rupee Gains Against Dollar, Pound, Yen and Yuan as Softer Crude Oil Prices Provide Support"
         ],
         "horizon": "10d"
       }
@@ -175,39 +184,60 @@
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.48,
-        "evidence_count": 7,
+        "score": 6.84,
+        "evidence_count": 8,
         "quantitative_count": 0,
         "sources": [
+          "ADVFN",
+          "Estadão",
           "Folha de S.Paulo",
           "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "Times Brasil | CNBC",
-          "UOL Economia"
+          "Valor Econômico"
         ],
         "examples": [
+          "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
           "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai"
+          "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "Brasil — fiscal",
+        "impact": "alta",
+        "score": 5.74,
+        "evidence_count": 9,
+        "quantitative_count": 0,
+        "sources": [
+          "Estadão",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "Times Brasil | CNBC",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
+          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+          "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua"
         ],
         "horizon": "90d"
       },
       {
         "factor": "Treasuries",
         "impact": "baixa",
-        "score": -3.12,
+        "score": -2.54,
         "evidence_count": 13,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
-          "Forbes Middle East",
+          "Hindusthan Samachar English",
           "Reuters",
           "StoneX",
           "The Times of India",
           "TipRanks",
+          "Valor Econômico",
           "WSJ",
           "Wisevoter",
           "www.tmgm.com"
@@ -215,21 +245,20 @@
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
           "U.S. Treasury Yields Steady",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+          "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
-        "score": -3.12,
-        "evidence_count": 12,
+        "score": -2.54,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
-          "Forbes Middle East",
+          "Hindusthan Samachar English",
           "Reuters",
           "StoneX",
           "The Times of India",
@@ -241,164 +270,157 @@
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
           "U.S. Treasury Yields Steady",
-          "GLOBAL MARKETS-Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed"
+          "Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 2.06,
+        "evidence_count": 6,
+        "quantitative_count": 0,
+        "sources": [
+          "ADVFN",
+          "CNN Brasil",
+          "InfoMoney",
+          "StoneX",
+          "Times Brasil | CNBC"
+        ],
+        "examples": [
+          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
+          "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Fluxo / apetite a risco",
+        "impact": "baixa",
+        "score": -0.98,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "Reuters"
+        ],
+        "examples": [
+          "Dollar near 21-month high as risk appetite stays fragile, Fed awaited"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Fed / juros dos EUA",
         "impact": "baixa",
-        "score": -2.4,
+        "score": -0.78,
         "evidence_count": 13,
         "quantitative_count": 1,
         "sources": [
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
           "Federal Reserve",
           "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "Reuters",
           "The Times of India",
-          "Times Brasil | CNBC",
           "TipRanks",
-          "Wisevoter",
-          "tmgm.com"
+          "Valor Econômico",
+          "Wisevoter"
         ],
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-          "Ibovespa fecha em queda, com anúncio de novo pacote fiscal; dólar cai a R$ 5,69"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Brasil — fiscal",
-        "impact": "alta",
-        "score": 2.1,
-        "evidence_count": 7,
-        "quantitative_count": 0,
-        "sources": [
-          "Estadão",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Money Times",
-          "Times Brasil | CNBC"
-        ],
-        "examples": [
-          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
-          "Ibovespa tem 4ª queda seguida com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Commodities / petróleo",
-        "impact": "baixa",
-        "score": -0.58,
-        "evidence_count": 1,
-        "quantitative_count": 0,
-        "sources": [
-          "tmgm.com"
-        ],
-        "examples": [
-          "Canadian Dollar weakens as crude oil drops on robust global supply"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "baixa",
-        "score": -0.54,
-        "evidence_count": 8,
-        "quantitative_count": 0,
-        "sources": [
-          "CNN Brasil",
-          "InfoMoney",
-          "Money Times",
-          "StoneX",
-          "Times Brasil | CNBC",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
-          "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?"
+          "Dollar near 21-month high as risk appetite stays fragile, Fed awaited",
+          "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco"
         ],
         "horizon": "10d"
       }
     ]
   },
   "outlook10": {
-    "bias": "ALTA LEVE",
+    "bias": "ALTA MODERADA",
     "confidence": 82,
-    "summary": "Score técnico consolidado: +1.1. PTAX: último pregão -0,40%; 5 pregões +2,17%; 10 pregões -5,03%. USD/BRL no último pregão: -0,40%; momento em 5 pregões: +2,17%. Pressões de baixa: Treasuries, Dólar global / DXY, Fed / juros dos EUA. Pressões de alta: Brasil — fiscal. Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Commodities / petróleo. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Brasil — fiscal.",
+    "summary": "Score técnico consolidado: +5.0. PTAX: último pregão +1,80%; 5 pregões +3,66%; 10 pregões -1,45%. USD/BRL no último pregão: +1,80%; momento em 5 pregões: +3,66%. Pressões de baixa: Treasuries, Dólar global / DXY, Fluxo / apetite a risco. Pressões de alta: Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY, Fluxo / apetite a risco, Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Brasil — fiscal, Dados econômicos dos EUA.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
       "Reuters",
       "WSJ",
+      "Valor Econômico",
       "Times Brasil | CNBC",
       "Folha de S.Paulo",
       "Estadão",
       "InfoMoney",
       "CNN Brasil",
-      "UOL Economia",
-      "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "Devdiscourse",
       "The Times of India",
       "TipRanks",
       "StoneX",
       "FOREX.com",
+      "Hindusthan Samachar English",
       "Wisevoter",
       "FXDailyReport.Com",
-      "www.tmgm.com",
-      "Forbes Middle East",
-      "tmgm.com",
-      "Money Times"
+      "ADVFN",
+      "www.tmgm.com"
     ]
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Commodities / petróleo. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Brasil — fiscal.",
+    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY, Fluxo / apetite a risco, Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Brasil — fiscal, Dados econômicos dos EUA.",
     "drivers": [
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.48,
-        "evidence_count": 7,
+        "score": 6.84,
+        "evidence_count": 8,
         "quantitative_count": 0,
         "sources": [
+          "ADVFN",
+          "Estadão",
           "Folha de S.Paulo",
           "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "Times Brasil | CNBC",
-          "UOL Economia"
+          "Valor Econômico"
         ],
         "examples": [
+          "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
           "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai"
+          "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "Brasil — fiscal",
+        "impact": "alta",
+        "score": 5.74,
+        "evidence_count": 9,
+        "quantitative_count": 0,
+        "sources": [
+          "Estadão",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "Times Brasil | CNBC",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
+          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+          "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua"
         ],
         "horizon": "90d"
       },
       {
         "factor": "Treasuries",
         "impact": "baixa",
-        "score": -3.12,
+        "score": -2.54,
         "evidence_count": 13,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
-          "Forbes Middle East",
+          "Hindusthan Samachar English",
           "Reuters",
           "StoneX",
           "The Times of India",
           "TipRanks",
+          "Valor Econômico",
           "WSJ",
           "Wisevoter",
           "www.tmgm.com"
@@ -406,21 +428,20 @@
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
           "U.S. Treasury Yields Steady",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries"
+          "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
-        "score": -3.12,
-        "evidence_count": 12,
+        "score": -2.54,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
-          "Forbes Middle East",
+          "Hindusthan Samachar English",
           "Reuters",
           "StoneX",
           "The Times of India",
@@ -432,90 +453,65 @@
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
           "U.S. Treasury Yields Steady",
-          "GLOBAL MARKETS-Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed"
+          "Rupee rises to 92.89 against dollar as RBI's unexpected rate hike lifts market sentiment"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 2.06,
+        "evidence_count": 6,
+        "quantitative_count": 0,
+        "sources": [
+          "ADVFN",
+          "CNN Brasil",
+          "InfoMoney",
+          "StoneX",
+          "Times Brasil | CNBC"
+        ],
+        "examples": [
+          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+          "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
+          "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Fluxo / apetite a risco",
+        "impact": "baixa",
+        "score": -0.98,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "Reuters"
+        ],
+        "examples": [
+          "Dollar near 21-month high as risk appetite stays fragile, Fed awaited"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Fed / juros dos EUA",
         "impact": "baixa",
-        "score": -2.4,
+        "score": -0.78,
         "evidence_count": 13,
         "quantitative_count": 1,
         "sources": [
-          "Devdiscourse",
           "FOREX.com",
           "FXDailyReport.Com",
           "Federal Reserve",
           "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
           "Reuters",
           "The Times of India",
-          "Times Brasil | CNBC",
           "TipRanks",
-          "Wisevoter",
-          "tmgm.com"
+          "Valor Econômico",
+          "Wisevoter"
         ],
         "examples": [
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-          "Ibovespa fecha em queda, com anúncio de novo pacote fiscal; dólar cai a R$ 5,69"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Brasil — fiscal",
-        "impact": "alta",
-        "score": 2.1,
-        "evidence_count": 7,
-        "quantitative_count": 0,
-        "sources": [
-          "Estadão",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-          "Money Times",
-          "Times Brasil | CNBC"
-        ],
-        "examples": [
-          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
-          "Ibovespa tem 4ª queda seguida com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Commodities / petróleo",
-        "impact": "baixa",
-        "score": -0.58,
-        "evidence_count": 1,
-        "quantitative_count": 0,
-        "sources": [
-          "tmgm.com"
-        ],
-        "examples": [
-          "Canadian Dollar weakens as crude oil drops on robust global supply"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "baixa",
-        "score": -0.54,
-        "evidence_count": 8,
-        "quantitative_count": 0,
-        "sources": [
-          "CNN Brasil",
-          "InfoMoney",
-          "Money Times",
-          "StoneX",
-          "Times Brasil | CNBC",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Dólar sobe com frustração fiscal e expectativa pelo payroll",
-          "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
-          "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?"
+          "Dollar near 21-month high as risk appetite stays fragile, Fed awaited",
+          "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco"
         ],
         "horizon": "10d"
       }
@@ -525,29 +521,26 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 13,
-    "raw_news_results": 232,
+    "raw_news_results": 261,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
       "WSJ",
+      "Valor Econômico",
       "Times Brasil | CNBC",
       "Folha de S.Paulo",
       "Estadão",
       "InfoMoney",
       "CNN Brasil",
-      "UOL Economia",
-      "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "Devdiscourse",
       "The Times of India",
       "TipRanks",
       "StoneX",
       "FOREX.com",
+      "Hindusthan Samachar English",
       "Wisevoter",
       "FXDailyReport.Com",
-      "www.tmgm.com",
-      "Forbes Middle East",
-      "tmgm.com",
-      "Money Times"
+      "ADVFN",
+      "www.tmgm.com"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -567,6 +560,9 @@
       "name": "WSJ"
     },
     {
+      "name": "Valor Econômico"
+    },
+    {
       "name": "Times Brasil | CNBC"
     },
     {
@@ -582,15 +578,6 @@
       "name": "CNN Brasil"
     },
     {
-      "name": "UOL Economia"
-    },
-    {
-      "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-    },
-    {
-      "name": "Devdiscourse"
-    },
-    {
       "name": "The Times of India"
     },
     {
@@ -603,22 +590,19 @@
       "name": "FOREX.com"
     },
     {
+      "name": "Hindusthan Samachar English"
+    },
+    {
       "name": "Wisevoter"
     },
     {
       "name": "FXDailyReport.Com"
     },
     {
+      "name": "ADVFN"
+    },
+    {
       "name": "www.tmgm.com"
-    },
-    {
-      "name": "Forbes Middle East"
-    },
-    {
-      "name": "tmgm.com"
-    },
-    {
-      "name": "Money Times"
     }
   ],
   "sources_checked": [
@@ -635,6 +619,9 @@
       "name": "WSJ"
     },
     {
+      "name": "Valor Econômico"
+    },
+    {
       "name": "Times Brasil | CNBC"
     },
     {
@@ -650,15 +637,6 @@
       "name": "CNN Brasil"
     },
     {
-      "name": "UOL Economia"
-    },
-    {
-      "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
-    },
-    {
-      "name": "Devdiscourse"
-    },
-    {
       "name": "The Times of India"
     },
     {
@@ -671,52 +649,56 @@
       "name": "FOREX.com"
     },
     {
+      "name": "Hindusthan Samachar English"
+    },
+    {
       "name": "Wisevoter"
     },
     {
       "name": "FXDailyReport.Com"
     },
     {
+      "name": "ADVFN"
+    },
+    {
       "name": "www.tmgm.com"
-    },
-    {
-      "name": "Forbes Middle East"
-    },
-    {
-      "name": "tmgm.com"
-    },
-    {
-      "name": "Money Times"
     }
   ],
   "source_analysis": [
     {
       "source": "InfoMoney",
-      "count": 5,
-      "score": 0.86,
+      "count": 7,
+      "score": 2.58,
       "status": "material",
-      "summary": "5 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "7 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Times Brasil | CNBC",
+      "source": "Reuters",
       "count": 2,
-      "score": 0.9,
+      "score": -2.94,
+      "status": "material",
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
+    },
+    {
+      "source": "Valor Econômico",
+      "count": 2,
+      "score": 1.32,
       "status": "material",
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Folha de S.Paulo",
       "count": 2,
-      "score": 0.0,
+      "score": 0.88,
       "status": "material",
-      "summary": "2 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "UOL Economia",
+      "source": "Estadão",
       "count": 2,
-      "score": 0.0,
+      "score": 2.64,
       "status": "material",
-      "summary": "2 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Wisevoter",
@@ -726,13 +708,6 @@
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
     },
     {
-      "source": "Reuters",
-      "count": 1,
-      "score": -1.96,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
-    },
-    {
       "source": "WSJ",
       "count": 1,
       "score": 0.0,
@@ -740,9 +715,9 @@
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Estadão",
+      "source": "Times Brasil | CNBC",
       "count": 1,
-      "score": 2.64,
+      "score": 0.9,
       "status": "material",
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     }
@@ -772,8 +747,8 @@
   "signals": [
     {
       "name": "Momento da PTAX",
-      "score": 0,
-      "detail": "5 pregões +2,17%; 10 pregões -5,03%; último pregão -0,40%."
+      "score": 1,
+      "detail": "5 pregões +3,66%; 10 pregões -1,45%; último pregão +1,80%."
     },
     {
       "name": "Sinalização do Federal Reserve",
@@ -782,15 +757,15 @@
     },
     {
       "name": "Noticiário dinâmico",
-      "score": 0.12,
-      "detail": "28 notícia(s) material(is), 20 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
+      "score": 3.0,
+      "detail": "28 notícia(s) material(is), 17 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
     }
   ],
   "news": [
     {
       "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
       "source": "Reuters",
-      "published": "06/12/2026 22:12",
+      "published": "07/12/2026 19:39",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
       "relevance": "alta",
       "credibility": 0.98,
@@ -804,9 +779,24 @@
       ]
     },
     {
+      "title": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited",
+      "source": "Reuters",
+      "published": "08/12/2026 09:44",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
+      "relevance": "alta",
+      "credibility": 0.98,
+      "impact": "baixa",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
+        "Fluxo / apetite a risco"
+      ]
+    },
+    {
       "title": "U.S. Treasury Yields Steady",
       "source": "WSJ",
-      "published": "07/12/2026 16:27",
+      "published": "07/12/2026 16:55",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
       "relevance": "alta",
       "credibility": 0.94,
@@ -815,6 +805,36 @@
       "theme": "Dólar global / DXY / Treasuries",
       "factors": [
         "Dólar global / DXY",
+        "Treasuries"
+      ]
+    },
+    {
+      "title": "Copom deve manter Selic em 13,75%, e cortes em 2027 dependerão de ajustes na política fiscal",
+      "source": "Valor Econômico",
+      "published": "07/12/2026 05:00",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcmlObmJYQ28wME9vcGRVWm5uam9mLWRQdFhGdklFQ3N4TXplNzBUSlZCbTdPeWhocVB3MGtBUjhKYXpYa2JBODBoZFYwTkpsYVBUZlZRSXdSR2NPakNVWUNsX2xyV0UtSUxXZFE3N04tT0pzbmdoOVBvc3BSLVNQUzJiOFF0ZkZkVXdsdGlUUERpdjM2aFVvdTBzQUdwenFWcHB4Q2tGeUJ0VTJfQUZKaERDRFdadWdWUzlFdlpoRDlvTWtSMUh3bC1sVzNnU2NjS0VIczVzcW9udlE5T3FwU0dSNkHSAfMBQVVfeXFMTkR1VHA3LVFvZ0RCTjkzVENleHcyT3UyOUZUWjhBS0NQWExrZzZ5S0QxZDUxYzVPcmNjQzdTVi1JV2l4VDY4SU9uMDBqbWpicE1BM2pJOVpUck5QVXZ3V3BXMU10T1N1enp3TzI5QUsyLU5zNl81bnBrOHcwalNROE4tVE1yQ2pSWExnTVl0WU1SQ1NGa1dTb1ROQm55dWp6Y2EyNWw5MVI0b2lCZ2cyUkMwQVU4Vy1wa054SkNqbzlpUWo0dUZqVzBQUi1icE9mNmd2TmR1a2xXUlZIdWtHZnFqTlROU0NjOFY5LVR4VTNER0lF?oc=5",
+      "relevance": "média",
+      "credibility": 0.92,
+      "impact": "alta",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom",
+        "Brasil — fiscal"
+      ]
+    },
+    {
+      "title": "Na véspera do Fed, taxas do Treasuries têm leve alta e destoam de pares em meio à recuperação no apetite por risco",
+      "source": "Valor Econômico",
+      "published": "08/12/2026 10:04",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYVJrVWF5cllGT0FBemsxOTlTcGtZMk5PQUgyaG1sR1RycXZoeWF2b2hOd1VnRTlQWnNmVVd2SGZuZUw4eFVSZVdUMTlBak5IT2JGUjhlYVRONHR0UUpsYnBJZnllLXUydF9xZzNYQ0o4SmtsTk51X1c4LXRCOTg5dzZxOHFMQzducHpYdjFRNGUyVWlUUlYtTG0xV2pJNFIwX0hvMl9LbG53c0FjeGIyUzRZX2ZSZVJsa1VDd05VR3FuU28zUzRYOENKeGw4VWgtYUVSTjVOVDNTLXdId1A1NE84c0E1UUU5YW1SbkVWaUIxNmFMblY4WE43RlVWd18wYldScTd5QnM1LXQyd25F0gGPAkFVX3lxTE1hUmtVYXlyWUZPQUF6azE5OVNwa1kyTk9BSDJobWxHVHJxdmh5YXZvaE53VWdFOVBac2ZVV3ZIZm5lTDh4VVJlV1QxOUFqTkhPYkZSOGVhVE40dHRRSmxicElmeWUtdTJ0X3FnM1hDSjhKa2xOTnVfVzgtdEI5ODl3NnE4cUxDN25welh2MVE0ZTJVaVRSVi1MbTFXakk0UjBfSG8yX0tsbndzQWN4YjJTNFlfZlJlUmxrVUN3TlVHcW5TbzNTNFg4Q0p4bDhVaC1hRVJONU5UM1Mtd0h3UDU0TzhzQTVRRTlhbVJuRVZpQjE2YUxuVjhYTjdGVVZ3XzBiV1JxN3lCczUtdDJ3bkU?oc=5",
+      "relevance": "média",
+      "credibility": 0.92,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
         "Treasuries"
       ]
     },
@@ -835,28 +855,13 @@
       ]
     },
     {
-      "title": "Copom e Fed devem manter juros elevados e pressionar perspectivas para 2027, avalia Fernanda Rocha",
-      "source": "Times Brasil | CNBC",
-      "published": "07/12/2026 19:19",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUtWb1lDbU9DZWNaWlNMTDc0QXdoWTBlYVpqeDVYT2hIYnBSVjdsVndpUW5zbGdTazFZQUg5ZC11V09EdkpFSE5QUDVjUWtDa1pES05ReDJrV2NfbG9Ic2Q4cXZ2LXhONGlQN1oya1kteERhYUFTa2haeDJzbmVxNmZuSDRYZ2I0QUFtb1ZhNVMzWUZneXBEcE80b2YxTU5DQXRFRGpfSXV0NVhCdmhFVElfbWNEOWdxMGFFQzRNU0oxZTVTeG1mQ3VqM3phX3dSMzQydWFNclItWDFMS25UVV9R?oc=5",
-      "relevance": "média",
-      "credibility": 0.9,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "Fed / juros dos EUA",
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Dólar vai a R$ 5,68 com força no exterior e dúvidas sobre nova fase do ajuste fiscal; Bolsa cai",
+      "title": "Dólar sobe e fecha a R$ 5,72 após frustração com pacote fiscal; Bolsa recua",
       "source": "Folha de S.Paulo",
-      "published": "03/12/2026 10:03",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc2V2Nklpa1VmSHVsaERXakRJd2JIcVFPdEY4R29zQlBjVE1NamJCX1puRnVuTlg1LTRkSmN3QzFTcW4tbi1IWjNMV040LUhaaFFQdGRSNTBsbHc2dHl6T2doV1FERTVGMGdjY0dkbFNTczdZRl84elBmVEZLbnZfNVBlRDhzdEVKTVUzUkVVMXp0OFpWNnpZUndoRFF4Zl9OcDNaZGt5eTA0TEF1emtaR2t5TWxkQjhYaHZ0MjNleUM2WWIxZDdZdWZWa3hUcWpNdFNjb2FyOTA1VXZuQjk4?oc=5",
+      "published": "08/12/2026 09:42",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjdsZUFqN1NRQmJpY0l6dFd0S0pzLW1jNUJmVWZ2dUk0QlB4cG9sUEtRekpKVENnVHRqSThOZGxiX2JRWlRwYXlnYVR2TmdqenRYdGFLSWs1TXAzb2hVWFdoUU9BRVpnSGdtRzJSNVlFcEl4dGVwZjgyNFhzMm52Nm5kYlFnU3pzODlHamVUX3RhV3d4bU9JN2pQZ2lDTTFtTkdhU0lKVXJoOV85ajQ0WGFEOUd4UXozUVgxeEhFWjhMYzRPcmlXZlpRYzgzQQ?oc=5",
       "relevance": "alta",
       "credibility": 0.88,
-      "impact": "neutro",
+      "impact": "alta",
       "horizon": "90d",
       "theme": "BCB / Selic / Copom",
       "factors": [
@@ -879,6 +884,21 @@
       ]
     },
     {
+      "title": "Indefinição da política fiscal do governo Lula 4 põe o Copom na retranca sobre a taxa de juro",
+      "source": "Estadão",
+      "published": "08/12/2026 20:00",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNzRJWDNjQ3k2aWhoU1paVjJrYjVab0w5OUdETnNnVGtoTC1NLVZMQmo2bmJ2cnpJamFvMFZQM1hyS0hEbDNJYXRpY2xwVnZCSE5IdW1KYm5KZ3pnMTFBSlE1ZXpKajQyU0huYlNFREpoVW9BMUxMSjhNMEUtSDI4cmhxajE5RjBmVGJyYjhobkh6N2RObWxDZV9pM0lYZlowMDE4ZFdQYm1LX05qREhsM2dMWXk5VGZiNHI4OTl0Zk5WeVVqY3RVY2F2aVFrQ25xZEdYOGVsLWU4UdIB3wFBVV95cUxOREtuT1NqQmRUNk1oN3ZwUFcxRW9EanhQR2ZScUxXUndiXzItQTBJSmdVTVIwTk9WTWdYQllBckwxUWNNcXJwd1gtc2ZGd240RG9WcEtJeUJTWmR3LVAzMlBfWjVObXlXV2ZfTU1xMmNJZFZTT0w3QzNaWlBsYlQ2eUhKbmYzNUx6UTZvTmMzYlB5SjVzNm9FQmhud3FzVUpMb3hjYTZTdm1qYUxyWk02Q3U4RnJqQ0xmWkxPQ2s5Tk1DV0pudjRLeWlLR01QMnJ0Y09jYklodmxycHlQSW1V?oc=5",
+      "relevance": "média",
+      "credibility": 0.88,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom",
+        "Brasil — fiscal"
+      ]
+    },
+    {
       "title": "Dólar fecha semana a R$ 5,70 após dados de emprego nos EUA; Bolsa cai",
       "source": "Folha de S.Paulo",
       "published": "04/12/2026 09:52",
@@ -889,6 +909,21 @@
       "horizon": "10d",
       "theme": "Dados econômicos dos EUA",
       "factors": []
+    },
+    {
+      "title": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
+      "source": "InfoMoney",
+      "published": "08/12/2026 18:28",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbV9ESlNqWS04U05fdFpiSnN1dmtPLTBuVlFlNDIta1hwaE1hMDJaaWVJSnN2WmoxUFpDXzBCMURuTkM4V2hWdnBqU2VYbzlLUk5FVHVydFFNZ282ZUp0d1QzR25sVGtJXzVMYnRSYk9CUTVnUTduTDB4bnZTWWRHYXZNVHI4UFktRkdiSHhQYw?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
+        "Brasil — fiscal"
+      ]
     },
     {
       "title": "Ibovespa fecha em queda, com anúncio de novo pacote fiscal; dólar cai a R$ 5,69",
@@ -921,6 +956,21 @@
       ]
     },
     {
+      "title": "Dólar fecha longe das máximas, mas sobe a R$ 5,72 em meio a críticas ao pacote fiscal",
+      "source": "InfoMoney",
+      "published": "08/12/2026 17:27",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcm5yVVktMHNBdDRtd3NCdVk1bGt6QjVyZERYVlJVMzRQRmpNakt5YWg2ejVtZXZKU2hxQThSMmJoekxqWVV3ckR4R1dUcVhWQlgtWmc5WTdYb3BSOUhmanlnbFB5Sm9VUVFOODhiOFhtSm1fWXFCdUJDSmplbDRrU3FZeFVYT0tXRGZzV1RVME5URzlqNENLMnlmaUHSAaIBQVVfeXFMUFZHSzI1VkJmaE13Y1VzVmNud092cXRnMU90UjZUb3lzRzNaV1JaMUpEOEhGbDVsVUtwbWV2aGZ5MGtUX2pxdlYyNlpVNHVaMXFRcEpGaUN4VGJGMjV2QTkyYzdVY0cyY0NJaGZ2X3h2US1raGgzbjJ5MzhhTHN3YWtIQkVleHlFMXg4WS1naVhUa2szY3V5ZWhjcjZxS01yQlZ3?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom",
+        "Brasil — fiscal"
+      ]
+    },
+    {
       "title": "XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB",
       "source": "InfoMoney",
       "published": "07/12/2026 12:34",
@@ -935,17 +985,18 @@
       ]
     },
     {
-      "title": "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?",
+      "title": "Super Quarta: com Fed subindo juros e PIB em queda, o que esperar do recado do Copom?",
       "source": "InfoMoney",
-      "published": "04/12/2026 17:23",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5",
-      "relevance": "alta",
+      "published": "08/12/2026 05:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcW5SOHZnYWJrMFpfZHpCMWdxQk1zdGZyb0tDYjMzZ09yYl9panZZcE9BQkcxN3QtYTh0a0NrVG0yNUJiQlFCakZmemFGLTJJNnJtdmk2a2JBSDk1YzZkMkkzdEdoQTZETGNjeHVSX04xMGlOdGNqMFZIcUppSkZTcUdnNHAtRDJIanNkQm4yM25oeFpqam4yTEJOWVVaWVVRaTgtOUl5WHhrZk5fb3E5eU9HdU9IZlNjNVVQNGZB0gHDAUFVX3lxTE4wWGZldkUwTGpBRHIwLVdOYm5TbDgtcTZ2VW0wZEtwYUI5Z1dZZ3NDY2IzSTNRcHNKeWc4b2RMUkFkQm00UEJIVXp4OHo0RURYMkF0ZEgwX1E5Y3pPTnZ5NGdnTjc4Z2NLUjMwSDBHVmNjbnQwQnR4eUFzd1pwSlhfbk8xbnNra3JVZ0wtbmo3ZnpnTjlyVFZNTGdkRFFQSUJzbk9zSlJxRjBsT3huVHczM2QxaWdmQzdfeFJubmktWllTTQ?oc=5",
+      "relevance": "média",
       "credibility": 0.86,
-      "impact": "baixa",
+      "impact": "neutro",
       "horizon": "10d",
-      "theme": "Dados econômicos dos EUA",
+      "theme": "Fed / juros dos EUA",
       "factors": [
-        "Dados econômicos dos EUA"
+        "Fed / juros dos EUA",
+        "BCB / Selic / Copom"
       ]
     },
     {
@@ -976,67 +1027,6 @@
       "factors": [
         "Dados econômicos dos EUA",
         "Brasil — fiscal"
-      ]
-    },
-    {
-      "title": "Bolsa pode ir a 300 mil pontos e dólar a R$ 4,50 com Trabuco, diz gestor",
-      "source": "UOL Economia",
-      "published": "03/12/2026 05:30",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdnV4eTFKLTlWU1Q2VlgyZnNaUlNyOVdMeW9zNENFSlJQSmhQNTJ1WU13VF9BRmFkQ1ZPRGtKM3VpeGlBb1dqNEZsMmF0enFQbzVDdW9lejlOM3ZlM192dXpPNTcwRTRRcjVvSU9ka3RaYW1IdVEzemZHM1dxOGpoeG1ET21LYWxTeG9KX3dWZHhBeVJubHZnMVc1ZmdxNjJnbExxQVRJVjRaNHNNSjhiN2ZfekJicWMtS283TGNhZFN1NWFhcUMxbmh3?oc=5",
-      "relevance": "alta",
-      "credibility": 0.82,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Mercado foca decisões de juros e dados de inflação no Brasil e nos EUA",
-      "source": "UOL Economia",
-      "published": "07/12/2026 07:38",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2lVbDhUUFRwYm0xRXg4M3pjR085R3NUNXBrclNYWE1oSE5icXlsTjNtVEtlRTRNQjlTY21JTEM3Ymc2VmJNR1pCc3JPZXZabjduZmw5eFBQVXVabWpRYlJpaWRCZGZaOHlXaE9VM1ZYUHFqY1hWa2ZPc0p2YzU3RXJncXhrdVF2ZjNtN0hxRHFWelJyYzRtRG1IWGpKMjRZWjhFWVpuZlU5bFUyNUpsamVnUjlvTmktZ1I4V05uNFg5Qmg0a1h6RXROVTU2Sm05Z3UzSnlMd3g?oc=5",
-      "relevance": "média",
-      "credibility": 0.82,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "Dados econômicos dos EUA",
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Ibovespa e dólar hoje: novo pacote fiscal abre semana de Copom e Fed",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "published": "07/12/2026 08:42",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFA1SlRGZXUyaDRuUTVVcVFFOVZxWDd3Sm5XeEJUNElDeGlXX291cWRiaGtLUkh2V3dTaGdyanAyOXQ0MEdOZ1k5ME02Q3UxSlhBMDVTYUNjV3ZOYUhyS3ZZdFRlbWNKWmRxeE42YXVMUE13T3RxUVlUeW5iM3QzZVZHcWF2Um9aQXU5MnpvZjBHZjkwSUkxU2JRaGlMNk9NN3pYemlBUzdRcXJQMFdabU1pLTVKdXh6eFpsSE1USDg?oc=5",
-      "relevance": "alta",
-      "credibility": 0.8,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "Fed / juros dos EUA",
-        "BCB / Selic / Copom",
-        "Brasil — fiscal"
-      ]
-    },
-    {
-      "title": "GLOBAL MARKETS-Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
-      "source": "Devdiscourse",
-      "published": "07/12/2026 15:40",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUWVQeTRhUXF2M1BlanlWMlRMdHh6MFczSk9oNUQyMXZaNjdGZlY1NktYQWkzem9QLVUyLW5GYzBJTmhhc2V5THRqMkNkcDJGRzJqOFE5dzFNVEg1YkdCcTctUWNjUzhFZ0VzT2dsSEloazNBRUVHelNfbXNxazBpcDh2enRYMHNoaDFaYzRGOGZvdm1uSXpHZWo4ZjhUZ003QkQxbWZIV2M3WkJVaDdSQjBaYjg3Q0VjQXpxQ0ZhQS1WVlVnM2d5VHoydFd1T1JlNGpkMGpn0gHbAUFVX3lxTE5kaHdvT3YtQTNLLWR0Z1dnalNPV3RrVFpRNnN2aGZRQ0sxVEZBWmsxYlVnYV9zVVdUYW9FWkJmMURKcThXWWNlekNXSXU1RWF5RXp3cjY2bkJwVE1jZGpGWmpMbF9FWWZkV3JobjNaOHJkemZpVHdLbDdPN3FJWDZWeVl0dEp1b2hkNmR6aXdEUzZnQmRONW56aHlEanNCVElXNnV0Y1hJNl9DbjRvMV9vd1o4X0JKUWpHRXF0aTJhQVBXM1hweXoxUk5aY0dxOGQwZ01YZW5HMjRHQQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "baixa",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
       ]
     },
     {
@@ -1074,8 +1064,8 @@
     {
       "title": "Why the Dollar Index Shrugged Off a Weak Nonfarm Payrolls Report",
       "source": "StoneX",
-      "published": "07/12/2026 06:32",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE8xYjdnZXBYSm5UQkR3Q2pIVU82MkowYVpjRnkxUGkyM01UT0h1SFZ0R2VjeHoxTTNoc3N2ZURqQ2pvRDc4UzBwTlhYdnp4ajlWX0F1RW1TZUVHRTQ0SnNCMVRINkd5QkZWUnhrek15WVc5UUZMSWs0Q0pkM2IxR3pYSmo2bWEyUDZtUmxNUXpnVXlyM0ExQnlzVDZmLUlTYUE?oc=5",
+      "published": "07/12/2026 06:02",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVVHSkc1SXRjcmNSeWpHWWs4T01QQ2xYZDNLX2pJcXFvNHExaVl4RXdPbktycXItc2hUS19ta1ladjBoLVpIZ2piYWtVZU5Fc2xkczIzM2d4bzJQTk5FZkVrRl9Wc0dkYjlXWHNSVHJKa3hISS10Wk1KRkZBTXNHM1BvY243UE5tdHBfVjBwVmU5MmRpOTA2SzE2YjRRX3lhTjc5U3R3?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
@@ -1104,6 +1094,22 @@
       ]
     },
     {
+      "title": "Rupee Gains Against Dollar, Pound, Yen and Yuan as Softer Crude Oil Prices Provide Support",
+      "source": "Hindusthan Samachar English",
+      "published": "08/12/2026 04:07",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDZLa2dpV0VldTRnS3JXMXhEZlh3WTAwUGRMWGE0czNzRWxISWstTmpuQnJxMFEzdWROUnIxOXBDc1dNc2t2LXRGOERZYlh0OE9LMmZhNmx2bFBYV19EM3NHNFM4XzZ6dWh4TGJjbnJhcks1Zmhwa3g1Rlh2bERZdV9KMTRhOS1COURYM2Fn?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Treasuries",
+        "Commodities / petróleo"
+      ]
+    },
+    {
       "title": "Dollar Index Hits 21-Month High on Fed Rate Bets",
       "source": "Wisevoter",
       "published": "07/12/2026 22:24",
@@ -1116,37 +1122,6 @@
       "factors": [
         "Dólar global / DXY",
         "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "US Dollar Index (DXY) Slumps Ahead of Final Fed Meeting of 2026",
-      "source": "FXDailyReport.Com",
-      "published": "07/12/2026 18:13",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0xLWnAzWkMybHJNRnBvaXpOd1NvaVU5UkloRDN2MTlzV0tzSlBNcjV5MEdoZ2ViU0xqNElGOFJ1T0RYNXBnX1NYRmgxY3dWNGl4TjFVOGdhWnU4YzZoZWxhblZFNVMzWmpSTHotN2dMX1hxZGlieFZlS1BJQ3doamt1STk5YUNuS0lyWUU5SHZEdw?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Dollar Index Falls 0.18% on Weaker Treasury Yields",
-      "source": "Wisevoter",
-      "published": "07/12/2026 12:56",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vR0RWNnVIOE1KWmdpdmEtOUpoUTR2NlhsMzNJaFdRc25OZTlPZ3hXUkFyazVQaVZ2YVpKOHRMTVhPaUVhZXczQXppSHZmWE1hb18xOUh2UG9DbThMYjJveGVfbXFrVWlPMlNfTl9LdmZBUUd1S1poVG5uaXlHdw?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "baixa",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
         "Treasuries"
       ]
     }

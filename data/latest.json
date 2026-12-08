@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T07:15:52.588543+00:00",
+  "generated_at": "2026-12-08T23:36:08.943923+00:00",
   "source": "Banco Central do Brasil",
   "ptax": {
-    "date": "07/12/2026",
-    "buy": 5.67,
-    "sell": 5.6706,
-    "average": 5.6703,
-    "previous_sell": 5.6934,
-    "variation_pct": -0.40046369480449817
+    "date": "08/12/2026",
+    "buy": 5.772,
+    "sell": 5.7726,
+    "average": 5.7722999999999995,
+    "previous_sell": 5.6706,
+    "variation_pct": 1.7987514548724937
   },
   "history": [
     {
@@ -243,6 +243,12 @@
       "buy": 5.67,
       "sell": 5.6706,
       "iso": "2026-12-07"
+    },
+    {
+      "date": "08/12/2026",
+      "buy": 5.772,
+      "sell": 5.7726,
+      "iso": "2026-12-08"
     }
   ],
   "focus": null
