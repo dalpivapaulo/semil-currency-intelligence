@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T03:14:34.225996+00:00",
+  "generated_at": "2026-12-10T09:58:20.234112+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
-  "score10": 1.7,
+  "score10": 1.25,
   "market_move": {
     "material": true,
     "day_variation_pct": -1.5123168069847148,
@@ -11,14 +11,14 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 13 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: Dólar global / DXY, Treasuries. Principais vetores de ALTA/risco: BCB / Selic / Copom, Fed / juros dos EUA, Dados econômicos dos EUA, Brasil — fiscal.",
+    "summary": "A leitura reuniu 29 evidência(s) em 11 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: Dólar global / DXY, Treasuries. Principais vetores de ALTA/risco: BCB / Selic / Copom, Fed / juros dos EUA, Brasil — fiscal, Dados econômicos dos EUA.",
     "today_summary": "USD/BRL no último pregão: -1,51%; momento em 5 pregões: +1,68%. Pressões de baixa: Dólar global / DXY, Treasuries. Pressões de alta: BCB / Selic / Copom, Fed / juros dos EUA, Dados econômicos dos EUA.",
     "factors": [
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
         "score": -4.9,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Reuters",
@@ -28,7 +28,7 @@
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "U.S. Treasury Yields Steady"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
@@ -36,7 +36,7 @@
         "factor": "Treasuries",
         "impact": "baixa",
         "score": -4.9,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Reuters",
@@ -46,34 +46,34 @@
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "U.S. Treasury Yields Steady"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.72,
-        "evidence_count": 11,
+        "score": 2.39,
+        "evidence_count": 12,
         "quantitative_count": 0,
         "sources": [
           "Estadão",
           "InfoMoney",
           "Times Brasil | CNBC",
-          "UOL Economia"
+          "Valor Econômico"
         ],
         "examples": [
+          "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
           "Copom decide Selic nesta quarta; veja o que esperar da renda fixa, da Bolsa e do dólar",
-          "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes",
-          "Fed sobe juros nos EUA e endurece o tom do discurso para 2027. O que muda para o Copom?"
+          "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 2.7,
-        "evidence_count": 23,
+        "score": 2.25,
+        "evidence_count": 24,
         "quantitative_count": 1,
         "sources": [
           "CNBC",
@@ -85,32 +85,12 @@
           "O GLOBO",
           "Reuters",
           "Times Brasil | CNBC",
-          "UOL Economia",
           "Valor Econômico"
         ],
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "US dollar jumps against yen after Fed delivers hawkish rate hike"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "alta",
-        "score": 1.86,
-        "evidence_count": 4,
-        "quantitative_count": 0,
-        "sources": [
-          "CNN Brasil",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Valor Econômico"
-        ],
-        "examples": [
-          "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
-          "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação",
-          "Fed deve elevar juros nos EUA sob pressão da inflação, limitando corte da Selic"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
@@ -130,6 +110,25 @@
           "Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa"
         ],
         "horizon": "90d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 0.53,
+        "evidence_count": 5,
+        "quantitative_count": 0,
+        "sources": [
+          "CNN Brasil",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
+          "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
+          "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação"
+        ],
+        "horizon": "10d"
       },
       {
         "factor": "Brasil — política / eleições",
@@ -151,7 +150,7 @@
         "factor": "Dólar global / DXY",
         "impact": "baixa",
         "score": -4.9,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Reuters",
@@ -161,7 +160,7 @@
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "U.S. Treasury Yields Steady"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
@@ -169,7 +168,7 @@
         "factor": "Treasuries",
         "impact": "baixa",
         "score": -4.9,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Reuters",
@@ -179,34 +178,34 @@
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "U.S. Treasury Yields Steady"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.72,
-        "evidence_count": 11,
+        "score": 2.39,
+        "evidence_count": 12,
         "quantitative_count": 0,
         "sources": [
           "Estadão",
           "InfoMoney",
           "Times Brasil | CNBC",
-          "UOL Economia"
+          "Valor Econômico"
         ],
         "examples": [
+          "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
           "Copom decide Selic nesta quarta; veja o que esperar da renda fixa, da Bolsa e do dólar",
-          "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes",
-          "Fed sobe juros nos EUA e endurece o tom do discurso para 2027. O que muda para o Copom?"
+          "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 2.7,
-        "evidence_count": 23,
+        "score": 2.25,
+        "evidence_count": 24,
         "quantitative_count": 1,
         "sources": [
           "CNBC",
@@ -218,32 +217,12 @@
           "O GLOBO",
           "Reuters",
           "Times Brasil | CNBC",
-          "UOL Economia",
           "Valor Econômico"
         ],
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "US dollar jumps against yen after Fed delivers hawkish rate hike"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "alta",
-        "score": 1.86,
-        "evidence_count": 4,
-        "quantitative_count": 0,
-        "sources": [
-          "CNN Brasil",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Valor Econômico"
-        ],
-        "examples": [
-          "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
-          "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação",
-          "Fed deve elevar juros nos EUA sob pressão da inflação, limitando corte da Selic"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
@@ -263,13 +242,32 @@
           "Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa"
         ],
         "horizon": "90d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 0.53,
+        "evidence_count": 5,
+        "quantitative_count": 0,
+        "sources": [
+          "CNN Brasil",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
+          "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
+          "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação"
+        ],
+        "horizon": "10d"
       }
     ]
   },
   "outlook10": {
     "bias": "ALTA LEVE",
     "confidence": 77,
-    "summary": "Score técnico consolidado: +1.7. PTAX: último pregão -1,51%; 5 pregões +1,68%; 10 pregões -3,35%. USD/BRL no último pregão: -1,51%; momento em 5 pregões: +1,68%. Pressões de baixa: Dólar global / DXY, Treasuries. Pressões de alta: BCB / Selic / Copom, Fed / juros dos EUA, Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Dólar global / DXY, Treasuries. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Fed / juros dos EUA, Dados econômicos dos EUA, Brasil — fiscal.",
+    "summary": "Score técnico consolidado: +1.3. PTAX: último pregão -1,51%; 5 pregões +1,68%; 10 pregões -3,35%. USD/BRL no último pregão: -1,51%; momento em 5 pregões: +1,68%. Pressões de baixa: Dólar global / DXY, Treasuries. Pressões de alta: BCB / Selic / Copom, Fed / juros dos EUA, Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Dólar global / DXY, Treasuries. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Fed / juros dos EUA, Brasil — fiscal, Dados econômicos dos EUA.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
@@ -278,24 +276,22 @@
       "Valor Econômico",
       "Times Brasil | CNBC",
       "CNBC",
-      "Estadão",
       "O GLOBO",
+      "Estadão",
       "Folha de S.Paulo",
       "InfoMoney",
-      "CNN Brasil",
-      "UOL Economia",
-      "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+      "CNN Brasil"
     ]
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: Dólar global / DXY, Treasuries. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Fed / juros dos EUA, Dados econômicos dos EUA, Brasil — fiscal.",
+    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: Dólar global / DXY, Treasuries. Fatores que podem pressionar o USD/BRL para CIMA: BCB / Selic / Copom, Fed / juros dos EUA, Brasil — fiscal, Dados econômicos dos EUA.",
     "drivers": [
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
         "score": -4.9,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Reuters",
@@ -305,7 +301,7 @@
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "U.S. Treasury Yields Steady"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
@@ -313,7 +309,7 @@
         "factor": "Treasuries",
         "impact": "baixa",
         "score": -4.9,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Reuters",
@@ -323,34 +319,34 @@
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "U.S. Treasury Yields Steady"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.72,
-        "evidence_count": 11,
+        "score": 2.39,
+        "evidence_count": 12,
         "quantitative_count": 0,
         "sources": [
           "Estadão",
           "InfoMoney",
           "Times Brasil | CNBC",
-          "UOL Economia"
+          "Valor Econômico"
         ],
         "examples": [
+          "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
           "Copom decide Selic nesta quarta; veja o que esperar da renda fixa, da Bolsa e do dólar",
-          "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes",
-          "Fed sobe juros nos EUA e endurece o tom do discurso para 2027. O que muda para o Copom?"
+          "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 2.7,
-        "evidence_count": 23,
+        "score": 2.25,
+        "evidence_count": 24,
         "quantitative_count": 1,
         "sources": [
           "CNBC",
@@ -362,32 +358,12 @@
           "O GLOBO",
           "Reuters",
           "Times Brasil | CNBC",
-          "UOL Economia",
           "Valor Econômico"
         ],
         "examples": [
           "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
           "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-          "US dollar jumps against yen after Fed delivers hawkish rate hike"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "alta",
-        "score": 1.86,
-        "evidence_count": 4,
-        "quantitative_count": 0,
-        "sources": [
-          "CNN Brasil",
-          "Folha de S.Paulo",
-          "InfoMoney",
-          "Valor Econômico"
-        ],
-        "examples": [
-          "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
-          "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação",
-          "Fed deve elevar juros nos EUA sob pressão da inflação, limitando corte da Selic"
+          "VIEW Fed unanimously raises rates; Treasury yields pull back"
         ],
         "horizon": "10d"
       },
@@ -407,6 +383,25 @@
           "Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa"
         ],
         "horizon": "90d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
+        "impact": "alta",
+        "score": 0.53,
+        "evidence_count": 5,
+        "quantitative_count": 0,
+        "sources": [
+          "CNN Brasil",
+          "Folha de S.Paulo",
+          "InfoMoney",
+          "Valor Econômico"
+        ],
+        "examples": [
+          "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
+          "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
+          "Fed eleva juros nos EUA para faixa entre 4% e 4,25% e mantém atenção à inflação"
+        ],
+        "horizon": "10d"
       }
     ],
     "confidence": 77
@@ -414,7 +409,7 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 14,
-    "raw_news_results": 265,
+    "raw_news_results": 264,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
@@ -422,13 +417,11 @@
       "Valor Econômico",
       "Times Brasil | CNBC",
       "CNBC",
-      "Estadão",
       "O GLOBO",
+      "Estadão",
       "Folha de S.Paulo",
       "InfoMoney",
-      "CNN Brasil",
-      "UOL Economia",
-      "Investing.com Brasil - Finanças, Câmbio e Investimentos"
+      "CNN Brasil"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -457,10 +450,10 @@
       "name": "CNBC"
     },
     {
-      "name": "Estadão"
+      "name": "O GLOBO"
     },
     {
-      "name": "O GLOBO"
+      "name": "Estadão"
     },
     {
       "name": "Folha de S.Paulo"
@@ -470,12 +463,6 @@
     },
     {
       "name": "CNN Brasil"
-    },
-    {
-      "name": "UOL Economia"
-    },
-    {
-      "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
     }
   ],
   "sources_checked": [
@@ -501,10 +488,10 @@
       "name": "CNBC"
     },
     {
-      "name": "Estadão"
+      "name": "O GLOBO"
     },
     {
-      "name": "O GLOBO"
+      "name": "Estadão"
     },
     {
       "name": "Folha de S.Paulo"
@@ -514,28 +501,22 @@
     },
     {
       "name": "CNN Brasil"
-    },
-    {
-      "name": "UOL Economia"
-    },
-    {
-      "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
     }
   ],
   "source_analysis": [
     {
       "source": "InfoMoney",
-      "count": 8,
+      "count": 9,
       "score": 3.72,
       "status": "material",
-      "summary": "8 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "9 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Reuters",
-      "count": 4,
+      "count": 5,
       "score": -2.94,
       "status": "material",
-      "summary": "4 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
+      "summary": "5 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
     },
     {
       "source": "Times Brasil | CNBC",
@@ -545,11 +526,18 @@
       "summary": "4 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Estadão",
-      "count": 3,
-      "score": -0.88,
+      "source": "Valor Econômico",
+      "count": 2,
+      "score": -1.32,
       "status": "material",
-      "summary": "3 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
+    },
+    {
+      "source": "Estadão",
+      "count": 2,
+      "score": 0.0,
+      "status": "material",
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
       "source": "CNN Brasil",
@@ -560,13 +548,6 @@
     },
     {
       "source": "WSJ",
-      "count": 1,
-      "score": 0.0,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
-    },
-    {
-      "source": "Valor Econômico",
       "count": 1,
       "score": 0.0,
       "status": "material",
@@ -615,8 +596,8 @@
     },
     {
       "name": "Noticiário dinâmico",
-      "score": 1.7,
-      "detail": "28 notícia(s) material(is), 12 fonte(s) aproveitada(s), 14/16 busca(s) com retorno."
+      "score": 1.25,
+      "detail": "28 notícia(s) material(is), 10 fonte(s) aproveitada(s), 14/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -653,6 +634,22 @@
       ]
     },
     {
+      "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
+      "source": "Reuters",
+      "published": "09/12/2026 19:21",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
+      "relevance": "alta",
+      "credibility": 0.98,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "US dollar jumps against yen after Fed delivers hawkish rate hike",
       "source": "Reuters",
       "published": "08/12/2026 22:40",
@@ -669,7 +666,7 @@
     {
       "title": "Dollar holds near 21-month peak as markets brace for Fed hike",
       "source": "Reuters",
-      "published": "09/12/2026 14:06",
+      "published": "07/12/2026 22:04",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
       "relevance": "alta",
       "credibility": 0.98,
@@ -693,6 +690,22 @@
       "factors": [
         "Dólar global / DXY",
         "Treasuries"
+      ]
+    },
+    {
+      "title": "Com inflação na mira, Copom mantém Selic em 13,75% ao ano, e Fed eleva os juros dos EUA em 0,25 ponto",
+      "source": "Valor Econômico",
+      "published": "10/12/2026 05:00",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdXRuNERnMlZ5dE5jQzFWdm5aTmlFek4zbXEtNU14cURfUUNrbGU3WmNyb1VIRUF4dkZrVVd5dF9rbTdIRnFJS05qcHdIR1VKcE9rVk1hclJlb0FVbDVGemgySy1WZk55cU10anVRMTFSa25BbVhQSm5heGtmeUw5ZERvRUNPNkFSSHNKOGE5RVphc2p0dXpHQm8tYTlodUxkTWhpcjlNOWxndXllQ1NlbFFVOEw0VENsQzdEYVdXX3BqRFNjUFIwemN4dU80eHVpTjVqZnFUWjVLanZtV3ZJeVRlU29NWE5malHSAfgBQVVfeXFMUFV1R2xNOENBY1ZIWENuX1AxdlA5OTRFVlV0OUlKQjhUcFJsUnVjVVhzUVdKRURKOTNISFFSSUVCWmFXSWhvUU10VmtNcnZYbXFpeHJUUWFXUHFHbXlZNkFCLWFDZjJqei1Ed2czVVdCQ3hlOWFDVTZMbTNfV0tzeWJOZU0xLW1XWjN4bFdyYUJDY3lFdWd1S3g1Z2FuY3FUVVZHdFpWM0txMkw3MGRoTnZlRktmVzBkMktVMkh1ZVNteWI4X09uWWVERFk2eERBUS1JcVBoTHAzWFVmNTBXQTctVi03dllia0d4T21mOUxiekJib3pkeUQ?oc=5",
+      "relevance": "média",
+      "credibility": 0.92,
+      "impact": "baixa",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom"
       ]
     },
     {
@@ -780,20 +793,6 @@
       "factors": [
         "Fed / juros dos EUA",
         "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
-      "source": "Estadão",
-      "published": "09/12/2026 18:39",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-      "relevance": "alta",
-      "credibility": 0.88,
-      "impact": "baixa",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA"
       ]
     },
     {
@@ -901,6 +900,21 @@
       ]
     },
     {
+      "title": "Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões?",
+      "source": "InfoMoney",
+      "published": "10/12/2026 05:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnAtRjZkanpBYVRBVE9xUzB0M3JvcmxjbDVRMzNCcGxFRFdEYWNPY1RxQVdnY2RiRFdxLTM0YUdBdV9HU0pfd2hfZGNVSVRIUmZQWjh5SVRGT1pkdjZyS3c0TDRmeGNJSVR5eHIxR19EaUlBQlg4WXVyRjd5ZjM5X2xMUXFMbTk4cEs3TU9iSXFpeG52RnBzbENLNUwwZnFwWGl4X3A2YTk0VTI0WkpjcC1UaFphUTROcWtFYlJ30gHDAUFVX3lxTFB1OHJZQmRxUWJPRkJtWURHSU9kTHF6cGx6OUplUGp2UldJZ3BzYXlOdzZJckVJaWpodGZGR0loV3FjZWlqOEJVQk1CaFI0a0w2RDFJb1A2NWM4Y0ZQcWZBcU5PemFrNUxuNktxMkJIbUVpLWNSQ0ZJcURldkgtcGk4MXVQeWZrMF9YbTdsSGJxVTREUWE0MFhjakdpRE15SDRPUFhPOHozSGFpelBVYnQydmlWMWc1WWhLajFzbWVCR0c3MA?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "Fed / juros dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
       "title": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
       "source": "InfoMoney",
       "published": "09/12/2026 18:27",
@@ -938,36 +952,6 @@
       "relevance": "média",
       "credibility": 0.86,
       "impact": "alta",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Trump pressiona Fed para corte de juros e afirma que \"não há inflação\"",
-      "source": "CNN Brasil",
-      "published": "09/12/2026 12:55",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlpjMExmOENveWFNOHZvZkxUNGtDMTFTb1JfblB3WjA3U0FjVGhvMnJIV1loQnVFSE9mUDVYX013SERsMjJ3WXVCX0l6eFhab0JIM19RbU0xOWthVGpWNVNyb3pnc2tPU3JpWUkwYlJwX2ZwMWJZSUpVc19jRXg3UHdrYnlwMkswMDNSc3R0ckhvOVFMUzlaZDhsSmYtVWczX2xqZXRWTVlZNVU?oc=5",
-      "relevance": "média",
-      "credibility": 0.86,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "Última “Super Quarta” de 2026: como decisões de Fed e Copom podem afetar o mercado",
-      "source": "InfoMoney",
-      "published": "09/12/2026 05:00",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT2dXZDdkZXFNS2FxSVB2dGhMeFJKMzB3VnZBWXBkU3Y1ZlgxOVc0ZVBzTTdHVXE2dFBRNWpqcXc3b01DRFY1OS1fMWhpMUd3VUJTUDN5TzhhR2Jlbm5UbWtmenI0VW5pdHkyNk4wMFJxb2xmZURsaUpaNlpNZ29fdHVEOXRKdmdOalVfaWF6SDJva1VFUkVHNWZMaVJTNG4xX3dIUlBfMVdkMHMzdWNpc0N4T0YzeGJoY3lxckJmMNIBxAFBVV95cUxOZVRQTXJlRHlEZkVoY2JHeW5UQV9EMFp3Njk0SjNHZE4zemdhcENjeDBwS2hFVVJZT2RiTHBUSUMtU0pLVHl2WlJhbGJkaG9qcXlLME9GMW9oUXQxWTVXVUgyd2trNFhnS2hOQnB0cGdVczlZRk1YaEE0X0NURXlUZE1WWHRQbWxVY0JYTFJXbEg3Wkc5S0N4N00wNTBhdF9QVkhZenVVc09yOHRVUUxmLXlXaXdpQmwyanRaMHdLaE52aVph?oc=5",
-      "relevance": "média",
-      "credibility": 0.86,
-      "impact": "neutro",
       "horizon": "10d",
       "theme": "Fed / juros dos EUA",
       "factors": [
