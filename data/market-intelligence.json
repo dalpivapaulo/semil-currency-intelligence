@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:58:13.602955+00:00",
+  "generated_at": "2026-12-11T11:09:06.644944+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 7.0,
   "market_move": {
@@ -12,7 +12,7 @@
   "market_explanation": {
     "status": "material",
     "summary": "A leitura reuniu 29 evidência(s) em 9 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: Treasuries, Dólar global / DXY. Principais vetores de ALTA/risco: Fed / juros dos EUA, BCB / Selic / Copom, Brasil — fiscal, Dados econômicos dos EUA.",
-    "today_summary": "USD/BRL no último pregão: +0,86%; momento em 5 pregões: +2,28%. Pressões de baixa: Treasuries, Dólar global / DXY. Pressões de alta: Fed / juros dos EUA, BCB / Selic / Copom, Dados econômicos dos EUA.",
+    "today_summary": "USD/BRL no último pregão: +0,86%; momento em 5 pregões: +2,28%. Pressões de baixa: Treasuries, Dólar global / DXY. Pressões de alta: Fed / juros dos EUA, Dados econômicos dos EUA.",
     "factors": [
       {
         "factor": "Fed / juros dos EUA",
@@ -42,7 +42,7 @@
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
         "score": 4.58,
-        "evidence_count": 11,
+        "evidence_count": 10,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
@@ -55,7 +55,7 @@
           "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes",
           "Super Quarta: Copom e Fed devem seguir rumos diferentes na última decisão de juros do ano"
         ],
-        "horizon": "10d"
+        "horizon": "90d"
       },
       {
         "factor": "Treasuries",
@@ -174,7 +174,7 @@
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
         "score": 4.58,
-        "evidence_count": 11,
+        "evidence_count": 10,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
@@ -187,7 +187,7 @@
           "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes",
           "Super Quarta: Copom e Fed devem seguir rumos diferentes na última decisão de juros do ano"
         ],
-        "horizon": "10d"
+        "horizon": "90d"
       },
       {
         "factor": "Treasuries",
@@ -267,7 +267,7 @@
   "outlook10": {
     "bias": "ALTA FORTE",
     "confidence": 82,
-    "summary": "Score técnico consolidado: +7.0. PTAX: último pregão +0,86%; 5 pregões +2,28%; 10 pregões -0,18%. USD/BRL no último pregão: +0,86%; momento em 5 pregões: +2,28%. Pressões de baixa: Treasuries, Dólar global / DXY. Pressões de alta: Fed / juros dos EUA, BCB / Selic / Copom, Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, BCB / Selic / Copom, Brasil — fiscal, Dados econômicos dos EUA.",
+    "summary": "Score técnico consolidado: +7.0. PTAX: último pregão +0,86%; 5 pregões +2,28%; 10 pregões -0,18%. USD/BRL no último pregão: +0,86%; momento em 5 pregões: +2,28%. Pressões de baixa: Treasuries, Dólar global / DXY. Pressões de alta: Fed / juros dos EUA, Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, BCB / Selic / Copom, Brasil — fiscal, Dados econômicos dos EUA.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
@@ -313,7 +313,7 @@
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
         "score": 4.58,
-        "evidence_count": 11,
+        "evidence_count": 10,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
@@ -326,7 +326,7 @@
           "Superquarta tem expectativa de Selic mantida em 13,75% no Brasil e de alta de 0,25 ponto dos juros nos EUA, sem cortes",
           "Super Quarta: Copom e Fed devem seguir rumos diferentes na última decisão de juros do ano"
         ],
-        "horizon": "10d"
+        "horizon": "90d"
       },
       {
         "factor": "Treasuries",
@@ -407,7 +407,7 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 14,
-    "raw_news_results": 280,
+    "raw_news_results": 283,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
@@ -490,17 +490,17 @@
   "source_analysis": [
     {
       "source": "InfoMoney",
-      "count": 11,
+      "count": 10,
       "score": 6.3,
       "status": "material",
-      "summary": "11 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "10 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Reuters",
-      "count": 5,
+      "count": 6,
       "score": -0.98,
       "status": "material",
-      "summary": "5 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
+      "summary": "6 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
     },
     {
       "source": "Times Brasil | CNBC",
@@ -588,7 +588,7 @@
     {
       "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
       "source": "Reuters",
-      "published": "09/12/2026 19:43",
+      "published": "09/12/2026 17:40",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
       "relevance": "alta",
       "credibility": 0.98,
@@ -649,8 +649,22 @@
     {
       "title": "Higher rate expectations boost US dollar",
       "source": "Reuters",
-      "published": "10/12/2026 00:01",
+      "published": "10/12/2026 17:58",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+      "relevance": "alta",
+      "credibility": 0.98,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA"
+      ]
+    },
+    {
+      "title": "Dollar holds near 21-month peak as markets brace for Fed hike",
+      "source": "Reuters",
+      "published": "08/12/2026 20:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
       "relevance": "alta",
       "credibility": 0.98,
       "impact": "neutro",
@@ -924,21 +938,6 @@
       "factors": [
         "Fed / juros dos EUA",
         "Dados econômicos dos EUA",
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic",
-      "source": "InfoMoney",
-      "published": "09/12/2026 17:45",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcFJkUFhTWjljTGxaNXB0STljbWgxTTlLNmJvWVJvVFRtVDNtZm1Cb1hjbzBWTFlwUTdOSHoxUktRU1VwUDhCM2dhWGRHaUl1NmhHT3NPa3RjTzVyQW9wbS0xR2FSckpwak1iSXBnY2Q2QVZRcjY3SHZGblZmbG5aSkZjTHJtaVBZR2JxY09hSmwyMDjSAZgBQVVfeXFMTUxFWjhFZEdsMnRibnl0LUxXb2p3OUJXWHJXNE5kaDQ0d1ROZTJEamI4ai1pekJLOHY3bmllb09ub0Zkeldudnp5WHJSZlp4Z2otVXVMNWZaeUs0N25OUy1lVmdpVDdjcG1XZ2JRWm1pNWktUFZSc2lyOUt4WEc0ZnJmTV9KV2NNaGN5RTktYWtZa3dFcE9ZVVI?oc=5",
-      "relevance": "média",
-      "credibility": 0.86,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
         "BCB / Selic / Copom"
       ]
     }
