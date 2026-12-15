@@ -1,41 +1,38 @@
 {
-  "generated_at": "2026-12-15T10:06:52.112495+00:00",
+  "generated_at": "2026-12-15T15:39:14.601039+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
-  "score10": 8.0,
+  "score10": 6.0,
   "market_move": {
-    "material": true,
-    "day_variation_pct": 0.48600344905673776,
-    "momentum_5_pct": 1.7282121821323937,
-    "momentum_10_pct": 3.9368660024143853,
+    "material": false,
+    "day_variation_pct": 0.1109454633706708,
+    "momentum_5_pct": 0.0415757197796518,
+    "momentum_10_pct": 3.706497144704235,
     "explanation_status": "material"
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 23 fonte(s) independente(s). Principais vetores de ALTA/risco: Fed / juros dos EUA, Treasuries, BCB / Selic / Copom, Brasil — fiscal.",
-    "today_summary": "USD/BRL no último pregão: +0,49%; momento em 5 pregões: +1,73%. Pressões de alta: Fed / juros dos EUA, Treasuries, Dólar global / DXY.",
+    "summary": "A leitura reuniu 29 evidência(s) em 18 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: Dados econômicos dos EUA. Principais vetores de ALTA/risco: Fed / juros dos EUA, Dólar global / DXY, Treasuries, BCB / Selic / Copom.",
+    "today_summary": "USD/BRL no último pregão: +0,11%; momento em 5 pregões: +0,04%. Pressões de alta: Fed / juros dos EUA, Dólar global / DXY, Treasuries.",
     "factors": [
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 6.88,
-        "evidence_count": 15,
+        "score": 3.9,
+        "evidence_count": 14,
         "quantitative_count": 1,
         "sources": [
           "Benzinga",
+          "Bloomberg",
           "Bloomberg Línea Brasil",
-          "Bloomberg.com",
+          "CNN Brasil",
           "Coinpaper",
           "FXEmpire",
           "FXStreet",
           "Federal Reserve",
-          "Forbes Brasil",
           "InfoMoney",
           "Mining.com",
           "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tmgm.com",
-          "富途牛牛"
+          "VT Markets"
         ],
         "examples": [
           "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
@@ -45,10 +42,10 @@
         "horizon": "10d"
       },
       {
-        "factor": "Treasuries",
+        "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 4.06,
-        "evidence_count": 14,
+        "score": 2.32,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
           "Benzinga",
@@ -60,11 +57,34 @@
           "FXStreet",
           "Mining.com",
           "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tmgm.com",
-          "www.tokenpost.com",
-          "富途牛牛"
+          "TradingView",
+          "VT Markets"
+        ],
+        "examples": [
+          "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
+          "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+          "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Treasuries",
+        "impact": "alta",
+        "score": 2.32,
+        "evidence_count": 11,
+        "quantitative_count": 0,
+        "sources": [
+          "Benzinga",
+          "Bloomberg",
+          "Bloomberg.com",
+          "CoinDesk",
+          "Coinpaper",
+          "FXEmpire",
+          "FXStreet",
+          "Mining.com",
+          "Tekedia",
+          "TradingView",
+          "VT Markets"
         ],
         "examples": [
           "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
@@ -76,37 +96,32 @@
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.46,
-        "evidence_count": 10,
+        "score": 2.18,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
-          "ADVFN",
+          "CNN Brasil",
           "Estadão",
-          "Forbes Brasil",
           "InfoMoney",
-          "Revista Oeste",
-          "Times Brasil | CNBC"
+          "UOL Economia"
         ],
         "examples": [
-          "Dólar volta a operar em alta após decisões de juros no Brasil e nos EUA",
-          "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
+          "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
+          "Ibovespa cai 3% na semana com repercussão do pacote fiscal e decisões de juros"
         ],
         "horizon": "90d"
       },
       {
         "factor": "Brasil — fiscal",
         "impact": "alta",
-        "score": 3.46,
-        "evidence_count": 8,
+        "score": 1.72,
+        "evidence_count": 4,
         "quantitative_count": 0,
         "sources": [
-          "ADVFN",
           "Estadão",
           "Exame",
-          "Forbes Brasil",
-          "InfoMoney",
-          "Revista Oeste"
+          "InfoMoney"
         ],
         "examples": [
           "Ibovespa cai 3% na semana com repercussão do pacote fiscal e decisões de juros",
@@ -116,47 +131,20 @@
         "horizon": "90d"
       },
       {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 2.9,
-        "evidence_count": 13,
-        "quantitative_count": 0,
-        "sources": [
-          "Benzinga",
-          "Bloomberg",
-          "Bloomberg.com",
-          "CoinDesk",
-          "Coinpaper",
-          "FXEmpire",
-          "FXStreet",
-          "Mining.com",
-          "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tokenpost.com",
-          "富途牛牛"
-        ],
-        "examples": [
-          "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
-          "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
-          "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%"
-        ],
-        "horizon": "10d"
-      },
-      {
         "factor": "Dados econômicos dos EUA",
-        "impact": "neutro",
-        "score": 0.0,
-        "evidence_count": 3,
+        "impact": "baixa",
+        "score": -0.36,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
+          "CNN Brasil",
           "Estadão",
-          "Revista Oeste"
+          "InfoMoney"
         ],
         "examples": [
-          "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
+          "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
           "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Dólar começa sessão em alta com Copom, pacote fiscal e inflação nos EUA"
+          "Meta da inflação está longe e BC deve manter Selic alta, diz economista"
         ],
         "horizon": "90d"
       },
@@ -164,27 +152,15 @@
         "factor": "Commodities / petróleo",
         "impact": "neutro",
         "score": 0.0,
-        "evidence_count": 1,
+        "evidence_count": 2,
         "quantitative_count": 0,
         "sources": [
-          "CoinDesk"
+          "CoinDesk",
+          "TradingView"
         ],
         "examples": [
-          "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Geopolítica / comércio",
-        "impact": "neutro",
-        "score": 0.0,
-        "evidence_count": 1,
-        "quantitative_count": 0,
-        "sources": [
-          "www.tokenpost.com"
-        ],
-        "examples": [
-          "VanEck Links Emerging-Market Bond Risks to Dollar Strength and Geopolitics"
+          "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints",
+          "Bitcoin Falls Below $44,000 as Dollar Rally and China Data Trigger Sell-Off"
         ],
         "horizon": "10d"
       }
@@ -193,25 +169,22 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 6.88,
-        "evidence_count": 15,
+        "score": 3.9,
+        "evidence_count": 14,
         "quantitative_count": 1,
         "sources": [
           "Benzinga",
+          "Bloomberg",
           "Bloomberg Línea Brasil",
-          "Bloomberg.com",
+          "CNN Brasil",
           "Coinpaper",
           "FXEmpire",
           "FXStreet",
           "Federal Reserve",
-          "Forbes Brasil",
           "InfoMoney",
           "Mining.com",
           "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tmgm.com",
-          "富途牛牛"
+          "VT Markets"
         ],
         "examples": [
           "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
@@ -221,10 +194,10 @@
         "horizon": "10d"
       },
       {
-        "factor": "Treasuries",
+        "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 4.06,
-        "evidence_count": 14,
+        "score": 2.32,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
           "Benzinga",
@@ -236,11 +209,34 @@
           "FXStreet",
           "Mining.com",
           "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tmgm.com",
-          "www.tokenpost.com",
-          "富途牛牛"
+          "TradingView",
+          "VT Markets"
+        ],
+        "examples": [
+          "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
+          "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+          "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Treasuries",
+        "impact": "alta",
+        "score": 2.32,
+        "evidence_count": 11,
+        "quantitative_count": 0,
+        "sources": [
+          "Benzinga",
+          "Bloomberg",
+          "Bloomberg.com",
+          "CoinDesk",
+          "Coinpaper",
+          "FXEmpire",
+          "FXStreet",
+          "Mining.com",
+          "Tekedia",
+          "TradingView",
+          "VT Markets"
         ],
         "examples": [
           "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
@@ -252,37 +248,32 @@
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.46,
-        "evidence_count": 10,
+        "score": 2.18,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
-          "ADVFN",
+          "CNN Brasil",
           "Estadão",
-          "Forbes Brasil",
           "InfoMoney",
-          "Revista Oeste",
-          "Times Brasil | CNBC"
+          "UOL Economia"
         ],
         "examples": [
-          "Dólar volta a operar em alta após decisões de juros no Brasil e nos EUA",
-          "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
+          "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
+          "Ibovespa cai 3% na semana com repercussão do pacote fiscal e decisões de juros"
         ],
         "horizon": "90d"
       },
       {
         "factor": "Brasil — fiscal",
         "impact": "alta",
-        "score": 3.46,
-        "evidence_count": 8,
+        "score": 1.72,
+        "evidence_count": 4,
         "quantitative_count": 0,
         "sources": [
-          "ADVFN",
           "Estadão",
           "Exame",
-          "Forbes Brasil",
-          "InfoMoney",
-          "Revista Oeste"
+          "InfoMoney"
         ],
         "examples": [
           "Ibovespa cai 3% na semana com repercussão do pacote fiscal e decisões de juros",
@@ -292,92 +283,74 @@
         "horizon": "90d"
       },
       {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 2.9,
-        "evidence_count": 13,
+        "factor": "Dados econômicos dos EUA",
+        "impact": "baixa",
+        "score": -0.36,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
-          "Benzinga",
-          "Bloomberg",
-          "Bloomberg.com",
-          "CoinDesk",
-          "Coinpaper",
-          "FXEmpire",
-          "FXStreet",
-          "Mining.com",
-          "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tokenpost.com",
-          "富途牛牛"
+          "CNN Brasil",
+          "Estadão",
+          "InfoMoney"
         ],
         "examples": [
-          "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
-          "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
-          "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%"
+          "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
+          "Meta da inflação está longe e BC deve manter Selic alta, diz economista"
         ],
-        "horizon": "10d"
+        "horizon": "90d"
       }
     ]
   },
   "outlook10": {
     "bias": "ALTA FORTE",
     "confidence": 82,
-    "summary": "Score técnico consolidado: +8.0. PTAX: último pregão +0,49%; 5 pregões +1,73%; 10 pregões +3,94%. USD/BRL no último pregão: +0,49%; momento em 5 pregões: +1,73%. Pressões de alta: Fed / juros dos EUA, Treasuries, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Treasuries, BCB / Selic / Copom, Brasil — fiscal.",
+    "summary": "Score técnico consolidado: +6.0. PTAX: último pregão +0,11%; 5 pregões +0,04%; 10 pregões +3,71%. USD/BRL no último pregão: +0,11%; momento em 5 pregões: +0,04%. Pressões de alta: Fed / juros dos EUA, Dólar global / DXY, Treasuries. Fatores que podem pressionar o USD/BRL para BAIXO: Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Dólar global / DXY, Treasuries, BCB / Selic / Copom.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
       "Bloomberg.com",
       "Bloomberg",
       "Bloomberg Línea Brasil",
-      "Times Brasil | CNBC",
       "Estadão",
       "InfoMoney",
+      "CNN Brasil",
+      "UOL Economia",
       "Exame",
       "Coinpaper",
       "Tekedia",
-      "www.suaralandak.co.id",
       "FXEmpire",
       "Mining.com",
       "Benzinga",
       "VT Markets",
       "FXStreet",
       "CoinDesk",
-      "富途牛牛",
-      "www.tokenpost.com",
-      "Forbes Brasil",
-      "Revista Oeste",
-      "ADVFN",
-      "www.tmgm.com"
+      "TradingView"
     ]
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Treasuries, BCB / Selic / Copom, Brasil — fiscal.",
+    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Dólar global / DXY, Treasuries, BCB / Selic / Copom.",
     "drivers": [
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 6.88,
-        "evidence_count": 15,
+        "score": 3.9,
+        "evidence_count": 14,
         "quantitative_count": 1,
         "sources": [
           "Benzinga",
+          "Bloomberg",
           "Bloomberg Línea Brasil",
-          "Bloomberg.com",
+          "CNN Brasil",
           "Coinpaper",
           "FXEmpire",
           "FXStreet",
           "Federal Reserve",
-          "Forbes Brasil",
           "InfoMoney",
           "Mining.com",
           "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tmgm.com",
-          "富途牛牛"
+          "VT Markets"
         ],
         "examples": [
           "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
@@ -387,10 +360,10 @@
         "horizon": "10d"
       },
       {
-        "factor": "Treasuries",
+        "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 4.06,
-        "evidence_count": 14,
+        "score": 2.32,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
           "Benzinga",
@@ -402,11 +375,34 @@
           "FXStreet",
           "Mining.com",
           "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tmgm.com",
-          "www.tokenpost.com",
-          "富途牛牛"
+          "TradingView",
+          "VT Markets"
+        ],
+        "examples": [
+          "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
+          "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+          "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%"
+        ],
+        "horizon": "10d"
+      },
+      {
+        "factor": "Treasuries",
+        "impact": "alta",
+        "score": 2.32,
+        "evidence_count": 11,
+        "quantitative_count": 0,
+        "sources": [
+          "Benzinga",
+          "Bloomberg",
+          "Bloomberg.com",
+          "CoinDesk",
+          "Coinpaper",
+          "FXEmpire",
+          "FXStreet",
+          "Mining.com",
+          "Tekedia",
+          "TradingView",
+          "VT Markets"
         ],
         "examples": [
           "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
@@ -418,37 +414,32 @@
       {
         "factor": "BCB / Selic / Copom",
         "impact": "alta",
-        "score": 3.46,
-        "evidence_count": 10,
+        "score": 2.18,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
-          "ADVFN",
+          "CNN Brasil",
           "Estadão",
-          "Forbes Brasil",
           "InfoMoney",
-          "Revista Oeste",
-          "Times Brasil | CNBC"
+          "UOL Economia"
         ],
         "examples": [
-          "Dólar volta a operar em alta após decisões de juros no Brasil e nos EUA",
-          "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
+          "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
+          "Ibovespa cai 3% na semana com repercussão do pacote fiscal e decisões de juros"
         ],
         "horizon": "90d"
       },
       {
         "factor": "Brasil — fiscal",
         "impact": "alta",
-        "score": 3.46,
-        "evidence_count": 8,
+        "score": 1.72,
+        "evidence_count": 4,
         "quantitative_count": 0,
         "sources": [
-          "ADVFN",
           "Estadão",
           "Exame",
-          "Forbes Brasil",
-          "InfoMoney",
-          "Revista Oeste"
+          "InfoMoney"
         ],
         "examples": [
           "Ibovespa cai 3% na semana com repercussão do pacote fiscal e decisões de juros",
@@ -458,32 +449,22 @@
         "horizon": "90d"
       },
       {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 2.9,
-        "evidence_count": 13,
+        "factor": "Dados econômicos dos EUA",
+        "impact": "baixa",
+        "score": -0.36,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
-          "Benzinga",
-          "Bloomberg",
-          "Bloomberg.com",
-          "CoinDesk",
-          "Coinpaper",
-          "FXEmpire",
-          "FXStreet",
-          "Mining.com",
-          "Tekedia",
-          "VT Markets",
-          "www.suaralandak.co.id",
-          "www.tokenpost.com",
-          "富途牛牛"
+          "CNN Brasil",
+          "Estadão",
+          "InfoMoney"
         ],
         "examples": [
-          "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
-          "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
-          "US Dollar Index Hits 21-Month High as January Fed Rate Hike Odds Surge Above 80%"
+          "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
+          "Meta da inflação está longe e BC deve manter Selic alta, diz economista"
         ],
-        "horizon": "10d"
+        "horizon": "90d"
       }
     ],
     "confidence": 82
@@ -491,31 +472,26 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 12,
-    "raw_news_results": 202,
+    "raw_news_results": 214,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Bloomberg.com",
       "Bloomberg",
       "Bloomberg Línea Brasil",
-      "Times Brasil | CNBC",
       "Estadão",
       "InfoMoney",
+      "CNN Brasil",
+      "UOL Economia",
       "Exame",
       "Coinpaper",
       "Tekedia",
-      "www.suaralandak.co.id",
       "FXEmpire",
       "Mining.com",
       "Benzinga",
       "VT Markets",
       "FXStreet",
       "CoinDesk",
-      "富途牛牛",
-      "www.tokenpost.com",
-      "Forbes Brasil",
-      "Revista Oeste",
-      "ADVFN",
-      "www.tmgm.com"
+      "TradingView"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -538,13 +514,16 @@
       "name": "Bloomberg Línea Brasil"
     },
     {
-      "name": "Times Brasil | CNBC"
-    },
-    {
       "name": "Estadão"
     },
     {
       "name": "InfoMoney"
+    },
+    {
+      "name": "CNN Brasil"
+    },
+    {
+      "name": "UOL Economia"
     },
     {
       "name": "Exame"
@@ -554,9 +533,6 @@
     },
     {
       "name": "Tekedia"
-    },
-    {
-      "name": "www.suaralandak.co.id"
     },
     {
       "name": "FXEmpire"
@@ -577,22 +553,7 @@
       "name": "CoinDesk"
     },
     {
-      "name": "富途牛牛"
-    },
-    {
-      "name": "www.tokenpost.com"
-    },
-    {
-      "name": "Forbes Brasil"
-    },
-    {
-      "name": "Revista Oeste"
-    },
-    {
-      "name": "ADVFN"
-    },
-    {
-      "name": "www.tmgm.com"
+      "name": "TradingView"
     }
   ],
   "sources_checked": [
@@ -612,13 +573,16 @@
       "name": "Bloomberg Línea Brasil"
     },
     {
-      "name": "Times Brasil | CNBC"
-    },
-    {
       "name": "Estadão"
     },
     {
       "name": "InfoMoney"
+    },
+    {
+      "name": "CNN Brasil"
+    },
+    {
+      "name": "UOL Economia"
     },
     {
       "name": "Exame"
@@ -628,9 +592,6 @@
     },
     {
       "name": "Tekedia"
-    },
-    {
-      "name": "www.suaralandak.co.id"
     },
     {
       "name": "FXEmpire"
@@ -651,48 +612,47 @@
       "name": "CoinDesk"
     },
     {
-      "name": "富途牛牛"
-    },
-    {
-      "name": "www.tokenpost.com"
-    },
-    {
-      "name": "Forbes Brasil"
-    },
-    {
-      "name": "Revista Oeste"
-    },
-    {
-      "name": "ADVFN"
-    },
-    {
-      "name": "www.tmgm.com"
+      "name": "TradingView"
     }
   ],
   "source_analysis": [
     {
       "source": "InfoMoney",
-      "count": 4,
+      "count": 6,
       "score": 2.58,
       "status": "material",
-      "summary": "4 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "6 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Estadão",
       "count": 3,
-      "score": 0.0,
+      "score": 0.88,
       "status": "material",
-      "summary": "3 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "3 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Bloomberg.com",
+      "source": "CNN Brasil",
+      "count": 3,
+      "score": -1.24,
+      "status": "material",
+      "summary": "3 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
+    },
+    {
+      "source": "Bloomberg",
       "count": 2,
       "score": 0.96,
       "status": "material",
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Bloomberg",
+      "source": "UOL Economia",
+      "count": 2,
+      "score": 0.82,
+      "status": "material",
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+    },
+    {
+      "source": "Bloomberg.com",
       "count": 1,
       "score": 0.0,
       "status": "material",
@@ -706,25 +666,11 @@
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Times Brasil | CNBC",
-      "count": 1,
-      "score": 0.0,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
-    },
-    {
       "source": "Exame",
       "count": 1,
       "score": 0.0,
       "status": "material",
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
-    },
-    {
-      "source": "Coinpaper",
-      "count": 1,
-      "score": 0.58,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     }
   ],
   "sources_monitored_not_ingested": [
@@ -740,8 +686,8 @@
   "signals": [
     {
       "name": "Momento da PTAX",
-      "score": 4,
-      "detail": "5 pregões +1,73%; 10 pregões +3,94%; último pregão +0,49%."
+      "score": 2,
+      "detail": "5 pregões +0,04%; 10 pregões +3,71%; último pregão +0,11%."
     },
     {
       "name": "Sinalização do Federal Reserve",
@@ -751,7 +697,7 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 22 fonte(s) aproveitada(s), 12/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 17 fonte(s) aproveitada(s), 12/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -787,7 +733,7 @@
     },
     {
       "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "15/12/2026 01:14",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
       "relevance": "alta",
@@ -814,27 +760,13 @@
       ]
     },
     {
-      "title": "Dólar volta a operar em alta após decisões de juros no Brasil e nos EUA",
-      "source": "Times Brasil | CNBC",
-      "published": "10/12/2026 09:43",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTNDUE84TjhwNjFZRDl4VVJSNGNrSEJwVTRLUVNQaThodWdhOWlRdDZ4a3IxT3hMM080SGdtNHEwQ0V5ck9IcVhMdmFSWnA4Y1B3cklSZFh3ZjM3SGg3UlZxWlV4LW8wOG9FRHlYOFdYWm83R1RHbTdSUGFYbEh4bklUVGxVdzlsUVBzdmdlX2dpVkEwa25XZkhXcThveFQ3MWg0NUFaT3hHUQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.9,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Ibovespa hoje: ata do Copom e inflação nos EUA podem mudar as apostas para os juros",
+      "title": "Ibovespa hoje tem leve alta e dólar sobe a R$ 5,79 de olho em ata do Copom e inflação nos EUA",
       "source": "Estadão",
-      "published": "15/12/2026 04:30",
+      "published": "15/12/2026 10:49",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5",
-      "relevance": "média",
+      "relevance": "alta",
       "credibility": 0.88,
-      "impact": "neutro",
+      "impact": "alta",
       "horizon": "90d",
       "theme": "BCB / Selic / Copom",
       "factors": [
@@ -845,7 +777,7 @@
     {
       "title": "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
       "source": "Estadão",
-      "published": "14/12/2026 13:46",
+      "published": "14/12/2026 09:11",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFUzZkhOT2gtRzJwNnozM1g4QUNkUldrUkhhNEk0NE1OVXprOHdOSFF2NEp5UzlRZmI1S3lsVkN1cnlFMDU0XzhEdFl0R0VxSnlnYk9yOFZEODIzX0xQeVZLVUcyMUw4UmN4OXp5YXN2ZVAtQnRPNlNObUJSYzE3UUF6MGo1SVlRLTFuMmotM0ZzN0REU2M5VlNhcXhFYjdPbFIzeHV3bFVlVWJZTTA4VXR0WWFMcVlLTElSV19oUmVObmh2amV4ei15WEMzYnpkVXVieWVhVHNKV1FDMjF1YlBZUdIB6AFBVV95cUxPcVZRUXN5Z2tCNU1YU2ZyUnAyOXBvNy1WMWJieEo4UmJBRWVpZlpSeUVJNW5rS1lpam9Rc2RNYnFjNTJNREhSVnNuQUpoYXlGSksybGx6RFBLZ1o4cHI0dGRlRWFtYlFmajdsUzdrT05OODdaRmRwUXZwVnk5dDNzNFE4N3FpemV6TnN1cG93S3dDWWpONWtyX3pIM3dYSjY5Mmw2ZjdoMlFPb2RTbHFIdDhUcEFUWEZiVlNwM1FtYWRVbWtxbWJMcm1CU084VlJxREc2V1doZmpKckxkNGs0QnlUZm02ZUxJ?oc=5",
       "relevance": "média",
       "credibility": 0.88,
@@ -917,18 +849,119 @@
       ]
     },
     {
-      "title": "Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força",
+      "title": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta terça",
       "source": "InfoMoney",
-      "published": "11/12/2026 16:45",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONTRkMnJEMjlmMkthVWpYWGNheDY4d2RKQmNITDdtbTJMU2ZqaHhTWGZ2aTFSYk5xVXFKNWpoaVNHY21fR2FiSmY5dktFeXVfdzFwbDN1V2NwTThtRWNqSnQtMUhKNXF1TGhST3Qtd01rQ0g1b0pvMXFNLVJKbEhIMHYyenY0aWoyN25oZVc5M2lMb05mcFNXUlB0SWl4dV9fQWR4LXNyZkxsLW14Vk5QNTh2ZGZmMWJhSGfSAb8BQVVfeXFMTUdrTXVDRmhoTm9reDBWQmZsZWtBOXFvN3prUjQ4UXU2MjdFaUxTVUtKWlZTNFhaclZRVFpjU2l4dmdRd1o5ZDNUWndwYlYtNGlLZ2hxOWphTEsyTHJyMzBYU1AxemV3LURkdzVEb0QtTk9nUUREZ3NHWFJMM19HRGxOMnlCZU1XUlNpRVdZeF9SU1RXN0EyZGZ5YjNNdHJ1UjJCRGpCSEJrYVlnbXpsYTFSdVpaOGVqV2p1em91Zmc?oc=5",
+      "published": "15/12/2026 09:53",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA"
+      ]
+    },
+    {
+      "title": "Bolsa renova mínima desde janeiro com pressão da Vale; dólar vai a R$ 5,77",
+      "source": "CNN Brasil",
+      "published": "14/12/2026 13:30",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOFBGSTc0Wl9raFNOZVE4eWhEQ0oxUkNydXV4X3Z5WnJORllmRXF3STQ5OTFOZjNEenAzZXJ5c1ZmOHBvX2hnQS1hOXlYOXJEUWJzTDVVZjhXWnJ5bUVFbDA3bFg2NWdYTHVFS2VuS2NkYVFHNjJtY2FSOEVQaVIzeHZDZWZ4dzZPLUQ3SHB2NjhicDZNVTkyQVBEeXBWVUx2cGxVVkhR?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA"
+      ]
+    },
+    {
+      "title": "Dólar oscila perto da estabilidade enquanto mercado digere ata do Copom",
+      "source": "InfoMoney",
+      "published": "15/12/2026 09:25",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNIbVk3UUV1LURsdEczNmlIZ3RYaUtJN0phTGZuNXBqeWkxakYtb2V1S3pIOW81MXJEVnRxaC0tTnc4dmV0XzdzNEpoSVJKdnhtVExnN3ljS0RVSVdrSDZnWVJLS2xTaDVFUERnRnRqZWx5anpZMnFXRE1waDRsemx2Wkh5ellXWDduaTVRQm9neTNFSmkxM1VHYS3SAaIBQVVfeXFMUDBzam5heVQ0U1RMcURNM2dFSkt6OTVIT2NxeENCYkNaUzVIaFo3ejhLNVFySGQxSTVrYVdOcjN6ZnNnR1ZEaDFWU2wyWi15Y19fYURieEJ3bmtWLVN3aFFkRnFIUzZqc3BCSjdyeU5uUUhfZlVGSkpXdHJfYS1jY042bGFndzlHWkJDczgwQlJaTEszbmRXTlQ3Rnl1ZTU4TVVR?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Meta da inflação está longe e BC deve manter Selic alta, diz economista",
+      "source": "CNN Brasil",
+      "published": "13/12/2026 10:05",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY2wwdEg2R09Ebi1fbTc1MzVOMUJZWFlBWkFsNkNKeHBiYWwwckZpeEFNSkNjRXpCUUlQLXEtZXA5OEp1TURZZTNlaEt4T3E2T0N2MXg5MmttdEFVd0hBMjJhUWMyWDgteHprdlZmaXVZWEtobGdObnFGb2xpbnltZGU1aVZZbmhnTkN3V2thODJ6MXJPMWJSSTl6WV9NTkNHU3VSRENMZUg4eVpqeHZSTW5JWlZmdlFLZGdJSTdUMVE2aU5YTXZqTQ?oc=5",
+      "relevance": "média",
+      "credibility": 0.86,
+      "impact": "baixa",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Inflação ainda pesa e analistas veem corte de juro no 2º semestre de 2027",
+      "source": "CNN Brasil",
+      "published": "15/12/2026 10:50",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZHNsRTJ0cFdPWnNLT1I3YTNta0NUSkhGVFluY242UTRPbWJkNldBLUk1eURzeDJ1dlpwS2hGU0IwWW9sX3ktN29MQU50NlNMd2diSExxWm1NbTJWNUpOLTFvazFxMmQ0eHZIUE92MllEWk5GY1g3U1VoTFEyeUlwRkpLWkZRNWFGS2N0ZmdLTVRxMFB4Wl9nbFhEcWd6R2VqSTZVTUNaS25IMHFvZFhjRXE5Nm1uTGliQ2s4ZmdSUW40RHUwOW1IWXZ6UG8?oc=5",
       "relevance": "média",
       "credibility": 0.86,
       "impact": "neutro",
       "horizon": "90d",
       "theme": "BCB / Selic / Copom",
       "factors": [
-        "BCB / Selic / Copom",
-        "Brasil — fiscal"
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
+      "source": "InfoMoney",
+      "published": "15/12/2026 10:19",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
+      "relevance": "média",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Dólar avança e Bolsa cai com ata do Copom sinalizando manutenção dos juros",
+      "source": "UOL Economia",
+      "published": "15/12/2026 09:26",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTVISl9wOTVfUXFjS2dvb2tiWXBSQk9kVWtiS2lVa3lvV1VHQWhIbm5FWWxyU1pJd2NVSk56SlFIcjk4SkR4dU1tTF80YzhBVE5hQWtKb1JCREU0X3NlMlNYSkxuWElHTG51Vzc3dzUtSldCcXgxS0RwX2FLdVpDVzBBZEhILWVzY0tFOFpuenc1OEk0akR5dDFreU9sMGU0QW5OTkJsNnJjRTlWT0VhRnJYYUhHQQ?oc=5",
+      "relevance": "alta",
+      "credibility": 0.82,
+      "impact": "alta",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Dólar tem oscilações limitadas ante o real com ata do Copom e exterior no radar",
+      "source": "UOL Economia",
+      "published": "15/12/2026 09:17",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXpYQWxxUVI3WkpOTjItLXBHdVJOM1VXbEhHQkIwcmFidkJRVm9SMEd5X1VkSVJkSzlrSElWamtfREVuNnp3V0VJUWlQTVNrWDZXb05ENjJ4dkY5V0hTUnVpMDZvczdVRU1nbWlVRlJfQmJzc3F3SFJqX1FsRnVmc1puRVhuZU5IQzFQZHJ6X01ZZEwwUG1nbm9GWDZvVHpQbjZjMjZSZDFrSEk4bzByVEhR?oc=5",
+      "relevance": "alta",
+      "credibility": 0.82,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom"
       ]
     },
     {
@@ -966,22 +999,6 @@
       "source": "Tekedia",
       "published": "14/12/2026 18:20",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelh2c0pKRlRiVDdQWFpoUUxsZmtlWGVORXBDQXdMY0VxMUNQWTItbURwN0pVdE40TG5rOUlnRWwySmxwVXc5aUNWRkJ1dDlQaHNGU2VhMkZPa1RJWGdySy11cG5tTU9ZVjBVMTJPeUhnVEhMMmdSNEN4ZDg5T0piZDdIMzFfUThEaERPdnBBNGlpclJEUFUwbm1IQ3BpZmYxTmxxWXZpczgwTXFzejlUOXNpN0YtdmNKSEhN?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Fed Policy Strengthens Dollar as Major Central Banks Weigh Rate Hikes",
-      "source": "www.suaralandak.co.id",
-      "published": "15/12/2026 01:33",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82Z2lJV2h6QTRaS1p6TGFSdzBHY29UeENWbWZuNGtmZjh3VFhMUVc1em92UnB0N1REZjVDZWFpd2VMVTh3LUgwdlhYbW9rY2wyU3l3WXVNOGJnQTE0VmxMYXlGcUhKQmF5b3dvVGt4Sk5kNThGc0dEVw?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
@@ -1039,86 +1056,6 @@
         "Dólar global / DXY",
         "Fed / juros dos EUA",
         "Treasuries"
-      ]
-    },
-    {
-      "title": "Dollar Index hovers near 21-month high as Fed hike bets and safe-haven demand build",
-      "source": "VT Markets",
-      "published": "15/12/2026 02:34",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWVhuWUVOMlVVYXlvaElBRkd2TGhpSTRHVmJBOEdKbHlzVHg3TndmcVBPX2F3YzY1RHBwUTJxUGNOMGh2RWVINHBLeTRkYlVRekZ1WnVWUFRwWFJ2UElrN2QxeTgwODJoYUVmanZaUlpRZ3lPMGVVSVJSNkwtTWtzYU5CWTdHWURjWjFZZThwSkEwZXlmV0pRVzZLNUxKMjk0Q1VSTzNxbnk0dEt6ZHU4WHRtWHFuUDl4QW9BT3hYWjlfUGdTU3VXRA?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "US Dollar sits near its 21-month record high with 80% odds of a January Fed hike",
-      "source": "FXStreet",
-      "published": "14/12/2026 10:43",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzJqVV9KNGlrNWM4SmhZaVpmQTFRLW9YRmhJcE5PbGdhZ3hGclRUbVpjazhZNkpCZGpybUNMc2VYU1ZSWEdfaGdWN0ZHS1huM1RHZHV0RUswbi1iWXM3T2p2UkJNNXlYUzJBancwSk9OUWhKZTlVaWN4eEg2ZDZfX3ZKUjRCc2xMeTVZT0JkcDVUd2lZa1FhUXRXS1dqWXdFWDNndjdtZVdXa19Kb1RBQ0o1Vm92UlR4Rng4NndKbkZXZUJq?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints",
-      "source": "CoinDesk",
-      "published": "15/12/2026 03:53",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHVBSVg3Y002SEdQbUItVGxyQ1ZXelF0MlRYS25qSUtnc0ZHSzZxbW9qc1B3dzFiaFNkcXphVHh2elVpWk1mUmExSmJET0NIVFVxbmprQmpEb1Yxc3BKUkNVeFVrV3dlWW5WUGFDcHdDT0NTVjc4Q1NqNmY4S0NNVmhRRGxBUFc2Y2FVa3NwQzFwc1RRY3U4VmlCNHBuVjJFQ3dKZDZhM0gzbFJNYWVEZ1V3S0liYnNjaGJpVkVoQktodmNWNG4zSkhGV2kydkZTMEVNcnlRbw?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Commodities / petróleo"
-      ]
-    },
-    {
-      "title": "The \"sell the U.S.\" narrative is fading! AI-driven prosperity and high interest rates are underpinning a strong-dollar cycle, with Wall Street betting on a continued rally.",
-      "source": "富途牛牛",
-      "published": "13/12/2026 20:57",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjh5Q3N1T2NvWlRSNm1PY1NWMHFnWWtlMklFOUItRnd0UjV0NkE5MVhrUk41anYwaEdqc2YtRms1QS11eFRCRnBSNjVCaDVwNVcxckdIOVRfNEx4TmtfMlVfM2hmWkl0cXpfeTl2MEhxWHFmTnBPUEhERFNybmJ5UXU2Y1FTbmVCMVUyQzBLZURSQXJTRUZEX1lEamNRZDBs?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "VanEck Links Emerging-Market Bond Risks to Dollar Strength and Geopolitics",
-      "source": "www.tokenpost.com",
-      "published": "14/12/2026 23:35",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tcDFTSzczUE9qaWxMdjNLSHlQaXZoamhNc2F2U01FUk1FLTkzT0ZHVEVvSjI0SWc1amlQVU9SU2I5S1kyMFhEQTBJamtmc1pBdmFWVGdCbGlPQQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Geopolítica / comércio"
       ]
     }
   ]
