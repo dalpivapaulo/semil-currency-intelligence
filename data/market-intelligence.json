@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T01:47:43.446842+00:00",
+  "generated_at": "2026-12-17T01:54:04.418864+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
-  "score10": 6.29,
+  "score10": 5.71,
   "market_move": {
     "material": true,
     "day_variation_pct": -0.3058685283749307,
@@ -17,15 +17,14 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 5.47,
-        "evidence_count": 13,
+        "score": 4.89,
+        "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
           "BPMoney",
           "Bloomberg",
           "Bloomberg Línea Brasil",
           "CNN Brasil",
-          "FXEmpire",
           "Federal Reserve",
           "InfoMoney",
           "Mining.com",
@@ -41,13 +40,12 @@
       {
         "factor": "Treasuries",
         "impact": "baixa",
-        "score": -1.3,
-        "evidence_count": 10,
+        "score": -1.88,
+        "evidence_count": 9,
         "quantitative_count": 0,
         "sources": [
           "Bloomberg",
           "CNN Brasil",
-          "FXEmpire",
           "Investing.com",
           "Mining.com",
           "Reuters",
@@ -64,12 +62,11 @@
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
-        "score": -1.24,
-        "evidence_count": 8,
+        "score": -1.82,
+        "evidence_count": 7,
         "quantitative_count": 0,
         "sources": [
           "Bloomberg",
-          "FXEmpire",
           "Investing.com",
           "Mining.com",
           "Reuters",
@@ -86,19 +83,20 @@
         "factor": "BCB / Selic / Copom",
         "impact": "baixa",
         "score": -1.0,
-        "evidence_count": 10,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
           "BPMoney",
           "CNN Brasil",
           "Estadão",
           "InfoMoney",
+          "Times Brasil | CNBC",
           "UOL Economia"
         ],
         "examples": [
+          "Taxas de juros adotam viés de alta com dólar, após quedas recentes",
           "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado"
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
         ],
         "horizon": "90d"
       },
@@ -156,15 +154,14 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 5.47,
-        "evidence_count": 13,
+        "score": 4.89,
+        "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
           "BPMoney",
           "Bloomberg",
           "Bloomberg Línea Brasil",
           "CNN Brasil",
-          "FXEmpire",
           "Federal Reserve",
           "InfoMoney",
           "Mining.com",
@@ -180,13 +177,12 @@
       {
         "factor": "Treasuries",
         "impact": "baixa",
-        "score": -1.3,
-        "evidence_count": 10,
+        "score": -1.88,
+        "evidence_count": 9,
         "quantitative_count": 0,
         "sources": [
           "Bloomberg",
           "CNN Brasil",
-          "FXEmpire",
           "Investing.com",
           "Mining.com",
           "Reuters",
@@ -203,12 +199,11 @@
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
-        "score": -1.24,
-        "evidence_count": 8,
+        "score": -1.82,
+        "evidence_count": 7,
         "quantitative_count": 0,
         "sources": [
           "Bloomberg",
-          "FXEmpire",
           "Investing.com",
           "Mining.com",
           "Reuters",
@@ -225,19 +220,20 @@
         "factor": "BCB / Selic / Copom",
         "impact": "baixa",
         "score": -1.0,
-        "evidence_count": 10,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
           "BPMoney",
           "CNN Brasil",
           "Estadão",
           "InfoMoney",
+          "Times Brasil | CNBC",
           "UOL Economia"
         ],
         "examples": [
+          "Taxas de juros adotam viés de alta com dólar, após quedas recentes",
           "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado"
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
         ],
         "horizon": "90d"
       },
@@ -258,9 +254,9 @@
     ]
   },
   "outlook10": {
-    "bias": "ALTA FORTE",
+    "bias": "ALTA MODERADA",
     "confidence": 82,
-    "summary": "Score técnico consolidado: +6.3. PTAX: último pregão -0,31%; 5 pregões +1,47%; 10 pregões +3,18%. USD/BRL no último pregão: -0,31%; momento em 5 pregões: +1,47%. Pressões de baixa: Treasuries, Dólar global / DXY. Pressões de alta: Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY, BCB / Selic / Copom. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Brasil — fiscal.",
+    "summary": "Score técnico consolidado: +5.7. PTAX: último pregão -0,31%; 5 pregões +1,47%; 10 pregões +3,18%. USD/BRL no último pregão: -0,31%; momento em 5 pregões: +1,47%. Pressões de baixa: Treasuries, Dólar global / DXY. Pressões de alta: Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: Treasuries, Dólar global / DXY, BCB / Selic / Copom. Fatores que podem pressionar o USD/BRL para CIMA: Fed / juros dos EUA, Brasil — fiscal.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
@@ -268,6 +264,7 @@
       "Bloomberg",
       "Bloomberg Línea Brasil",
       "Valor Econômico",
+      "Times Brasil | CNBC",
       "Estadão",
       "InfoMoney",
       "CNN Brasil",
@@ -276,8 +273,7 @@
       "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "Exame",
       "Mining.com",
-      "BPMoney",
-      "FXEmpire"
+      "BPMoney"
     ]
   },
   "future_outlook": {
@@ -287,15 +283,14 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 5.47,
-        "evidence_count": 13,
+        "score": 4.89,
+        "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
           "BPMoney",
           "Bloomberg",
           "Bloomberg Línea Brasil",
           "CNN Brasil",
-          "FXEmpire",
           "Federal Reserve",
           "InfoMoney",
           "Mining.com",
@@ -311,13 +306,12 @@
       {
         "factor": "Treasuries",
         "impact": "baixa",
-        "score": -1.3,
-        "evidence_count": 10,
+        "score": -1.88,
+        "evidence_count": 9,
         "quantitative_count": 0,
         "sources": [
           "Bloomberg",
           "CNN Brasil",
-          "FXEmpire",
           "Investing.com",
           "Mining.com",
           "Reuters",
@@ -334,12 +328,11 @@
       {
         "factor": "Dólar global / DXY",
         "impact": "baixa",
-        "score": -1.24,
-        "evidence_count": 8,
+        "score": -1.82,
+        "evidence_count": 7,
         "quantitative_count": 0,
         "sources": [
           "Bloomberg",
-          "FXEmpire",
           "Investing.com",
           "Mining.com",
           "Reuters",
@@ -356,19 +349,20 @@
         "factor": "BCB / Selic / Copom",
         "impact": "baixa",
         "score": -1.0,
-        "evidence_count": 10,
+        "evidence_count": 11,
         "quantitative_count": 0,
         "sources": [
           "BPMoney",
           "CNN Brasil",
           "Estadão",
           "InfoMoney",
+          "Times Brasil | CNBC",
           "UOL Economia"
         ],
         "examples": [
+          "Taxas de juros adotam viés de alta com dólar, após quedas recentes",
           "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado"
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
         ],
         "horizon": "90d"
       },
@@ -392,13 +386,14 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 13,
-    "raw_news_results": 225,
+    "raw_news_results": 226,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
       "Bloomberg",
       "Bloomberg Línea Brasil",
       "Valor Econômico",
+      "Times Brasil | CNBC",
       "Estadão",
       "InfoMoney",
       "CNN Brasil",
@@ -407,8 +402,7 @@
       "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "Exame",
       "Mining.com",
-      "BPMoney",
-      "FXEmpire"
+      "BPMoney"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -434,6 +428,9 @@
       "name": "Valor Econômico"
     },
     {
+      "name": "Times Brasil | CNBC"
+    },
+    {
       "name": "Estadão"
     },
     {
@@ -459,9 +456,6 @@
     },
     {
       "name": "BPMoney"
-    },
-    {
-      "name": "FXEmpire"
     }
   ],
   "sources_checked": [
@@ -484,6 +478,9 @@
       "name": "Valor Econômico"
     },
     {
+      "name": "Times Brasil | CNBC"
+    },
+    {
       "name": "Estadão"
     },
     {
@@ -509,9 +506,6 @@
     },
     {
       "name": "BPMoney"
-    },
-    {
-      "name": "FXEmpire"
     }
   ],
   "source_analysis": [
@@ -595,7 +589,7 @@
     },
     {
       "name": "Noticiário dinâmico",
-      "score": 1.29,
+      "score": 0.71,
       "detail": "28 notícia(s) material(is), 14 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
     }
   ],
@@ -732,6 +726,20 @@
       "factors": [
         "Dólar global / DXY",
         "Treasuries"
+      ]
+    },
+    {
+      "title": "Taxas de juros adotam viés de alta com dólar, após quedas recentes",
+      "source": "Times Brasil | CNBC",
+      "published": "16/12/2026 10:37",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLWhDSHpLUTk3WGprMnR3Q1VCczNxc1ZsN2lJR0FuREd0ejZhUms3a2ZmNmtsVUR4UXNDdncyclV6U2lsMGR4TktJc0lnVTkyU2FUWGZtZzQ1aEg5bWk1NUdQRDZGeVBxR19vRmRyZ3FOU09IbEhuYU0wcFJoNDFlcWt6aWlFcXFEWWpua0E0WUhKdXMwbzcxZjhBU1pwV1JQU2xKSEJIRThzaHZReDc4NzBmcTJkU3NKRlNCVWRtOFZiNGcycjNmWnJUaXZIZVk?oc=5",
+      "relevance": "alta",
+      "credibility": 0.9,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom"
       ]
     },
     {
@@ -934,20 +942,6 @@
       "factors": [
         "Dólar global / DXY",
         "Treasuries"
-      ]
-    },
-    {
-      "title": "Dólar sobe ante real sob influência do exterior Por Reuters",
-      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-      "published": "16/12/2026 09:26",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNG54T1A4TXh6WmpwWmppeXFxMVI4enNSaGxib19VbEJzalhqNWJfTVpxU1ltZGROQXp2NnBxcEdxa08wSXZTcU5pN0kyOF9JV1dsNGRYNlFwVUFpVE82MVVKb3JmV3ZFQmcxS0ZKU1Q1VEI1QjJLakpITmpBTzc1bWNTNkVxN241cFdhWFdxWUtkeVk0TmdvMURrV2I?oc=5",
-      "relevance": "alta",
-      "credibility": 0.8,
-      "impact": "alta",
-      "horizon": "90d",
-      "theme": "Brasil — fiscal",
-      "factors": [
-        "Brasil — fiscal"
       ]
     }
   ]
