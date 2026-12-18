@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T17:44:03.810116+00:00",
+  "generated_at": "2026-12-18T22:04:34.755400+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
-  "score10": -0.24,
+  "score10": 0.92,
   "market_move": {
     "material": true,
     "day_variation_pct": -0.7841972893670612,
@@ -11,18 +11,19 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 14 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: BCB / Selic / Copom, Dados econômicos dos EUA. Principais vetores de ALTA/risco: Dólar global / DXY, Treasuries, Brasil — fiscal, Fed / juros dos EUA.",
-    "today_summary": "USD/BRL no último pregão: -0,78%; momento em 5 pregões: -1,05%. Pressões de baixa: Dados econômicos dos EUA. Pressões de alta: Dólar global / DXY, Treasuries, Fed / juros dos EUA.",
+    "summary": "A leitura reuniu 29 evidência(s) em 13 fonte(s) independente(s). Principais vetores de BAIXA do USD/BRL: BCB / Selic / Copom. Principais vetores de ALTA/risco: Dólar global / DXY, Treasuries, Brasil — fiscal, Fed / juros dos EUA.",
+    "today_summary": "USD/BRL no último pregão: -0,78%; momento em 5 pregões: -1,05%. Pressões de alta: Dólar global / DXY, Treasuries, Fed / juros dos EUA.",
     "factors": [
       {
         "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 3.7,
-        "evidence_count": 8,
+        "score": 4.28,
+        "evidence_count": 9,
         "quantitative_count": 0,
         "sources": [
           "InfoMoney",
           "Investing.com",
+          "Markets.com",
           "Mining.com",
           "Reuters",
           "Valor Econômico"
@@ -37,13 +38,14 @@
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 2.46,
-        "evidence_count": 9,
+        "score": 3.04,
+        "evidence_count": 10,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
           "InfoMoney",
           "Investing.com",
+          "Markets.com",
           "Mining.com",
           "Reuters",
           "Valor Econômico"
@@ -54,26 +56,6 @@
           "Dólar à vista hoje ronda estabilidade mesmo com moeda americana forte no exterior"
         ],
         "horizon": "10d"
-      },
-      {
-        "factor": "BCB / Selic / Copom",
-        "impact": "baixa",
-        "score": -1.88,
-        "evidence_count": 11,
-        "quantitative_count": 0,
-        "sources": [
-          "BPMoney",
-          "CNN Brasil",
-          "Estadão",
-          "InfoMoney",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Ibovespa fecha em alta de quase 1% com blue chips e otimismo em NY; dólar recua 1,7% e vai a R$ 5,67",
-          "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
-        ],
-        "horizon": "90d"
       },
       {
         "factor": "Brasil — fiscal",
@@ -92,73 +74,87 @@
         "horizon": "90d"
       },
       {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "baixa",
-        "score": -0.58,
-        "evidence_count": 4,
-        "quantitative_count": 0,
-        "sources": [
-          "BPMoney",
-          "Bloomberg.com",
-          "CNN Brasil",
-          "Estadão"
-        ],
-        "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Inflação ainda pesa e analistas veem corte de juro no 2º semestre de 2027"
-        ],
-        "horizon": "10d"
-      },
-      {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 0.44,
-        "evidence_count": 10,
+        "score": 1.6,
+        "evidence_count": 9,
         "quantitative_count": 1,
         "sources": [
-          "BPMoney",
-          "Bloomberg.com",
           "Federal Reserve",
           "Folha de S.Paulo",
           "InfoMoney",
+          "Markets.com",
           "Mining.com",
           "Valor Econômico"
         ],
         "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
           "Dólar hoje segue nas máximas de quase 2 anos no exterior com apostas em altas de juros pelo Fed",
+          "BC da Indonésia sobe juros de novo com pressão do Fed e do dólar",
           "Dólar fecha em forte queda, a R$ 5,68, com maior apetite global por risco; Bolsa sobe com Petrobras"
         ],
         "horizon": "10d"
       },
       {
-        "factor": "Commodities / petróleo",
+        "factor": "BCB / Selic / Copom",
+        "impact": "baixa",
+        "score": -1.3,
+        "evidence_count": 10,
+        "quantitative_count": 0,
+        "sources": [
+          "CNN Brasil",
+          "Estadão",
+          "InfoMoney",
+          "UOL Economia"
+        ],
+        "examples": [
+          "Ibovespa fecha em alta de quase 1% com blue chips e otimismo em NY; dólar recua 1,7% e vai a R$ 5,67",
+          "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "Dados econômicos dos EUA",
         "impact": "neutro",
         "score": 0.0,
         "evidence_count": 2,
         "quantitative_count": 0,
         "sources": [
-          "Bloomberg.com",
+          "CNN Brasil",
+          "Estadão"
+        ],
+        "examples": [
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
+          "Inflação ainda pesa e analistas veem corte de juro no 2º semestre de 2027"
+        ],
+        "horizon": "90d"
+      },
+      {
+        "factor": "Commodities / petróleo",
+        "impact": "neutro",
+        "score": 0.0,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
           "Exame"
         ],
         "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
           "Ibovespa cai à mínima desde janeiro; dólar chega a superar R$ 5,80, mas fecha estável"
         ],
-        "horizon": "10d"
+        "horizon": "90d"
       }
     ],
     "future_drivers": [
       {
         "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 3.7,
-        "evidence_count": 8,
+        "score": 4.28,
+        "evidence_count": 9,
         "quantitative_count": 0,
         "sources": [
           "InfoMoney",
           "Investing.com",
+          "Markets.com",
           "Mining.com",
           "Reuters",
           "Valor Econômico"
@@ -173,13 +169,14 @@
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 2.46,
-        "evidence_count": 9,
+        "score": 3.04,
+        "evidence_count": 10,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
           "InfoMoney",
           "Investing.com",
+          "Markets.com",
           "Mining.com",
           "Reuters",
           "Valor Econômico"
@@ -190,26 +187,6 @@
           "Dólar à vista hoje ronda estabilidade mesmo com moeda americana forte no exterior"
         ],
         "horizon": "10d"
-      },
-      {
-        "factor": "BCB / Selic / Copom",
-        "impact": "baixa",
-        "score": -1.88,
-        "evidence_count": 11,
-        "quantitative_count": 0,
-        "sources": [
-          "BPMoney",
-          "CNN Brasil",
-          "Estadão",
-          "InfoMoney",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Ibovespa fecha em alta de quase 1% com blue chips e otimismo em NY; dólar recua 1,7% e vai a R$ 5,67",
-          "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
-        ],
-        "horizon": "90d"
       },
       {
         "factor": "Brasil — fiscal",
@@ -228,57 +205,55 @@
         "horizon": "90d"
       },
       {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "baixa",
-        "score": -0.58,
-        "evidence_count": 4,
-        "quantitative_count": 0,
-        "sources": [
-          "BPMoney",
-          "Bloomberg.com",
-          "CNN Brasil",
-          "Estadão"
-        ],
-        "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Inflação ainda pesa e analistas veem corte de juro no 2º semestre de 2027"
-        ],
-        "horizon": "10d"
-      },
-      {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 0.44,
-        "evidence_count": 10,
+        "score": 1.6,
+        "evidence_count": 9,
         "quantitative_count": 1,
         "sources": [
-          "BPMoney",
-          "Bloomberg.com",
           "Federal Reserve",
           "Folha de S.Paulo",
           "InfoMoney",
+          "Markets.com",
           "Mining.com",
           "Valor Econômico"
         ],
         "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
           "Dólar hoje segue nas máximas de quase 2 anos no exterior com apostas em altas de juros pelo Fed",
+          "BC da Indonésia sobe juros de novo com pressão do Fed e do dólar",
           "Dólar fecha em forte queda, a R$ 5,68, com maior apetite global por risco; Bolsa sobe com Petrobras"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "baixa",
+        "score": -1.3,
+        "evidence_count": 10,
+        "quantitative_count": 0,
+        "sources": [
+          "CNN Brasil",
+          "Estadão",
+          "InfoMoney",
+          "UOL Economia"
+        ],
+        "examples": [
+          "Ibovespa fecha em alta de quase 1% com blue chips e otimismo em NY; dólar recua 1,7% e vai a R$ 5,67",
+          "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
+        ],
+        "horizon": "90d"
       }
     ]
   },
   "outlook10": {
     "bias": "NEUTRO — FORÇAS EQUILIBRADAS",
-    "confidence": 72,
-    "summary": "Score técnico consolidado: -0.2. PTAX: último pregão -0,78%; 5 pregões -1,05%; 10 pregões -0,22%. USD/BRL no último pregão: -0,78%; momento em 5 pregões: -1,05%. Pressões de baixa: Dados econômicos dos EUA. Pressões de alta: Dólar global / DXY, Treasuries, Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: BCB / Selic / Copom, Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: Dólar global / DXY, Treasuries, Brasil — fiscal, Fed / juros dos EUA.",
+    "confidence": 77,
+    "summary": "Score técnico consolidado: +0.9. PTAX: último pregão -0,78%; 5 pregões -1,05%; 10 pregões -0,22%. USD/BRL no último pregão: -0,78%; momento em 5 pregões: -1,05%. Pressões de alta: Dólar global / DXY, Treasuries, Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para BAIXO: BCB / Selic / Copom. Fatores que podem pressionar o USD/BRL para CIMA: Dólar global / DXY, Treasuries, Brasil — fiscal, Fed / juros dos EUA.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
       "Reuters",
-      "Bloomberg.com",
       "Valor Econômico",
       "Estadão",
       "Folha de S.Paulo",
@@ -289,22 +264,23 @@
       "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "Exame",
       "Mining.com",
-      "BPMoney"
+      "Markets.com"
     ]
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: BCB / Selic / Copom, Dados econômicos dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: Dólar global / DXY, Treasuries, Brasil — fiscal, Fed / juros dos EUA.",
+    "summary": "Fatores que podem pressionar o USD/BRL para BAIXO: BCB / Selic / Copom. Fatores que podem pressionar o USD/BRL para CIMA: Dólar global / DXY, Treasuries, Brasil — fiscal, Fed / juros dos EUA.",
     "drivers": [
       {
         "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 3.7,
-        "evidence_count": 8,
+        "score": 4.28,
+        "evidence_count": 9,
         "quantitative_count": 0,
         "sources": [
           "InfoMoney",
           "Investing.com",
+          "Markets.com",
           "Mining.com",
           "Reuters",
           "Valor Econômico"
@@ -319,13 +295,14 @@
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 2.46,
-        "evidence_count": 9,
+        "score": 3.04,
+        "evidence_count": 10,
         "quantitative_count": 0,
         "sources": [
           "CNN Brasil",
           "InfoMoney",
           "Investing.com",
+          "Markets.com",
           "Mining.com",
           "Reuters",
           "Valor Econômico"
@@ -336,26 +313,6 @@
           "Dólar à vista hoje ronda estabilidade mesmo com moeda americana forte no exterior"
         ],
         "horizon": "10d"
-      },
-      {
-        "factor": "BCB / Selic / Copom",
-        "impact": "baixa",
-        "score": -1.88,
-        "evidence_count": 11,
-        "quantitative_count": 0,
-        "sources": [
-          "BPMoney",
-          "CNN Brasil",
-          "Estadão",
-          "InfoMoney",
-          "UOL Economia"
-        ],
-        "examples": [
-          "Ibovespa fecha em alta de quase 1% com blue chips e otimismo em NY; dólar recua 1,7% e vai a R$ 5,67",
-          "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
-        ],
-        "horizon": "90d"
       },
       {
         "factor": "Brasil — fiscal",
@@ -374,57 +331,55 @@
         "horizon": "90d"
       },
       {
-        "factor": "Dados econômicos dos EUA",
-        "impact": "baixa",
-        "score": -0.58,
-        "evidence_count": 4,
-        "quantitative_count": 0,
-        "sources": [
-          "BPMoney",
-          "Bloomberg.com",
-          "CNN Brasil",
-          "Estadão"
-        ],
-        "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029",
-          "Inflação ainda pesa e analistas veem corte de juro no 2º semestre de 2027"
-        ],
-        "horizon": "10d"
-      },
-      {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 0.44,
-        "evidence_count": 10,
+        "score": 1.6,
+        "evidence_count": 9,
         "quantitative_count": 1,
         "sources": [
-          "BPMoney",
-          "Bloomberg.com",
           "Federal Reserve",
           "Folha de S.Paulo",
           "InfoMoney",
+          "Markets.com",
           "Mining.com",
           "Valor Econômico"
         ],
         "examples": [
-          "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
           "Dólar hoje segue nas máximas de quase 2 anos no exterior com apostas em altas de juros pelo Fed",
+          "BC da Indonésia sobe juros de novo com pressão do Fed e do dólar",
           "Dólar fecha em forte queda, a R$ 5,68, com maior apetite global por risco; Bolsa sobe com Petrobras"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "baixa",
+        "score": -1.3,
+        "evidence_count": 10,
+        "quantitative_count": 0,
+        "sources": [
+          "CNN Brasil",
+          "Estadão",
+          "InfoMoney",
+          "UOL Economia"
+        ],
+        "examples": [
+          "Ibovespa fecha em alta de quase 1% com blue chips e otimismo em NY; dólar recua 1,7% e vai a R$ 5,67",
+          "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
+          "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029"
+        ],
+        "horizon": "90d"
       }
     ],
-    "confidence": 72
+    "confidence": 77
   },
   "collection_status": {
     "web_searches_total": 16,
-    "web_searches_succeeded": 16,
-    "raw_news_results": 232,
+    "web_searches_succeeded": 15,
+    "raw_news_results": 227,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
-      "Bloomberg.com",
       "Valor Econômico",
       "Estadão",
       "Folha de S.Paulo",
@@ -435,7 +390,7 @@
       "Investing.com Brasil - Finanças, Câmbio e Investimentos",
       "Exame",
       "Mining.com",
-      "BPMoney"
+      "Markets.com"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -452,9 +407,6 @@
       "name": "Reuters"
     },
     {
-      "name": "Bloomberg.com"
-    },
-    {
       "name": "Valor Econômico"
     },
     {
@@ -485,7 +437,7 @@
       "name": "Mining.com"
     },
     {
-      "name": "BPMoney"
+      "name": "Markets.com"
     }
   ],
   "sources_checked": [
@@ -499,9 +451,6 @@
       "name": "Reuters"
     },
     {
-      "name": "Bloomberg.com"
-    },
-    {
       "name": "Valor Econômico"
     },
     {
@@ -532,7 +481,7 @@
       "name": "Mining.com"
     },
     {
-      "name": "BPMoney"
+      "name": "Markets.com"
     }
   ],
   "source_analysis": [
@@ -545,10 +494,10 @@
     },
     {
       "source": "Valor Econômico",
-      "count": 3,
+      "count": 4,
       "score": 0.0,
       "status": "material",
-      "summary": "3 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "4 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
       "source": "Estadão",
@@ -586,7 +535,7 @@
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Bloomberg.com",
+      "source": "Folha de S.Paulo",
       "count": 1,
       "score": 0.0,
       "status": "material",
@@ -616,8 +565,8 @@
     },
     {
       "name": "Noticiário dinâmico",
-      "score": 1.76,
-      "detail": "28 notícia(s) material(is), 13 fonte(s) aproveitada(s), 16/16 busca(s) com retorno."
+      "score": 2.92,
+      "detail": "28 notícia(s) material(is), 12 fonte(s) aproveitada(s), 15/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -634,22 +583,6 @@
       "factors": [
         "Dólar global / DXY",
         "Treasuries"
-      ]
-    },
-    {
-      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-      "source": "Bloomberg.com",
-      "published": "16/12/2026 18:39",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-      "relevance": "média",
-      "credibility": 0.96,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Dados econômicos dos EUA",
-        "Commodities / petróleo"
       ]
     },
     {
@@ -687,6 +620,20 @@
       "source": "Valor Econômico",
       "published": "16/12/2026 11:18",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUGNXZkdXb2UyNXdZQXg5VFFDbzVGZGlQaTVtSjE0Mmk4c3Y1cmFndHdVTm1nNlFjRzhDNUVzRzlScWowUUtQTVkzRlQ2MjZKTmFKeGZRYl8wbnRHVGc0eVptbXpTZVR5b0E1bGtibzd1aHI0Z2NKSFJoSkFHQ0J0U1d3MExlVl9jQmpIcVhIeUlsak5HSl9uVlR6Z1J6VGQ0SS0zZnp4aDRMYVU2WGZudTVhMEw2RlZnSHUxYjdyU2xNeFZZMGFCaEJmV1lrRUZrMFpBVjRUT203eFVTSmFScWtBOGRJZW9f0gH3AUFVX3lxTE1uaHFYVjNEbndMZ0lmMVNwUElrVzRmYzY1dmhld1VlSWQ3M2dya3Y5dVU4alMyWHR1d1RlZ3kwUG5nWk1XUm9TR05oSkdkZktmNjhoMm0wVDFRMENOeVo5cXA3NGEzblVPeVN6S21LTVlJWEtHeVFrYjZmX1V1TWJxTnY0aDJPNG1oc0QwUllnQnVIMUVURDBqeFFySmtPdy1KTmZwWmJ1RnhVRFMxd3pobFFERi1kOHA1T2NSTVcxVU81emVJTnRGMnp1SjQyTGZ3ZkI0TzRZamZSOUZMbW1KSUtOLWZhMXFBYWlyMFk2OEpERFcwbzA?oc=5",
+      "relevance": "alta",
+      "credibility": 0.92,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA"
+      ]
+    },
+    {
+      "title": "BC da Indonésia sobe juros de novo com pressão do Fed e do dólar",
+      "source": "Valor Econômico",
+      "published": "16/12/2026 06:30",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUThYM2dvb3haa001c090STNLbEtXN0I1UXpXWWczYUdXSGpwa0Z6bGRyYnE1QTdONHBFVkJpeXlfZC1wb1VlSTZybHRILU5DTWlod0dhMFRSd3AwOW1HWWFDMDNWbXl4YTJSVTk2aFYtU0M1UldFbkJtRXREcHB5b0o1dVdHUV9aMjF2YlkxUHVZdTBpYzJ6ME15VGJLdWdiV3VOdzFuZDBpQ0VfTG1DR3lDaGRSVEFZSW9n0gHKAUFVX3lxTFBpdTNxeTFfbzZ4TWdBV292S3F4amE5eGpaeW53LVhPQ09vMTRVTllmanB6RUxEMmtOcGc5TFBLS3VHOUpFVW1fLTZ6RXFHVzdvOTBqU2prMlFBaXk3d0hhTGpFbDN6ZVJqYmFjUE1WQjJleEtCRURQdFRHclhPRXhXajNuUmtROU1YRVR0WmV1M01TaVZPdjdGZnpwWlY3Y1dCd0VzSXRoS0ZtbzhoQW9uNGtDX1c3b19UUFBoS2pfZFZUT21OT24tQWc?oc=5",
       "relevance": "alta",
       "credibility": 0.92,
       "impact": "neutro",
@@ -750,21 +697,6 @@
       "theme": "BCB / Selic / Copom",
       "factors": [
         "Dados econômicos dos EUA",
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
-      "source": "InfoMoney",
-      "published": "15/12/2026 18:23",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.86,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
         "BCB / Selic / Copom"
       ]
     },
@@ -859,6 +791,20 @@
       "source": "InfoMoney",
       "published": "15/12/2026 17:21",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDNIbVk3UUV1LURsdEczNmlIZ3RYaUtJN0phTGZuNXBqeWkxakYtb2V1S3pIOW81MXJEVnRxaC0tTnc4dmV0XzdzNEpoSVJKdnhtVExnN3ljS0RVSVdrSDZnWVJLS2xTaDVFUERnRnRqZWx5anpZMnFXRE1waDRsemx2Wkh5ellXWDduaTVRQm9neTNFSmkxM1VHYS3SAaIBQVVfeXFMUDBzam5heVQ0U1RMcURNM2dFSkt6OTVIT2NxeENCYkNaUzVIaFo3ejhLNVFySGQxSTVrYVdOcjN6ZnNnR1ZEaDFWU2wyWi15Y19fYURieEJ3bmtWLVN3aFFkRnFIUzZqc3BCSjdyeU5uUUhfZlVGSkpXdHJfYS1jY042bGFndzlHWkJDczgwQlJaTEszbmRXTlQ3Rnl1ZTU4TVVR?oc=5",
+      "relevance": "alta",
+      "credibility": 0.86,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Ibovespa cai pela quarta vez seguida, com ata do Copom e exterior; dólar anda de lado",
+      "source": "InfoMoney",
+      "published": "15/12/2026 18:23",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUV5TENYeF9hX2VGUEpMUW5KaHdLcGUyaGJXMXFDalNDZTlhRWFBdk9wRTlwNXlhZVlNRUNPQjc5U0xtWFVRTXVkbTBoVlhoa292NjRDYzEyQzJESms2UGZNTEpNOU1uNEFiN0lXQkNWMjVXbmJzRDhfcVRyMUkyQkNObFRjX3hmWEpjX2Z0VQ?oc=5",
       "relevance": "alta",
       "credibility": 0.86,
       "impact": "neutro",
