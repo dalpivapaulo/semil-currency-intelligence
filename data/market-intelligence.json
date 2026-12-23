@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:02:58.268972+00:00",
+  "generated_at": "2026-12-23T23:44:25.525071+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 0.0,
   "market_move": {
@@ -17,8 +17,8 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 8.04,
-        "evidence_count": 20,
+        "score": 7.46,
+        "evidence_count": 19,
         "quantitative_count": 1,
         "sources": [
           "Action Forex",
@@ -26,7 +26,6 @@
           "FXStreet",
           "Federal Reserve",
           "InfoMoney",
-          "UOL Economia",
           "www.tmgm.com"
         ],
         "examples": [
@@ -40,7 +39,7 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 6.96,
-        "evidence_count": 18,
+        "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
@@ -63,7 +62,7 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 6.96,
-        "evidence_count": 15,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
@@ -71,20 +70,21 @@
           "Investing.com",
           "Kalkine",
           "The Economic Times",
+          "UOL Economia",
           "kalkine.ca",
           "www.tmgm.com"
         ],
         "examples": [
+          "Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027",
           "Gold Under Pressure: Could a Pre-Christmas Sell-Off Trigger a Deeper Decline?",
-          "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?",
-          "New Zealand Dollar slides as US Dollar gains on inflation fears, Fed rate hike bets"
+          "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 4.64,
+        "score": 4.06,
         "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
@@ -140,8 +140,8 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 8.04,
-        "evidence_count": 20,
+        "score": 7.46,
+        "evidence_count": 19,
         "quantitative_count": 1,
         "sources": [
           "Action Forex",
@@ -149,7 +149,6 @@
           "FXStreet",
           "Federal Reserve",
           "InfoMoney",
-          "UOL Economia",
           "www.tmgm.com"
         ],
         "examples": [
@@ -163,7 +162,7 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 6.96,
-        "evidence_count": 18,
+        "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
@@ -186,7 +185,7 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 6.96,
-        "evidence_count": 15,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
@@ -194,20 +193,21 @@
           "Investing.com",
           "Kalkine",
           "The Economic Times",
+          "UOL Economia",
           "kalkine.ca",
           "www.tmgm.com"
         ],
         "examples": [
+          "Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027",
           "Gold Under Pressure: Could a Pre-Christmas Sell-Off Trigger a Deeper Decline?",
-          "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?",
-          "New Zealand Dollar slides as US Dollar gains on inflation fears, Fed rate hike bets"
+          "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 4.64,
+        "score": 4.06,
         "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
@@ -274,8 +274,8 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 8.04,
-        "evidence_count": 20,
+        "score": 7.46,
+        "evidence_count": 19,
         "quantitative_count": 1,
         "sources": [
           "Action Forex",
@@ -283,7 +283,6 @@
           "FXStreet",
           "Federal Reserve",
           "InfoMoney",
-          "UOL Economia",
           "www.tmgm.com"
         ],
         "examples": [
@@ -297,7 +296,7 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 6.96,
-        "evidence_count": 18,
+        "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
@@ -320,7 +319,7 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 6.96,
-        "evidence_count": 15,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
@@ -328,20 +327,21 @@
           "Investing.com",
           "Kalkine",
           "The Economic Times",
+          "UOL Economia",
           "kalkine.ca",
           "www.tmgm.com"
         ],
         "examples": [
+          "Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027",
           "Gold Under Pressure: Could a Pre-Christmas Sell-Off Trigger a Deeper Decline?",
-          "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?",
-          "New Zealand Dollar slides as US Dollar gains on inflation fears, Fed rate hike bets"
+          "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?"
         ],
         "horizon": "10d"
       },
       {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 4.64,
+        "score": 4.06,
         "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
@@ -383,8 +383,8 @@
   },
   "collection_status": {
     "web_searches_total": 16,
-    "web_searches_succeeded": 15,
-    "raw_news_results": 196,
+    "web_searches_succeeded": 14,
+    "raw_news_results": 206,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Estadão Blue Studio",
@@ -496,7 +496,7 @@
     {
       "source": "www.tmgm.com",
       "count": 9,
-      "score": 3.48,
+      "score": 2.9,
       "status": "material",
       "summary": "9 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
@@ -574,7 +574,7 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 12 fonte(s) aproveitada(s), 15/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 12 fonte(s) aproveitada(s), 14/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -712,16 +712,16 @@
     {
       "title": "Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027",
       "source": "UOL Economia",
-      "published": "23/12/2026 05:30",
+      "published": "23/12/2026 10:30",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjl5UGtlSnNVVnRVaVo4aGlVdzV4THcxSVEyS25XYlpFaVZTVzdfV3hfTHVFck0xWHhRSkhuYkFmXy04dlJBRl8xN3h4bXRCODRtbHE4bkRKSlhIcS1rRmdHUXNSb1N5UWtROVg3MHVyT0lKekJuTy1DdUVYMTRsSUtNanpCeWxoMmM5Tjl6YVphUnBkTnRuLUpXYw?oc=5",
       "relevance": "alta",
       "credibility": 0.82,
       "impact": "neutro",
       "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
+      "theme": "Dólar global / DXY / Treasuries",
       "factors": [
         "Dólar global / DXY",
-        "Fed / juros dos EUA"
+        "Treasuries"
       ]
     },
     {
