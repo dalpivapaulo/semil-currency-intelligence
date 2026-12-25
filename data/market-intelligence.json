@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:45:42.879456+00:00",
+  "generated_at": "2026-12-25T23:27:06.875037+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 0.0,
   "market_move": {
@@ -11,7 +11,7 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 18 fonte(s) independente(s). Principais vetores de ALTA/risco: Fed / juros dos EUA, Treasuries, Dólar global / DXY, Dados econômicos dos EUA.",
+    "summary": "A leitura reuniu 29 evidência(s) em 17 fonte(s) independente(s). Principais vetores de ALTA/risco: Fed / juros dos EUA, Treasuries, Dólar global / DXY, Dados econômicos dos EUA.",
     "today_summary": "USD/BRL no último pregão: +0,37%; momento em 5 pregões: -0,83%. Pressões de alta: Fed / juros dos EUA, Treasuries, Dólar global / DXY.",
     "factors": [
       {
@@ -40,14 +40,14 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 5.22,
-        "evidence_count": 20,
+        "evidence_count": 21,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "CryptoRank",
           "FXEmpire",
           "FXStreet",
-          "Investing.com",
+          "Investing.com India",
           "Reuters",
           "The Economic Times",
           "UOL Economia",
@@ -66,13 +66,13 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 5.22,
-        "evidence_count": 19,
+        "evidence_count": 20,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "CryptoRank",
           "FXStreet",
-          "Investing.com",
+          "Investing.com India",
           "Reuters",
           "The Economic Times",
           "UOL Economia",
@@ -90,7 +90,7 @@
       {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 1.95,
+        "score": 3.22,
         "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
@@ -100,7 +100,6 @@
           "Estadão",
           "FXEmpire",
           "FXStreet",
-          "Folha de S.Paulo",
           "The Economic Times",
           "VT Markets",
           "kalkine.ca",
@@ -109,26 +108,25 @@
         "examples": [
           "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
           "Dollar gains as inflation, growth data back Fed hike bets",
-          "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano"
+          "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação"
         ],
         "horizon": "10d"
       },
       {
         "factor": "BCB / Selic / Copom",
-        "impact": "neutro",
-        "score": -0.03,
-        "evidence_count": 4,
+        "impact": "alta",
+        "score": 1.24,
+        "evidence_count": 3,
         "quantitative_count": 0,
         "sources": [
           "Agência Brasil",
           "Estadão",
-          "Folha de S.Paulo",
           "InfoMoney"
         ],
         "examples": [
-          "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano",
           "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
-          "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros"
+          "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros",
+          "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros"
         ],
         "horizon": "90d"
       },
@@ -179,14 +177,14 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 5.22,
-        "evidence_count": 20,
+        "evidence_count": 21,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "CryptoRank",
           "FXEmpire",
           "FXStreet",
-          "Investing.com",
+          "Investing.com India",
           "Reuters",
           "The Economic Times",
           "UOL Economia",
@@ -205,13 +203,13 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 5.22,
-        "evidence_count": 19,
+        "evidence_count": 20,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "CryptoRank",
           "FXStreet",
-          "Investing.com",
+          "Investing.com India",
           "Reuters",
           "The Economic Times",
           "UOL Economia",
@@ -229,7 +227,7 @@
       {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 1.95,
+        "score": 3.22,
         "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
@@ -239,7 +237,6 @@
           "Estadão",
           "FXEmpire",
           "FXStreet",
-          "Folha de S.Paulo",
           "The Economic Times",
           "VT Markets",
           "kalkine.ca",
@@ -248,9 +245,27 @@
         "examples": [
           "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
           "Dollar gains as inflation, growth data back Fed hike bets",
-          "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano"
+          "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "alta",
+        "score": 1.24,
+        "evidence_count": 3,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "InfoMoney"
+        ],
+        "examples": [
+          "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
+          "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros",
+          "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros"
+        ],
+        "horizon": "90d"
       }
     ]
   },
@@ -264,17 +279,16 @@
       "Reuters",
       "Bloomberg.com",
       "CNBC",
-      "Folha de S.Paulo",
       "Estadão",
       "InfoMoney",
       "Agência Brasil",
       "UOL Economia",
-      "Investing.com",
+      "Investing.com India",
       "FXStreet",
       "www.tmgm.com",
-      "BigGo Finance",
       "The Economic Times",
       "kalkine.ca",
+      "BigGo Finance",
       "VT Markets",
       "FXEmpire",
       "CryptoRank"
@@ -310,14 +324,14 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 5.22,
-        "evidence_count": 20,
+        "evidence_count": 21,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "CryptoRank",
           "FXEmpire",
           "FXStreet",
-          "Investing.com",
+          "Investing.com India",
           "Reuters",
           "The Economic Times",
           "UOL Economia",
@@ -336,13 +350,13 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 5.22,
-        "evidence_count": 19,
+        "evidence_count": 20,
         "quantitative_count": 0,
         "sources": [
           "BigGo Finance",
           "CryptoRank",
           "FXStreet",
-          "Investing.com",
+          "Investing.com India",
           "Reuters",
           "The Economic Times",
           "UOL Economia",
@@ -360,7 +374,7 @@
       {
         "factor": "Dados econômicos dos EUA",
         "impact": "alta",
-        "score": 1.95,
+        "score": 3.22,
         "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
@@ -370,7 +384,6 @@
           "Estadão",
           "FXEmpire",
           "FXStreet",
-          "Folha de S.Paulo",
           "The Economic Times",
           "VT Markets",
           "kalkine.ca",
@@ -379,9 +392,27 @@
         "examples": [
           "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
           "Dollar gains as inflation, growth data back Fed hike bets",
-          "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano"
+          "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "BCB / Selic / Copom",
+        "impact": "alta",
+        "score": 1.24,
+        "evidence_count": 3,
+        "quantitative_count": 0,
+        "sources": [
+          "Agência Brasil",
+          "Estadão",
+          "InfoMoney"
+        ],
+        "examples": [
+          "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
+          "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros",
+          "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros"
+        ],
+        "horizon": "90d"
       }
     ],
     "confidence": 75
@@ -389,23 +420,22 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 14,
-    "raw_news_results": 188,
+    "raw_news_results": 185,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
       "Bloomberg.com",
       "CNBC",
-      "Folha de S.Paulo",
       "Estadão",
       "InfoMoney",
       "Agência Brasil",
       "UOL Economia",
-      "Investing.com",
+      "Investing.com India",
       "FXStreet",
       "www.tmgm.com",
-      "BigGo Finance",
       "The Economic Times",
       "kalkine.ca",
+      "BigGo Finance",
       "VT Markets",
       "FXEmpire",
       "CryptoRank"
@@ -431,9 +461,6 @@
       "name": "CNBC"
     },
     {
-      "name": "Folha de S.Paulo"
-    },
-    {
       "name": "Estadão"
     },
     {
@@ -446,7 +473,7 @@
       "name": "UOL Economia"
     },
     {
-      "name": "Investing.com"
+      "name": "Investing.com India"
     },
     {
       "name": "FXStreet"
@@ -455,13 +482,13 @@
       "name": "www.tmgm.com"
     },
     {
-      "name": "BigGo Finance"
-    },
-    {
       "name": "The Economic Times"
     },
     {
       "name": "kalkine.ca"
+    },
+    {
+      "name": "BigGo Finance"
     },
     {
       "name": "VT Markets"
@@ -490,9 +517,6 @@
       "name": "CNBC"
     },
     {
-      "name": "Folha de S.Paulo"
-    },
-    {
       "name": "Estadão"
     },
     {
@@ -505,7 +529,7 @@
       "name": "UOL Economia"
     },
     {
-      "name": "Investing.com"
+      "name": "Investing.com India"
     },
     {
       "name": "FXStreet"
@@ -514,13 +538,13 @@
       "name": "www.tmgm.com"
     },
     {
-      "name": "BigGo Finance"
-    },
-    {
       "name": "The Economic Times"
     },
     {
       "name": "kalkine.ca"
+    },
+    {
+      "name": "BigGo Finance"
     },
     {
       "name": "VT Markets"
@@ -535,10 +559,10 @@
   "source_analysis": [
     {
       "source": "www.tmgm.com",
-      "count": 8,
+      "count": 9,
       "score": 2.32,
       "status": "material",
-      "summary": "8 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "9 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "FXStreet",
@@ -569,13 +593,6 @@
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Folha de S.Paulo",
-      "count": 1,
-      "score": -1.27,
-      "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: baixa do USD/BRL."
-    },
-    {
       "source": "Estadão",
       "count": 1,
       "score": 0.0,
@@ -588,6 +605,13 @@
       "score": 1.24,
       "status": "material",
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+    },
+    {
+      "source": "Agência Brasil",
+      "count": 1,
+      "score": 0.0,
+      "status": "material",
+      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     }
   ],
   "sources_monitored_not_ingested": [
@@ -614,7 +638,7 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 17 fonte(s) aproveitada(s), 14/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 16 fonte(s) aproveitada(s), 14/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -636,7 +660,7 @@
     {
       "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
       "source": "Reuters",
-      "published": "24/12/2026 01:35",
+      "published": "24/12/2026 16:41",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
       "relevance": "alta",
       "credibility": 0.98,
@@ -676,21 +700,6 @@
       "factors": [
         "Fed / juros dos EUA",
         "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano",
-      "source": "Folha de S.Paulo",
-      "published": "21/12/2026 08:51",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQmM3ZGdCX1BIbTU4ZllnbHB0YXpRclBjRWNpdWlPekQxQ3hYR0hPaW1oRkRKMmFwX0hSd3ZTUmc4YlF2RHlZaVZkS3FVMnhGc2pMSG9jZURyc3RWSVBlZlNKS1lPTVpfTXZKSHlkaXZua2ZqWHdzUGZQcUpocTExb2k4NEtXaXhJMnMtZHJUeWtWek1fUVk1Yjl2cG1HOFRLSTQ5N2pncF9WblF1eVRVaGJyUi1lMl9aYWY0c256c2xMUFJKQXc?oc=5",
-      "relevance": "média",
-      "credibility": 0.88,
-      "impact": "baixa",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "Dados econômicos dos EUA",
-        "BCB / Selic / Copom"
       ]
     },
     {
@@ -755,9 +764,9 @@
     },
     {
       "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
-      "source": "Investing.com",
-      "published": "25/12/2026 05:49",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
+      "source": "Investing.com India",
+      "published": "25/12/2026 05:51",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemFyRmdRMjkxQk9hQTJITlFtU1hvOWt4TWM0TlB5QjFpRWxGcWdRUDIzSkRoRkcxaVlPREpocmdOWmVmclI4NDQ5T0U1T18xZXRteV9XUWliTjZvcVNVRUZVcWVVZkhzLW9Ec0d2dHFvX1NSRlYxOHpqbGRVM1VIdkRjRFk4Z2RyangwMUxNVjZYcTdzcTJjeHFDNjE2OGtZVnUyeUVn?oc=5",
       "relevance": "alta",
       "credibility": 0.8,
       "impact": "neutro",
@@ -786,10 +795,10 @@
       ]
     },
     {
-      "title": "Indonesian Rupiah faces challenges as US Dollar gains on hawkish Fed outlook",
-      "source": "FXStreet",
-      "published": "23/12/2026 00:28",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0ozZ3NNVnlERllmUzNacV9BajI5eTdvVzlBMnYwTVBBMzFyZS0zbnRvUHdPMHVlM2xwSUVUdzZ6cVhJZlZJZ3RTVGZ3RE1hOWFJZlI2a3RrVzR1Rk9NUlhjNEJDM0twdHI2cnJBLV9oVXJ2cHQ5QzQydEduTXhVRHhFcndFR2hYTGNZbzRSdjM4Mmh5UFNMLThEMU5oYmRLVkZqeWtNOHlkdS1KNXNRTm1SRm9YbmtCR0tj?oc=5",
+      "title": "Can the Indonesian Rupiah withstand US Dollar gains driven by a hawkish Fed outlook?",
+      "source": "www.tmgm.com",
+      "published": "23/12/2026 00:37",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTdaS3A2bGV3Q09WUHY0M2ZtWXE3T3ZJbTc2NlFxSEV2RDJDWHlad05ZWHMxN2h6RXhfX1phbExzM3NSZXlsWGJjbE0tNUNLWEY0aUJsTmNMTnkzY2w1QThWZGU2UGFqOGN1UjljNU83OG9fbEU0eklKNklRNF94MWRQMFNZTkoza3UwZk1YcVBRWWJQd0QxaTg5YjRSUVZ0NmVxZWZ3YTlyREp2TC1tMjNkeEJ5UVdqVGNVUEI2OEVjR2w5ODRCZFBoOXBpRkZPbnFoV2NCUGJCQ3NhaWc?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
@@ -802,10 +811,10 @@
       ]
     },
     {
-      "title": "Can the Indonesian Rupiah withstand US Dollar gains driven by a hawkish Fed outlook?",
-      "source": "www.tmgm.com",
-      "published": "23/12/2026 00:37",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTdaS3A2bGV3Q09WUHY0M2ZtWXE3T3ZJbTc2NlFxSEV2RDJDWHlad05ZWHMxN2h6RXhfX1phbExzM3NSZXlsWGJjbE0tNUNLWEY0aUJsTmNMTnkzY2w1QThWZGU2UGFqOGN1UjljNU83OG9fbEU0eklKNklRNF94MWRQMFNZTkoza3UwZk1YcVBRWWJQd0QxaTg5YjRSUVZ0NmVxZWZ3YTlyREp2TC1tMjNkeEJ5UVdqVGNVUEI2OEVjR2w5ODRCZFBoOXBpRkZPbnFoV2NCUGJCQ3NhaWc?oc=5",
+      "title": "Indonesian Rupiah faces challenges as US Dollar gains on hawkish Fed outlook",
+      "source": "FXStreet",
+      "published": "23/12/2026 00:28",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0ozZ3NNVnlERllmUzNacV9BajI5eTdvVzlBMnYwTVBBMzFyZS0zbnRvUHdPMHVlM2xwSUVUdzZ6cVhJZlZJZ3RTVGZ3RE1hOWFJZlI2a3RrVzR1Rk9NUlhjNEJDM0twdHI2cnJBLV9oVXJ2cHQ5QzQydEduTXhVRHhFcndFR2hYTGNZbzRSdjM4Mmh5UFNMLThEMU5oYmRLVkZqeWtNOHlkdS1KNXNRTm1SRm9YbmtCR0tj?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
@@ -852,6 +861,55 @@
       ]
     },
     {
+      "title": "Dollar steadies near 21-month high as US inflation test looms",
+      "source": "The Economic Times",
+      "published": "22/12/2026 23:09",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUtiR3JLLVpvNUdTQWFJbjc5cHJRcWpnYThTNGNqYmpRNHp0VG1sUVJFN3BUMWp2UnppSjhULWRHaU9ZUTQ3Nl9NV2gyQl9lbmFjWkpsMTlvWXIwVlBxclZfcTZ3NFNjUkZONVVNTmNZQTBHdTdNOWJoVG56OGYtamxrYzJ3YkdiWW1sQ19EcVYzOW10emJuWTkyYVB3ZU9SeGp5dGcxcjZrb1NybGJQVFZCUTQ4allHQ1JsSEg2UE5KVmxmVmJ1cEpwengzTTBFNHRkVzl4SdIB3AFBVV95cUxPdm45UHlISGJrNjRiZUxfYmRlLVMwa1hScWhxYWRDTElPMlMwN0QtVlFEdDVuTDRkVlRobXFjcVgyRlBrZWtFS0p6NWg3SWZYckV1MWdYbk0xOTR6b3FJbEVzMzJlb0pFaENkLW1JbDdNV0RsR0dzcFJjcXoxQ2g3YUpSSVlIVlZiNjdpNUVYYmZUWlJIdDVSUm9VRjgwWnhmVjk5N25pd3pfbW52bDBSWHIzTmFWeWtCYUxKQmlqbklDWmp2OUd5NUVzeXhYOGZmYmhaVi05WFFreTVu?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Treasuries",
+        "Dados econômicos dos EUA"
+      ]
+    },
+    {
+      "title": "Is the Dollar Holding Near 106 as the Yen Hovers Around 161.7 Before Inflation Data?",
+      "source": "kalkine.ca",
+      "published": "23/12/2026 11:27",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0R2Y0RTeTdoQldlTG9lZTBBUjl0RDd4Q1VwNWxRU0RjVVQwWjBGS21rU0RLRVBtc1hJUFNYTkpjWklVQ0NwQ1dQbkU2ZTY4SVJSVTJwcVJzMnRsTmhFbHk2MVVjUk5jbFFoSUVsclJETXFJRURGR0NPWmZ2emNNeEs1cm5Nb2JlNHFOSjNqcFBHU1JENlE5bC0waEVpSklEYS1zT1hYVWtzdzNwRm9vT01nX19wMDNYZTFMTg?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Treasuries",
+        "Dados econômicos dos EUA"
+      ]
+    },
+    {
+      "title": "Inflation fears and Fed rate rise bets underpin United States Dollar Index",
+      "source": "www.tmgm.com",
+      "published": "22/12/2026 23:47",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZklqaFVLY2VCTm5xVFl1YmF1ejRkcVMzVWFYQzFJQjFZUHNHM29ndDhlQzFsYmIxdmFWaFdibC16dkRpRThrNHF5ZmJ6dngtWXhqckRmRDZZQVhWUEV3VUFiYjJCWEpNSE5kcUJZZUdZRUdyclh4WlRxRksyWUZqSUJnT3k1RDlXTWItaEszQTZFeDVTRDNBQ1VobjVXdmg5dlhVVUFTVTg0eVZ5VGxIdnBjM0czQ05oWTJNTmJESlJGT3hLdjVzWlZvNk02bFNWQV9vYm1BbnF2WjhubndzWA?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries",
+        "Dados econômicos dos EUA"
+      ]
+    },
+    {
       "title": "United States Dollar Index receives support from inflation fears, Fed hike bets",
       "source": "FXStreet",
       "published": "22/12/2026 23:40",
@@ -885,42 +943,10 @@
       ]
     },
     {
-      "title": "Dollar steadies near 21-month high as US inflation test looms",
-      "source": "The Economic Times",
-      "published": "22/12/2026 23:09",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUtiR3JLLVpvNUdTQWFJbjc5cHJRcWpnYThTNGNqYmpRNHp0VG1sUVJFN3BUMWp2UnppSjhULWRHaU9ZUTQ3Nl9NV2gyQl9lbmFjWkpsMTlvWXIwVlBxclZfcTZ3NFNjUkZONVVNTmNZQTBHdTdNOWJoVG56OGYtamxrYzJ3YkdiWW1sQ19EcVYzOW10emJuWTkyYVB3ZU9SeGp5dGcxcjZrb1NybGJQVFZCUTQ4allHQ1JsSEg2UE5KVmxmVmJ1cEpwengzTTBFNHRkVzl4SdIB3AFBVV95cUxPdm45UHlISGJrNjRiZUxfYmRlLVMwa1hScWhxYWRDTElPMlMwN0QtVlFEdDVuTDRkVlRobXFjcVgyRlBrZWtFS0p6NWg3SWZYckV1MWdYbk0xOTR6b3FJbEVzMzJlb0pFaENkLW1JbDdNV0RsR0dzcFJjcXoxQ2g3YUpSSVlIVlZiNjdpNUVYYmZUWlJIdDVSUm9VRjgwWnhmVjk5N25pd3pfbW52bDBSWHIzTmFWeWtCYUxKQmlqbklDWmp2OUd5NUVzeXhYOGZmYmhaVi05WFFreTVu?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
-      "title": "Is the Dollar Holding Near 106 as the Yen Hovers Around 161.7 Before Inflation Data?",
-      "source": "kalkine.ca",
-      "published": "23/12/2026 11:27",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0R2Y0RTeTdoQldlTG9lZTBBUjl0RDd4Q1VwNWxRU0RjVVQwWjBGS21rU0RLRVBtc1hJUFNYTkpjWklVQ0NwQ1dQbkU2ZTY4SVJSVTJwcVJzMnRsTmhFbHk2MVVjUk5jbFFoSUVsclJETXFJRURGR0NPWmZ2emNNeEs1cm5Nb2JlNHFOSjNqcFBHU1JENlE5bC0waEVpSklEYS1zT1hYVWtzdzNwRm9vT01nX19wMDNYZTFMTg?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries",
-        "Dados econômicos dos EUA"
-      ]
-    },
-    {
       "title": "US dollar rebounds after inflation data as gold and oil slide ahead of Christmas",
       "source": "VT Markets",
-      "published": "24/12/2026 05:35",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd29taEx5OVRxdW1uNWVaVi10Z3lBaHAyaVZjUWFMTkVnQnZOU21NbGpRUUM4bU9XOGtzTVZwcXVVc0wzb0tldUYtSl9KRVZFbnFudXozZ3VrYlRlNm12eUxJVzk0anZlWmZwczBQcm5nSF9aWVMxV2xUZUU0bEdKTTZ2V2dWTTU5TTNqMi1yQXViMGNjUmpuVFR4WlVzZ2VhQ2tHTHlWUWduS1Zub21GMkFDTXkyY2xVUHZVbGRCUnRRVlg4?oc=5",
+      "published": "24/12/2026 06:53",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdS1Md1c4ZHNqYXMxMm1qT0ozSFRoM3VHamtHSkcyT1lPRXEtQVgzRG9ILXNITTkzVVRmV0JhYmF3cXNCTUhQR1dWLW1UdVEyT3hrYWxnaHR0OXJEX1ZnSVZaNUVjU3pqT253NFFGVkdHN3BJbDBKek0wZGdhTl9yc3F1WDdNY1RuUERucEZhX2ZTOHhETEpISjNqSzNSRGtFbGZZOG5fMi1fQU56TFVfaFpxMzFNZENxR1ZxejFxaUJFWDhC?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
@@ -934,10 +960,10 @@
       ]
     },
     {
-      "title": "Inflation fears and Fed rate rise bets underpin United States Dollar Index",
+      "title": "【TMGM Financial Recap】Persistent PCE Inflation, Strong US Dollar and Firm Treasury Yields Fail to Halt Gold’s Rebound, but False Christmas Rally Risk Warrants Caution",
       "source": "www.tmgm.com",
-      "published": "22/12/2026 23:47",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZklqaFVLY2VCTm5xVFl1YmF1ejRkcVMzVWFYQzFJQjFZUHNHM29ndDhlQzFsYmIxdmFWaFdibC16dkRpRThrNHF5ZmJ6dngtWXhqckRmRDZZQVhWUEV3VUFiYjJCWEpNSE5kcUJZZUdZRUdyclh4WlRxRksyWUZqSUJnT3k1RDlXTWItaEszQTZFeDVTRDNBQ1VobjVXdmg5dlhVVUFTVTg0eVZ5VGxIdnBjM0czQ05oWTJNTmJESlJGT3hLdjVzWlZvNk02bFNWQV9vYm1BbnF2WjhubndzWA?oc=5",
+      "published": "23/12/2026 23:41",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1dYeUlDUWM4MWRKbkx2UlRYNmxsMmZhdGI0SjAzX01aVjR1X0MxalBRZHdLak95em1YaS1fNmlZQlMwUUtPWUtzcmhhNVpTU1V0NDRCVF95ZVRIYjJQQU5OUkt6UzUyVDR0dVZvY1ladHE4Z3k0SGdxNTliRk1NVmM4Nm5ZcWtsWHdmSXhZYzVwdDQ?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
@@ -945,16 +971,15 @@
       "theme": "Dólar global / DXY / Treasuries",
       "factors": [
         "Dólar global / DXY",
-        "Fed / juros dos EUA",
         "Treasuries",
         "Dados econômicos dos EUA"
       ]
     },
     {
-      "title": "【TMGM Financial Recap】Persistent PCE Inflation, Strong US Dollar and Firm Treasury Yields Fail to Halt Gold’s Rebound, but False Christmas Rally Risk Warrants Caution",
+      "title": "【TMGM Financial Recap】Gold Rebounds Despite Persistent PCE Inflation, a Strong US Dollar and Firm Treasury Yields: Could This Be a False Christmas Rally?",
       "source": "www.tmgm.com",
-      "published": "23/12/2026 23:41",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1dYeUlDUWM4MWRKbkx2UlRYNmxsMmZhdGI0SjAzX01aVjR1X0MxalBRZHdLak95em1YaS1fNmlZQlMwUUtPWUtzcmhhNVpTU1V0NDRCVF95ZVRIYjJQQU5OUkt6UzUyVDR0dVZvY1ladHE4Z3k0SGdxNTliRk1NVmM4Nm5ZcWtsWHdmSXhZYzVwdDQ?oc=5",
+      "published": "23/12/2026 23:49",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2dVSW1ReXdJOEdBYzZONmFoMEt0dlp4Qjh5WDVPZVdXd0FtMjdOSEZYNkVWY0FSZ2dhR00tV3pmTWw2OUJ1OVN1TmlqenYwazQ4dmx2dzF1RVZ3dmV1NXF2VEhXMWRJaFhjZENNcERwa1E4eGhFWm9rNW9QZktOb3lEWFVXVzhILWk0WjFSMTYyVTA?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
