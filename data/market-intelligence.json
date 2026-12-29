@@ -1,82 +1,46 @@
 {
-  "generated_at": "2026-12-29T03:57:21.300361+00:00",
+  "generated_at": "2026-12-29T20:02:34.022436+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 2.0,
   "market_move": {
     "material": false,
-    "day_variation_pct": -0.15498687895172392,
-    "momentum_5_pct": -0.20420018659671468,
-    "momentum_10_pct": -1.2472346577943494,
+    "day_variation_pct": 0.18697853274769471,
+    "momentum_5_pct": 0.06694973484382416,
+    "momentum_10_pct": -1.5411018271330956,
     "explanation_status": "material"
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 23 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Commodities / petróleo.",
-    "today_summary": "USD/BRL no último pregão: -0,15%; momento em 5 pregões: -0,20%. Pressões de alta: Treasuries, Dólar global / DXY, Fed / juros dos EUA.",
+    "summary": "A leitura reuniu 29 evidência(s) em 22 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Fed / juros dos EUA, Dólar global / DXY.",
+    "today_summary": "USD/BRL no último pregão: +0,19%; momento em 5 pregões: +0,07%. Pressões de alta: Treasuries, Fed / juros dos EUA, Dólar global / DXY.",
     "factors": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 7.18,
-        "evidence_count": 22,
+        "score": 8.7,
+        "evidence_count": 20,
         "quantitative_count": 0,
         "sources": [
-          "24/7 Wall St.",
           "BigGo Finance",
           "FXStreet",
           "FinanceFeeds",
+          "Folha de S.Paulo",
           "Forbes Middle East",
+          "Forex.com",
           "Investing.com",
+          "Latest news from Azerbaijan",
+          "Money Times",
           "Monitor do Mercado",
           "O Dia",
-          "Reuters",
-          "STL.News",
-          "Sahi",
+          "Peradaban.id",
           "SpaceMoney",
-          "The Economic Times",
-          "The Times of India",
-          "TradingNEWS",
-          "Vartha Bharati",
-          "cwibc.co.id",
-          "www.tmgm.com",
-          "富途牛牛"
+          "Times Brasil | CNBC",
+          "ativovirtual.com.br",
+          "www.tmgm.com"
         ],
         "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
-          "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 6.6,
-        "evidence_count": 21,
-        "quantitative_count": 0,
-        "sources": [
-          "24/7 Wall St.",
-          "BigGo Finance",
-          "FXStreet",
-          "FinanceFeeds",
-          "Forbes Middle East",
-          "Investing.com",
-          "Monitor do Mercado",
-          "O Dia",
-          "Reuters",
-          "STL.News",
-          "Sahi",
-          "SpaceMoney",
-          "The Economic Times",
-          "The Times of India",
-          "TradingNEWS",
-          "Vartha Bharati",
-          "cwibc.co.id",
-          "富途牛牛"
-        ],
-        "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
+          "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+          "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
           "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
         ],
         "horizon": "10d"
@@ -84,41 +48,58 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 4.48,
-        "evidence_count": 10,
+        "score": 6.8,
+        "evidence_count": 16,
         "quantitative_count": 1,
         "sources": [
+          "36Kr",
           "BigGo Finance",
+          "CNBC",
           "FXStreet",
           "Federal Reserve",
           "FinanceFeeds",
           "Forbes Middle East",
-          "Reuters",
-          "Sahi",
-          "TradingNEWS",
-          "TradingView",
+          "Forex.com",
+          "Latest news from Azerbaijan",
+          "Peradaban.id",
+          "Valor Econômico",
           "www.tmgm.com"
         ],
         "examples": [
+          "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
           "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-          "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations",
-          "US Dollar Rises Amid Fed Rate Bets, Chip Tensions"
+          "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5%"
         ],
         "horizon": "10d"
       },
       {
-        "factor": "Commodities / petróleo",
+        "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 0.58,
-        "evidence_count": 2,
+        "score": 6.38,
+        "evidence_count": 17,
         "quantitative_count": 0,
         "sources": [
-          "Reuters",
-          "TradingView"
+          "36Kr",
+          "BigGo Finance",
+          "FXStreet",
+          "FinanceFeeds",
+          "Folha de S.Paulo",
+          "Forbes Middle East",
+          "Forex.com",
+          "Investing.com",
+          "Latest news from Azerbaijan",
+          "Money Times",
+          "Monitor do Mercado",
+          "O Dia",
+          "SpaceMoney",
+          "Times Brasil | CNBC",
+          "ativovirtual.com.br",
+          "www.tmgm.com"
         ],
         "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall"
+          "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+          "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
+          "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
         ],
         "horizon": "10d"
       },
@@ -126,15 +107,16 @@
         "factor": "BCB / Selic / Copom",
         "impact": "neutro",
         "score": 0.0,
-        "evidence_count": 4,
+        "evidence_count": 5,
         "quantitative_count": 0,
         "sources": [
           "Agência Brasil",
-          "Estadão"
+          "Estadão",
+          "Valor Econômico"
         ],
         "examples": [
+          "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
           "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
-          "Boletim Focus: mercado encerra 2026 com projeção de inflação acima do teto da meta e juros elevados",
           "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1"
         ],
         "horizon": "90d"
@@ -168,72 +150,50 @@
           "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1"
         ],
         "horizon": "90d"
+      },
+      {
+        "factor": "Commodities / petróleo",
+        "impact": "neutro",
+        "score": 0.0,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "FXStreet"
+        ],
+        "examples": [
+          "Canadian Dollar inches lower despite higher oil prices"
+        ],
+        "horizon": "10d"
       }
     ],
     "future_drivers": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 7.18,
-        "evidence_count": 22,
+        "score": 8.7,
+        "evidence_count": 20,
         "quantitative_count": 0,
         "sources": [
-          "24/7 Wall St.",
           "BigGo Finance",
           "FXStreet",
           "FinanceFeeds",
+          "Folha de S.Paulo",
           "Forbes Middle East",
+          "Forex.com",
           "Investing.com",
+          "Latest news from Azerbaijan",
+          "Money Times",
           "Monitor do Mercado",
           "O Dia",
-          "Reuters",
-          "STL.News",
-          "Sahi",
+          "Peradaban.id",
           "SpaceMoney",
-          "The Economic Times",
-          "The Times of India",
-          "TradingNEWS",
-          "Vartha Bharati",
-          "cwibc.co.id",
-          "www.tmgm.com",
-          "富途牛牛"
+          "Times Brasil | CNBC",
+          "ativovirtual.com.br",
+          "www.tmgm.com"
         ],
         "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
-          "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 6.6,
-        "evidence_count": 21,
-        "quantitative_count": 0,
-        "sources": [
-          "24/7 Wall St.",
-          "BigGo Finance",
-          "FXStreet",
-          "FinanceFeeds",
-          "Forbes Middle East",
-          "Investing.com",
-          "Monitor do Mercado",
-          "O Dia",
-          "Reuters",
-          "STL.News",
-          "Sahi",
-          "SpaceMoney",
-          "The Economic Times",
-          "The Times of India",
-          "TradingNEWS",
-          "Vartha Bharati",
-          "cwibc.co.id",
-          "富途牛牛"
-        ],
-        "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
+          "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+          "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
           "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
         ],
         "horizon": "10d"
@@ -241,41 +201,58 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 4.48,
-        "evidence_count": 10,
+        "score": 6.8,
+        "evidence_count": 16,
         "quantitative_count": 1,
         "sources": [
+          "36Kr",
           "BigGo Finance",
+          "CNBC",
           "FXStreet",
           "Federal Reserve",
           "FinanceFeeds",
           "Forbes Middle East",
-          "Reuters",
-          "Sahi",
-          "TradingNEWS",
-          "TradingView",
+          "Forex.com",
+          "Latest news from Azerbaijan",
+          "Peradaban.id",
+          "Valor Econômico",
           "www.tmgm.com"
         ],
         "examples": [
+          "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
           "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-          "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations",
-          "US Dollar Rises Amid Fed Rate Bets, Chip Tensions"
+          "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5%"
         ],
         "horizon": "10d"
       },
       {
-        "factor": "Commodities / petróleo",
+        "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 0.58,
-        "evidence_count": 2,
+        "score": 6.38,
+        "evidence_count": 17,
         "quantitative_count": 0,
         "sources": [
-          "Reuters",
-          "TradingView"
+          "36Kr",
+          "BigGo Finance",
+          "FXStreet",
+          "FinanceFeeds",
+          "Folha de S.Paulo",
+          "Forbes Middle East",
+          "Forex.com",
+          "Investing.com",
+          "Latest news from Azerbaijan",
+          "Money Times",
+          "Monitor do Mercado",
+          "O Dia",
+          "SpaceMoney",
+          "Times Brasil | CNBC",
+          "ativovirtual.com.br",
+          "www.tmgm.com"
         ],
         "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall"
+          "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+          "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
+          "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
         ],
         "horizon": "10d"
       }
@@ -284,101 +261,64 @@
   "outlook10": {
     "bias": "ALTA LEVE",
     "confidence": 77,
-    "summary": "Score técnico consolidado: +2.0. PTAX: último pregão -0,15%; 5 pregões -0,20%; 10 pregões -1,25%. USD/BRL no último pregão: -0,15%; momento em 5 pregões: -0,20%. Pressões de alta: Treasuries, Dólar global / DXY, Fed / juros dos EUA. Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Commodities / petróleo.",
+    "summary": "Score técnico consolidado: +2.0. PTAX: último pregão +0,19%; 5 pregões +0,07%; 10 pregões -1,54%. USD/BRL no último pregão: +0,19%; momento em 5 pregões: +0,07%. Pressões de alta: Treasuries, Fed / juros dos EUA, Dólar global / DXY. Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Fed / juros dos EUA, Dólar global / DXY.",
     "sources": [
       "Banco Central do Brasil — PTAX",
       "Federal Reserve",
-      "Reuters",
+      "Valor Econômico",
+      "Times Brasil | CNBC",
+      "CNBC",
+      "Folha de S.Paulo",
       "Estadão",
       "Agência Brasil",
       "Investing.com",
-      "Sahi",
+      "FinanceFeeds",
       "Forbes Middle East",
       "FXStreet",
+      "www.tmgm.com",
+      "Latest news from Azerbaijan",
       "BigGo Finance",
-      "TradingNEWS",
-      "FinanceFeeds",
-      "cwibc.co.id",
+      "Forex.com",
+      "Peradaban.id",
       "O Dia",
       "SpaceMoney",
       "Monitor do Mercado",
-      "TradingView",
-      "www.tmgm.com",
-      "24/7 Wall St.",
-      "The Economic Times",
-      "Vartha Bharati",
-      "富途牛牛",
-      "The Times of India",
-      "STL.News"
+      "Money Times",
+      "ativovirtual.com.br",
+      "36Kr"
     ]
   },
   "future_outlook": {
     "horizon": "10 a 90 dias",
-    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Commodities / petróleo.",
+    "summary": "Fatores que podem pressionar o USD/BRL para CIMA: Treasuries, Fed / juros dos EUA, Dólar global / DXY.",
     "drivers": [
       {
         "factor": "Treasuries",
         "impact": "alta",
-        "score": 7.18,
-        "evidence_count": 22,
+        "score": 8.7,
+        "evidence_count": 20,
         "quantitative_count": 0,
         "sources": [
-          "24/7 Wall St.",
           "BigGo Finance",
           "FXStreet",
           "FinanceFeeds",
+          "Folha de S.Paulo",
           "Forbes Middle East",
+          "Forex.com",
           "Investing.com",
+          "Latest news from Azerbaijan",
+          "Money Times",
           "Monitor do Mercado",
           "O Dia",
-          "Reuters",
-          "STL.News",
-          "Sahi",
+          "Peradaban.id",
           "SpaceMoney",
-          "The Economic Times",
-          "The Times of India",
-          "TradingNEWS",
-          "Vartha Bharati",
-          "cwibc.co.id",
-          "www.tmgm.com",
-          "富途牛牛"
+          "Times Brasil | CNBC",
+          "ativovirtual.com.br",
+          "www.tmgm.com"
         ],
         "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
-          "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
-        ],
-        "horizon": "10d"
-      },
-      {
-        "factor": "Dólar global / DXY",
-        "impact": "alta",
-        "score": 6.6,
-        "evidence_count": 21,
-        "quantitative_count": 0,
-        "sources": [
-          "24/7 Wall St.",
-          "BigGo Finance",
-          "FXStreet",
-          "FinanceFeeds",
-          "Forbes Middle East",
-          "Investing.com",
-          "Monitor do Mercado",
-          "O Dia",
-          "Reuters",
-          "STL.News",
-          "Sahi",
-          "SpaceMoney",
-          "The Economic Times",
-          "The Times of India",
-          "TradingNEWS",
-          "Vartha Bharati",
-          "cwibc.co.id",
-          "富途牛牛"
-        ],
-        "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
+          "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+          "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
           "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
         ],
         "horizon": "10d"
@@ -386,41 +326,58 @@
       {
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
-        "score": 4.48,
-        "evidence_count": 10,
+        "score": 6.8,
+        "evidence_count": 16,
         "quantitative_count": 1,
         "sources": [
+          "36Kr",
           "BigGo Finance",
+          "CNBC",
           "FXStreet",
           "Federal Reserve",
           "FinanceFeeds",
           "Forbes Middle East",
-          "Reuters",
-          "Sahi",
-          "TradingNEWS",
-          "TradingView",
+          "Forex.com",
+          "Latest news from Azerbaijan",
+          "Peradaban.id",
+          "Valor Econômico",
           "www.tmgm.com"
         ],
         "examples": [
+          "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
           "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-          "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations",
-          "US Dollar Rises Amid Fed Rate Bets, Chip Tensions"
+          "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5%"
         ],
         "horizon": "10d"
       },
       {
-        "factor": "Commodities / petróleo",
+        "factor": "Dólar global / DXY",
         "impact": "alta",
-        "score": 0.58,
-        "evidence_count": 2,
+        "score": 6.38,
+        "evidence_count": 17,
         "quantitative_count": 0,
         "sources": [
-          "Reuters",
-          "TradingView"
+          "36Kr",
+          "BigGo Finance",
+          "FXStreet",
+          "FinanceFeeds",
+          "Folha de S.Paulo",
+          "Forbes Middle East",
+          "Forex.com",
+          "Investing.com",
+          "Latest news from Azerbaijan",
+          "Money Times",
+          "Monitor do Mercado",
+          "O Dia",
+          "SpaceMoney",
+          "Times Brasil | CNBC",
+          "ativovirtual.com.br",
+          "www.tmgm.com"
         ],
         "examples": [
-          "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-          "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall"
+          "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+          "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
+          "Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes"
         ],
         "horizon": "10d"
       }
@@ -430,31 +387,30 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 13,
-    "raw_news_results": 140,
+    "raw_news_results": 166,
     "material_news_results": 28,
     "dynamic_sources_used": [
-      "Reuters",
+      "Valor Econômico",
+      "Times Brasil | CNBC",
+      "CNBC",
+      "Folha de S.Paulo",
       "Estadão",
       "Agência Brasil",
       "Investing.com",
-      "Sahi",
+      "FinanceFeeds",
       "Forbes Middle East",
       "FXStreet",
+      "www.tmgm.com",
+      "Latest news from Azerbaijan",
       "BigGo Finance",
-      "TradingNEWS",
-      "FinanceFeeds",
-      "cwibc.co.id",
+      "Forex.com",
+      "Peradaban.id",
       "O Dia",
       "SpaceMoney",
       "Monitor do Mercado",
-      "TradingView",
-      "www.tmgm.com",
-      "24/7 Wall St.",
-      "The Economic Times",
-      "Vartha Bharati",
-      "富途牛牛",
-      "The Times of India",
-      "STL.News"
+      "Money Times",
+      "ativovirtual.com.br",
+      "36Kr"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -468,7 +424,16 @@
       "name": "Federal Reserve"
     },
     {
-      "name": "Reuters"
+      "name": "Valor Econômico"
+    },
+    {
+      "name": "Times Brasil | CNBC"
+    },
+    {
+      "name": "CNBC"
+    },
+    {
+      "name": "Folha de S.Paulo"
     },
     {
       "name": "Estadão"
@@ -480,7 +445,7 @@
       "name": "Investing.com"
     },
     {
-      "name": "Sahi"
+      "name": "FinanceFeeds"
     },
     {
       "name": "Forbes Middle East"
@@ -489,16 +454,19 @@
       "name": "FXStreet"
     },
     {
+      "name": "www.tmgm.com"
+    },
+    {
+      "name": "Latest news from Azerbaijan"
+    },
+    {
       "name": "BigGo Finance"
     },
     {
-      "name": "TradingNEWS"
+      "name": "Forex.com"
     },
     {
-      "name": "FinanceFeeds"
-    },
-    {
-      "name": "cwibc.co.id"
+      "name": "Peradaban.id"
     },
     {
       "name": "O Dia"
@@ -510,28 +478,13 @@
       "name": "Monitor do Mercado"
     },
     {
-      "name": "TradingView"
+      "name": "Money Times"
     },
     {
-      "name": "www.tmgm.com"
+      "name": "ativovirtual.com.br"
     },
     {
-      "name": "24/7 Wall St."
-    },
-    {
-      "name": "The Economic Times"
-    },
-    {
-      "name": "Vartha Bharati"
-    },
-    {
-      "name": "富途牛牛"
-    },
-    {
-      "name": "The Times of India"
-    },
-    {
-      "name": "STL.News"
+      "name": "36Kr"
     }
   ],
   "sources_checked": [
@@ -542,7 +495,16 @@
       "name": "Federal Reserve"
     },
     {
-      "name": "Reuters"
+      "name": "Valor Econômico"
+    },
+    {
+      "name": "Times Brasil | CNBC"
+    },
+    {
+      "name": "CNBC"
+    },
+    {
+      "name": "Folha de S.Paulo"
     },
     {
       "name": "Estadão"
@@ -554,7 +516,7 @@
       "name": "Investing.com"
     },
     {
-      "name": "Sahi"
+      "name": "FinanceFeeds"
     },
     {
       "name": "Forbes Middle East"
@@ -563,16 +525,19 @@
       "name": "FXStreet"
     },
     {
+      "name": "www.tmgm.com"
+    },
+    {
+      "name": "Latest news from Azerbaijan"
+    },
+    {
       "name": "BigGo Finance"
     },
     {
-      "name": "TradingNEWS"
+      "name": "Forex.com"
     },
     {
-      "name": "FinanceFeeds"
-    },
-    {
-      "name": "cwibc.co.id"
+      "name": "Peradaban.id"
     },
     {
       "name": "O Dia"
@@ -584,31 +549,23 @@
       "name": "Monitor do Mercado"
     },
     {
-      "name": "TradingView"
+      "name": "Money Times"
     },
     {
-      "name": "www.tmgm.com"
+      "name": "ativovirtual.com.br"
     },
     {
-      "name": "24/7 Wall St."
-    },
-    {
-      "name": "The Economic Times"
-    },
-    {
-      "name": "Vartha Bharati"
-    },
-    {
-      "name": "富途牛牛"
-    },
-    {
-      "name": "The Times of India"
-    },
-    {
-      "name": "STL.News"
+      "name": "36Kr"
     }
   ],
   "source_analysis": [
+    {
+      "source": "www.tmgm.com",
+      "count": 4,
+      "score": 1.16,
+      "status": "material",
+      "summary": "4 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+    },
     {
       "source": "Estadão",
       "count": 3,
@@ -617,18 +574,11 @@
       "summary": "3 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Investing.com",
-      "count": 3,
-      "score": 0.8,
-      "status": "material",
-      "summary": "3 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
-    },
-    {
-      "source": "Reuters",
+      "source": "FXStreet",
       "count": 2,
-      "score": 0.0,
+      "score": 0.58,
       "status": "material",
-      "summary": "2 evidência(s) aproveitada(s); impacto predominante: misto."
+      "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "BigGo Finance",
@@ -638,32 +588,32 @@
       "summary": "2 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
-      "source": "Agência Brasil",
+      "source": "Valor Econômico",
       "count": 1,
       "score": 0.0,
       "status": "material",
       "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Sahi",
+      "source": "Times Brasil | CNBC",
       "count": 1,
-      "score": 1.16,
+      "score": 0.0,
       "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "Forbes Middle East",
+      "source": "CNBC",
       "count": 1,
-      "score": 0.58,
+      "score": 0.0,
       "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     },
     {
-      "source": "FXStreet",
+      "source": "Folha de S.Paulo",
       "count": 1,
-      "score": 0.58,
+      "score": 0.0,
       "status": "material",
-      "summary": "1 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "1 evidência(s) aproveitada(s); impacto predominante: misto."
     }
   ],
   "sources_monitored_not_ingested": [
@@ -680,7 +630,7 @@
     {
       "name": "Momento da PTAX",
       "score": -2,
-      "detail": "5 pregões -0,20%; 10 pregões -1,25%; último pregão -0,15%."
+      "detail": "5 pregões +0,07%; 10 pregões -1,54%; último pregão +0,19%."
     },
     {
       "name": "Sinalização do Federal Reserve",
@@ -690,38 +640,67 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 22 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 21 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
     }
   ],
   "news": [
     {
-      "title": "Rupee may deepen slide with year-end dollar bids, oil prices in focus",
-      "source": "Reuters",
-      "published": "28/12/2026 23:40",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckRQaHNFSXU1dFptVXpWTDcxV3VYcGNKOHpGNmVJeDBRRVNBbm5oZ016N1VjdW5FcnNPbkxZZGx5elZ1R3M4R1hGUExTQzNIMXZDTHM0TWVuY3JSM19DcVk0d0RWVzduMXlBUXk5c19wNG1OUTZ4RlUxQjR5OXcxcHZUc2doVGdza0RFZTNhUEx0a29OVkxnRG5PcDNwZThjQ2kxTmE5SV9DRzQzMEZGdU9Xcw?oc=5",
+      "title": "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
+      "source": "Valor Econômico",
+      "published": "28/12/2026 10:19",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWEtsUmpBMFJ5aENsWjlzMURvWlRuSmtJV1pUTkpnaHBBODcyUm1KQkptYVBYQUU4TDl4RHF4YWxnY0JGZmJuRVMwMkp5cW52bnBNbVpsQjRHQmhGcHlUNzN5MzNfa2F6VzdzTk12WDd4X2w1YmJ5WGFtUEU3bk1xR21Mcllqb1FtNmhuaThDVDVxUl9QUDlNVXEybHd0S3BIZlBVS3dXYm9fNW1Gal96NzZEekFScGFzTTY1eV8zQ3hpdnRYZEVBUTk3cXN6SEhxcFhUN1B4Nk9hZGtnMDR2NDVWeV90WGNHQlBTTnA5RWhFcUVLV3fSAYQCQVVfeXFMTjhmV3E2dE82YmctNWt3dGFWQUVsVW82TEJnVEw5RmhJbWtieVlKRFVjMWRLSkFuRzdodG1MQ0V6bWJIUUhQVXIyQnplem5pQ0d6QlctRkdfMHpPeVZJVXRBRXEwOTR1NnFGVGFpeUxid0hMaHd5anF1V1pKaXBnekcwMmd2Mm9HR1FfN19BTkRNc24wQjhiYlB4bXJrQV94UWVfN0ZpOWZhNmozZzNrcTlWMkZWUkw0SmZPektJa0FCVmxYamcxUk9BR19ueElydm5JNklrLWdadEY3ak0zYldaR1ZuWkhaOENpNGxPMEs5Z3J6QkRWeVpfNGNlelR6SUdNS1o?oc=5",
+      "relevance": "média",
+      "credibility": 0.92,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Fed / juros dos EUA",
+      "factors": [
+        "Fed / juros dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
+      "title": "Dólar ganha força com Treasuries em alta e tensão entre EUA e Cuba",
+      "source": "Times Brasil | CNBC",
+      "published": "29/12/2026 11:21",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1MzQVJoa0JFTFBwcUxJQUd1Z2t4N2dxUTNNU2FaX3dUYzRCb3ZNREVVTlRUaUZTbGJwLVZXWGpEUUtzX19Ba0R1YjdwVEtTNUpwVlJIb3dwejZubUJveFZlY0p2TzdmR01KZ1pYOXhEbE1INzJTbXRvM3d0YnA4c2loUU81aFFyUU9wVVVrYzEtM0R3YXVxczVYUk9NbWcyMG41VE5nVDVBdw?oc=5",
       "relevance": "alta",
-      "credibility": 0.98,
+      "credibility": 0.9,
       "impact": "neutro",
       "horizon": "10d",
       "theme": "Dólar global / DXY / Treasuries",
       "factors": [
         "Dólar global / DXY",
-        "Treasuries",
-        "Commodities / petróleo"
+        "Treasuries"
       ]
     },
     {
       "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-      "source": "Reuters",
-      "published": "27/12/2026 23:50",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+      "source": "CNBC",
+      "published": "28/12/2026 02:55",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY2g1cFRtVXdPblNudTZQMWVfQVc4RjNneF91MVBHRVYwajZZeXJfYzlJRHA1NlZkZ3ZDOGJ1elFnX2xJVllvVGhEaFFPc3puWld2S3FCdHg5eWhhR2NrRW12WVdTNEo3OGticHdNZDlka01QRkNzVlVBS3RtM2dIcy130gGHAUFVX3lxTE9jczhSd3QwX2dQN2JqN3ZsTjBSOEtDaFRKT2VoWk9PdUkyM1hseWFTVjc5VjhxM0IyNnNyVEh2Qm9HTlphSGpudjN5RjhMdV9ZVUNlZS1hQnpNV0M3RXNWMVRFemc1M1daYkppVWVRalQtV2kwSjh5MXdNcWxielpNZG1SeEZ6RQ?oc=5",
       "relevance": "alta",
-      "credibility": 0.98,
+      "credibility": 0.9,
       "impact": "neutro",
       "horizon": "10d",
       "theme": "Fed / juros dos EUA",
       "factors": [
         "Fed / juros dos EUA"
+      ]
+    },
+    {
+      "title": "Dólar oscila com investidores atentos ao cenário internacional; Bolsa sobe",
+      "source": "Folha de S.Paulo",
+      "published": "29/12/2026 09:40",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaF83RjJHTkFnU0VWQlI1OWNWSEJiUHExblhHbi02TTVZOTFlWExXU2d6cnV3WEFfakV0NG1vT0RMTUIyeDc0U3hYdkhOU0ZqOUQ5SWxYYzNMR2ZGM3hVU1dBd3A3NUNxRFYyNWtzVktiOGRTV0hpSkFkclQyUUhPNUhRWnZ3ZkRBRWVUY2l0VXNQNXFhNnRheVViWkN5N3dpaHpPeHZSS3NDWTNUTjVua1pCdmlPTVZuTW1WNUlrbVhhZElCcW54VW9iWDdEbmc?oc=5",
+      "relevance": "alta",
+      "credibility": 0.88,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Treasuries"
       ]
     },
     {
@@ -735,21 +714,6 @@
       "horizon": "90d",
       "theme": "BCB / Selic / Copom",
       "factors": [
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "Boletim Focus: mercado encerra 2026 com projeção de inflação acima do teto da meta e juros elevados",
-      "source": "Estadão",
-      "published": "28/12/2026 09:27",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0lralZISGQ2MHNXNHJNcExDSDZpdTQ2NXZza295RURiX0YtRFlTdTkwNVhUTXJpa1AzVGpsbHFqUmtPbzVOUWpxOVlkVTlSOHdNR0JKc0kzYXdVT2FUT3R2REdkVG85OXRtRy1IUWR3emUwLUVsMXdjU1pTdFlTNTc4b2pCRUdwa1dYdEZsUFJSRkFSV1ZhN0V0RjdsSklGUkxxLXNjUVg0VTBZVDV2alpPaGJSSUtTZll1NlQ4WFdTQnU4LTF1WjRVZGR5S3VRNTJoX2tLVU4xTEs1RWRQMm85U2ZlY0hBNEtlbThR0gHzAUFVX3lxTE4wR0VYQXZmbFV1MmwzbjlIVzI5UWVZTXluUlJJWFNGSHZkaE1GelBkWG5TMTNsV0dNU05OeTZXeWFpc3IxcnQ5SWFfN2wyOXRqcTFnX2FtaHJWNTNBTnZUbDFkUXJodExWbGxLRDMtWTNuazQ3aW9tZkhhcS1Fa0M4ejhWdk1CZWtUM1VrTFh4eURheWhFOWwxQi1OTVc1Q2JxTU5wanUzZFZEa3B3OTRBMy1HYVF3SkJkQlNLZk9zZ1RrOGZwdlFDdDdEVklVeUhQZkYyYjRyZVJHcElQWWNCUzdGLW9CQU9NbEtxd19vT1k5cw?oc=5",
-      "relevance": "média",
-      "credibility": 0.88,
-      "impact": "neutro",
-      "horizon": "90d",
-      "theme": "BCB / Selic / Copom",
-      "factors": [
-        "Dados econômicos dos EUA",
         "BCB / Selic / Copom"
       ]
     },
@@ -769,6 +733,21 @@
       ]
     },
     {
+      "title": "Boletim Focus: mercado encerra 2026 com projeção de inflação acima do teto da meta e juros elevados",
+      "source": "Estadão",
+      "published": "28/12/2026 09:27",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV0lralZISGQ2MHNXNHJNcExDSDZpdTQ2NXZza295RURiX0YtRFlTdTkwNVhUTXJpa1AzVGpsbHFqUmtPbzVOUWpxOVlkVTlSOHdNR0JKc0kzYXdVT2FUT3R2REdkVG85OXRtRy1IUWR3emUwLUVsMXdjU1pTdFlTNTc4b2pCRUdwa1dYdEZsUFJSRkFSV1ZhN0V0RjdsSklGUkxxLXNjUVg0VTBZVDV2alpPaGJSSUtTZll1NlQ4WFdTQnU4LTF1WjRVZGR5S3VRNTJoX2tLVU4xTEs1RWRQMm85U2ZlY0hBNEtlbThR0gHzAUFVX3lxTE4wR0VYQXZmbFV1MmwzbjlIVzI5UWVZTXluUlJJWFNGSHZkaE1GelBkWG5TMTNsV0dNU05OeTZXeWFpc3IxcnQ5SWFfN2wyOXRqcTFnX2FtaHJWNTNBTnZUbDFkUXJodExWbGxLRDMtWTNuazQ3aW9tZkhhcS1Fa0M4ejhWdk1CZWtUM1VrTFh4eURheWhFOWwxQi1OTVc1Q2JxTU5wanUzZFZEa3B3OTRBMy1HYVF3SkJkQlNLZk9zZ1RrOGZwdlFDdDdEVklVeUhQZkYyYjRyZVJHcElQWWNCUzdGLW9CQU9NbEtxd19vT1k5cw?oc=5",
+      "relevance": "média",
+      "credibility": 0.88,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "Dados econômicos dos EUA",
+        "BCB / Selic / Copom"
+      ]
+    },
+    {
       "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "source": "Agência Brasil",
       "published": "28/12/2026 15:13",
@@ -781,21 +760,6 @@
       "factors": [
         "Dados econômicos dos EUA",
         "BCB / Selic / Copom"
-      ]
-    },
-    {
-      "title": "World stocks under pressure, dollar gains after US strike on Cuba By Reuters",
-      "source": "Investing.com",
-      "published": "27/12/2026 22:09",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkNHOXBISHVHemdtbXNnZmJWMktMNVBjU3pqN2VCdzJYSTR5QzIyanlBeWd0TDR2bGs1emxOb0ptR0pQNS1GV3g2N3NEczhsY0FDSFBRbjlRaXM1TFNyWHZuV3RlNDk0MXZmakhNWDgta2VLenlyOGVCYzg5dzdyWVlSWk9wUkYxbnAteVlyWmg0VjUxaHByNkN3c25xZ3NxTURIQWVIdnpzRFpYS2x2ZkRObTlLN2V1amc?oc=5",
-      "relevance": "alta",
-      "credibility": 0.8,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries"
       ]
     },
     {
@@ -814,25 +778,10 @@
       ]
     },
     {
-      "title": "Deutsche Bank: The Digital Dollar Is Quietly Rewiring Global Finance",
-      "source": "Investing.com",
-      "published": "28/12/2026 04:43",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXB6RDFDamNIcmV0SUktakxELWh0dzBFZ3FOeFRxUWtCWE1pMFJZZkVMSDBhLWF4cTFaOUw3ME1ZZjJISVJ5UlFzd1hJVHhtY05HMy1lR1Rzck1QSTdwVnNoSFdGdkNqV0Q4aV9GOTZJeDlSZ1VXLVRXbW8wTUgzR25YV09ZaDQyVGxfblNOVm1VUVpQVW9EVHR1U29RMjdwcTRyRC1BOW1zdDRXSGpaQ0JB?oc=5",
-      "relevance": "alta",
-      "credibility": 0.8,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Gold Falls 0.5% to $3,619.62/Ounce Amid Stronger Dollar and Rate Hike Expectations",
-      "source": "Sahi",
-      "published": "27/12/2026 21:30",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNvVXVCOGFxbWZCVVI4QnpGZE1pdUlxeDVYSmlyNU04ZFJXNWNPZjZjMFBFYzFWaXp1NnBOQXpoNTJQQzJnOXNNSDJzcWhoOEJpbDNhLTZITGFfcHVtd1htMkFrTHduMHMtd3JieXo2aURGbUo2OWZCbDRLcU1hMlE5R1JQYTNTd0lLZF81OWxZcG40ZzdjYnNUcU1FY3ZsOTN4V19tbVRWQQ?oc=5",
+      "title": "EUR/USD Hovers Near 1.067 Ahead of Fed Minutes as US Treasury Yields Rise Above 5%",
+      "source": "FinanceFeeds",
+      "published": "29/12/2026 15:29",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTF81UE5wbGNLSkhYZDl0Z0xERlpCdkZBcTdBV042NFB3TFFITkFQVEVpc09KU25HdTVGWDY1N0xLUWtuNXVpZDF3bWtwRFI4SVlFQjFwLXR0S09jLXpweFZZeC1YWFozVWlRblpPTWhJQ3BQQzFTTmtGT1lfVERqRGdDLTRlNE9IZHJ6QWg5SmVicGktUG9hS3I2ei1vU1hyTWNiZlZTc1VqQVU?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
@@ -877,6 +826,38 @@
       ]
     },
     {
+      "title": "Gold faces a dismal close to 2026 as hawkish Fed outlook and strong US Dollar weigh on prices",
+      "source": "www.tmgm.com",
+      "published": "28/12/2026 13:28",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYS1nNTFZUVVqODBRbnU0YXhhTUstRDl1eEkya1VlZ1JnOHV2b0xNdjhISEdNZVdyXzlGb2RxeHh3RWg3c1ZXOWRiYUc5R1MxODkzSVNTdkZKdFloZUlPamI3b0tiLU1LbFRnemtza0IwcG1sbTJfWjFzYTlhZGlUV1ZBOWtMN243ZEJBc1BHcEdiYVlDTDV2czdwdVFpNjFrZndHdFM2ekhGVEJGRFNUNnl5dklEWHg1RzZnZnlPenVoVi14UFdjTlpVQVRCVHRvN0xUdWpCM2NSbjV0LW5j?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "alta",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
+      "title": "Global financial markets in 2027: What lies ahead for the dollar, gold and interest rates?",
+      "source": "Latest news from Azerbaijan",
+      "published": "29/12/2026 10:48",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkI4SWpzMUpJYnpSYk1QVjR2ckxfRGdHRExtMzduR21nNzkyNFFjR2hhRXA4M2x6SWZYOGtsVDVoWGgxb1pEcU8yeFZzOWk3ZU9wN19tX0dSTU9SdzVpWHYzd0QzQmJQRjVBRnZBcW5jMndhZ00wX0xCNlJwYmRCZjJMZUV5aXpvN3cxblNyLV9QdlRKcjZUVnZibWdoX3l6bmVqcllQVFF6SDFI?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "Dollar Strength Reflects Over-Tightening Risk, Not Economic Resilience, Sinolink Securities Warns Fed Policy Pivot May Be Forced",
       "source": "BigGo Finance",
       "published": "28/12/2026 03:35",
@@ -893,10 +874,10 @@
       ]
     },
     {
-      "title": "Gold Price Forecast — XAU/USD ($3,595) $3,850 Upside Target on 5.03% Yields and 85% Fed Hike Odds",
-      "source": "TradingNEWS",
-      "published": "28/12/2026 15:23",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNV9uMnFmSm5jSEM5dWZNU3BmbldoME96dXFHcWF2YWRETHhGc2s5eXZIUlVrZ2dBRUc2SGlLbnotVFBwRFZFT1Y1WG5JQkpLbElZampGWWo4T21LNTYtT3R1Y1VTV1hGcVFYempFVEswVTNwTTE1MW1kRHhWZC03ejJRY3hrcm5nMDFYTmQzaXlXdjM3MVd6Ums2SHBxVmd6Q2VZSkVNWURKYTVoUFJFTzFrakFEZEk1Z1ZRRUE5cw?oc=5",
+      "title": "US Dollar Outlook: The Fed may need to shake the tree",
+      "source": "Forex.com",
+      "published": "29/12/2026 02:26",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmtaU1JQNTBRN2UzMGF0MVJ6N21Ua19vbEVHTy1jaTNidC1UQkVWLWFlS0VwX3UyU0VvN3NEWGN5TGg2N0l3TWdQWFprZGNnMVl1UE0tRTh2SmZLU1RmVnFCQ3JTRU5xWG4wV3J4RXl3YlhzV19TVlhFaDctc0E2VjdpMDdBdmgyV2F2cy1ZNWZlalV3cDk2WURaS3VVTklu?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
@@ -909,17 +890,16 @@
       ]
     },
     {
-      "title": "Why Is Gold Down 16% in 2026? Fed Hikes and a Strong Dollar",
-      "source": "FinanceFeeds",
-      "published": "26/12/2026 03:57",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VQ1BpVjRZVUdmdV9RRlBwSl96cm1mY21USmUxb3RwXzlmQUZrbWJBMnhQU0l2SmxieS1EN1lITXFwUGlDNF80ZEhQNkxVZEppdUlITXpJUEpUdEl2OFhZ?oc=5",
+      "title": "Gold Falls Below 3600 Dollars as Treasury Yields Rise",
+      "source": "Peradaban.id",
+      "published": "29/12/2026 10:30",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DeDJqS2VJaVhNZXRwWjFlTTYyOWxpcjBnWFd1ZnR6TEJWR3hLNWhZSkJKMnRjOFRsV3FyRkpZTFpBeW83cGpaT0t6dnl1THVVWUdZdC1POURXMXFkRFZsWFc3LWc2Zw?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
-      "impact": "neutro",
+      "impact": "alta",
       "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
+      "theme": "Fed / juros dos EUA",
       "factors": [
-        "Dólar global / DXY",
         "Fed / juros dos EUA",
         "Treasuries"
       ]
@@ -929,21 +909,6 @@
       "source": "BigGo Finance",
       "published": "28/12/2026 01:55",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZeTJQZ2JWb0tpaEJhZ05oNjBpQl9XXzIyYmRVa0sxclBwU1ZqQzZnanBfVl9XbG4xOUpKb0dWVmhuN3c4bUY2RHYyS1RVNlJqZTdEZFZhbEpnSVJGTGJxcEU4U2lXQjdJM1o1TVJIelNTTWxfOEE?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Dollar Rises as US Attack on Cuba Sparks Safe Haven Demand",
-      "source": "cwibc.co.id",
-      "published": "28/12/2026 10:51",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUk1uR1FhLV8wZXV4N2FLb2gxUHV5cnhhWS1uWDY0RzZoaC1YYUM4UHNvNXVMOU5GYWt4YnV6ZUFpNzBqM1ZvbTFJZ0hyRTl4c2tEYmZ4ZjZMVEk?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
@@ -1000,21 +965,6 @@
       ]
     },
     {
-      "title": "U.S. Market Close | Wall Street Closes Lower, Dollar Strengthens as Commodities Fall",
-      "source": "TradingView",
-      "published": "28/12/2026 20:48",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3NqS2JPZUQ2SGxPc2VzWWE4YmYwRWhVOG5aRkV0ZjRDSlVrWmtRMU9UWFdnMjNBRzE1Q3hUUnNzVjI0UlpHNDZReHRvUlJIUDRxTFVYRjYyLTdsR1NzbldpS204UXgzYVA4TDg5RW9RNXMwekhUcWtVOHFYeEVDZGZjRmF2R2g4amFJWkhJaXgzNS1UNGpqTWdMamFxb2NlbXVNWDdUSEJnMVRSWWRKT2hyQzNHeTZIQ3lsODFtYzV2c3R3em9qaGVzbkhSS085allGTGkxOXRTd1E?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "Commodities / petróleo"
-      ]
-    },
-    {
       "title": "Why is gold weakening amid Fed rate hike bets, elevated US bond yields and a bullish USD?",
       "source": "www.tmgm.com",
       "published": "28/12/2026 03:08",
@@ -1030,10 +980,10 @@
       ]
     },
     {
-      "title": "The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach.",
-      "source": "24/7 Wall St.",
-      "published": "26/12/2026 12:33",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5",
+      "title": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
+      "source": "Money Times",
+      "published": "28/12/2026 07:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ09SNkdIU2gycy1SbnhpZGVNbGFIRk1NSzd3T3dNTHJEcHdXOEFvY3p5eTh1UFIxVGdIMUh0VzExSG9DTXltMnNidjl4cFhmUHlpT3RCY2s0dVZDZGsyUHpmUlJKYllrUzJ0R3NDNFJoZ1h0MEkwbTMzRnp6a1AtYlZULVEyRUtTemRHeGM1RGRha09KcnJtVXR3TG1VNGdVYmYzRzRHdWRDc3MtekJ4aE8wcUZhYnE0S0JYSQ?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
@@ -1045,10 +995,10 @@
       ]
     },
     {
-      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
-      "source": "The Economic Times",
-      "published": "28/12/2026 01:40",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTG5CeGVjWlN0RGsybnNQTVZnLTJDQ2xOdzRsbktzaThDRVM2SmRsMzFzby1OcVlXNkFLSHJiQlp3V1lSZDFIR2swUEtBV21WaGxUaGNlMnJIQ1Jxb1VSUzVuOFh6aFZ0TEFMWkUzT1NsTTBhZWxOMXFCb0xROHd6bHFlNUZmSDYtakhzUzZPclVQVzBwR2dPaGNIbXZ3YjFUQllpSVVteUFTTzdwd0Jaa0tjS3dmcnVJLXRRREZsczJrQVllU1hmb3VTODI2cHh3TWt2MU1nQdIB3AFBVV95cUxPMDl2bjQzUTBGZ2VLWXVCRkpGd0J4RTNlWjE5bUxfZkZ3ZENVRUI0M09pNkd4emFTVjY2ei0yMjNlbFRHNUVfcDA2emd1R1BjY2N1Q1RNVDA4ZnUyalRmYWxBRm1lejZyRHBWMm1RbmlGbEdLbjQ1Z1lGMGhoaXlKSU1QamtiV3VNd0hEVV9JaTJmN3RITDIzZlJLdkx6WHBhRXl2TG51dlVXeWhLcXVMRElHU1lXSjY5dG1uRlhxX2tBOEQ2WEF6a3Q1U0dQYmF5WkVCZDNQUXR1cTZx?oc=5",
+      "title": "Dólar sai de R$ 5,50, cai a R$ 4,95 e rompe R$ 6,00 em ano eleitoral",
+      "source": "ativovirtual.com.br",
+      "published": "28/12/2026 07:17",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa293dTRSWXlpcV9MVC1VcDgxUEpJS2p2Y1kxcjV1QjVrbmU1SGhxeDJ1RDBpQTJNYldpTVBtTGtGYVdMckV6OS1lTl9mU25EYTJUODFRMEF0YUZ6NUwwS21leU1SeURCWFpCS1hVR1FDZ3ZCZGtnWWRJdHNpSGNRVTd4dVJNNUNGQ1k5aUlJYmRHNzBnenpObFlWU1NmY0RlZWJPVWVLdFdlNG9n?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
