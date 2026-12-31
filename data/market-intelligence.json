@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:05:32.192008+00:00",
+  "generated_at": "2026-12-31T01:54:20.735542+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 2.0,
   "market_move": {
@@ -18,13 +18,12 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 3.3,
-        "evidence_count": 19,
+        "evidence_count": 18,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Business Recorder",
           "FXEmpire",
           "Gazeta Mercantil",
           "Investing.com",
@@ -47,13 +46,12 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 2.96,
-        "evidence_count": 19,
+        "evidence_count": 18,
         "quantitative_count": 1,
         "sources": [
           "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Business Recorder",
           "Estadão",
           "FXEmpire",
           "Federal Reserve",
@@ -75,12 +73,11 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 2.72,
-        "evidence_count": 17,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
           "BigGo Finance",
-          "Business Recorder",
           "FXEmpire",
           "Gazeta Mercantil",
           "Investing.com",
@@ -102,18 +99,34 @@
       {
         "factor": "Commodities / petróleo",
         "impact": "alta",
-        "score": 0.98,
-        "evidence_count": 2,
+        "score": 1.56,
+        "evidence_count": 3,
         "quantitative_count": 0,
         "sources": [
           "Moneycontrol.com",
+          "Portal do Agronegócio",
           "Reuters"
         ],
         "examples": [
           "World shares stay down after hawkish Fed minutes, oil drops",
-          "Rupee falls for 10th straight session, closes at 93.68 as oil companies resume dollar buying"
+          "Rupee falls for 10th straight session, closes at 93.68 as oil companies resume dollar buying",
+          "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "Geopolítica / comércio",
+        "impact": "alta",
+        "score": 0.58,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "Portal do Agronegócio"
+        ],
+        "examples": [
+          "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street"
+        ],
+        "horizon": "90d"
       },
       {
         "factor": "BCB / Selic / Copom",
@@ -185,13 +198,12 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 3.3,
-        "evidence_count": 19,
+        "evidence_count": 18,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Business Recorder",
           "FXEmpire",
           "Gazeta Mercantil",
           "Investing.com",
@@ -214,13 +226,12 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 2.96,
-        "evidence_count": 19,
+        "evidence_count": 18,
         "quantitative_count": 1,
         "sources": [
           "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Business Recorder",
           "Estadão",
           "FXEmpire",
           "Federal Reserve",
@@ -242,12 +253,11 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 2.72,
-        "evidence_count": 17,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
           "BigGo Finance",
-          "Business Recorder",
           "FXEmpire",
           "Gazeta Mercantil",
           "Investing.com",
@@ -269,18 +279,34 @@
       {
         "factor": "Commodities / petróleo",
         "impact": "alta",
-        "score": 0.98,
-        "evidence_count": 2,
+        "score": 1.56,
+        "evidence_count": 3,
         "quantitative_count": 0,
         "sources": [
           "Moneycontrol.com",
+          "Portal do Agronegócio",
           "Reuters"
         ],
         "examples": [
           "World shares stay down after hawkish Fed minutes, oil drops",
-          "Rupee falls for 10th straight session, closes at 93.68 as oil companies resume dollar buying"
+          "Rupee falls for 10th straight session, closes at 93.68 as oil companies resume dollar buying",
+          "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "Geopolítica / comércio",
+        "impact": "alta",
+        "score": 0.58,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "Portal do Agronegócio"
+        ],
+        "examples": [
+          "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street"
+        ],
+        "horizon": "90d"
       }
     ]
   },
@@ -300,15 +326,15 @@
       "Investing.com",
       "Exame",
       "SpaceMoney",
+      "Monitor do Mercado",
+      "Gazeta Mercantil",
       "BigGo Finance",
       "FXEmpire",
       "Action Forex",
       "Moneycontrol.com",
-      "Business Recorder",
       "www.tmgm.com",
-      "Monitor do Mercado",
-      "Gazeta Mercantil",
-      "The Dark Side Of The Boom"
+      "The Dark Side Of The Boom",
+      "Portal do Agronegócio"
     ]
   },
   "future_outlook": {
@@ -319,13 +345,12 @@
         "factor": "Treasuries",
         "impact": "alta",
         "score": 3.3,
-        "evidence_count": 19,
+        "evidence_count": 18,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Business Recorder",
           "FXEmpire",
           "Gazeta Mercantil",
           "Investing.com",
@@ -348,13 +373,12 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 2.96,
-        "evidence_count": 19,
+        "evidence_count": 18,
         "quantitative_count": 1,
         "sources": [
           "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Business Recorder",
           "Estadão",
           "FXEmpire",
           "Federal Reserve",
@@ -376,12 +400,11 @@
         "factor": "Dólar global / DXY",
         "impact": "alta",
         "score": 2.72,
-        "evidence_count": 17,
+        "evidence_count": 16,
         "quantitative_count": 0,
         "sources": [
           "Action Forex",
           "BigGo Finance",
-          "Business Recorder",
           "FXEmpire",
           "Gazeta Mercantil",
           "Investing.com",
@@ -403,18 +426,34 @@
       {
         "factor": "Commodities / petróleo",
         "impact": "alta",
-        "score": 0.98,
-        "evidence_count": 2,
+        "score": 1.56,
+        "evidence_count": 3,
         "quantitative_count": 0,
         "sources": [
           "Moneycontrol.com",
+          "Portal do Agronegócio",
           "Reuters"
         ],
         "examples": [
           "World shares stay down after hawkish Fed minutes, oil drops",
-          "Rupee falls for 10th straight session, closes at 93.68 as oil companies resume dollar buying"
+          "Rupee falls for 10th straight session, closes at 93.68 as oil companies resume dollar buying",
+          "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street"
         ],
         "horizon": "10d"
+      },
+      {
+        "factor": "Geopolítica / comércio",
+        "impact": "alta",
+        "score": 0.58,
+        "evidence_count": 1,
+        "quantitative_count": 0,
+        "sources": [
+          "Portal do Agronegócio"
+        ],
+        "examples": [
+          "Ibovespa cai, dólar sobe e mercados globais recuam com tensão geopolítica e cautela em Wall Street"
+        ],
+        "horizon": "90d"
       }
     ],
     "confidence": 77
@@ -434,15 +473,15 @@
       "Investing.com",
       "Exame",
       "SpaceMoney",
+      "Monitor do Mercado",
+      "Gazeta Mercantil",
       "BigGo Finance",
       "FXEmpire",
       "Action Forex",
       "Moneycontrol.com",
-      "Business Recorder",
       "www.tmgm.com",
-      "Monitor do Mercado",
-      "Gazeta Mercantil",
-      "The Dark Side Of The Boom"
+      "The Dark Side Of The Boom",
+      "Portal do Agronegócio"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -483,6 +522,12 @@
       "name": "SpaceMoney"
     },
     {
+      "name": "Monitor do Mercado"
+    },
+    {
+      "name": "Gazeta Mercantil"
+    },
+    {
       "name": "BigGo Finance"
     },
     {
@@ -495,19 +540,13 @@
       "name": "Moneycontrol.com"
     },
     {
-      "name": "Business Recorder"
-    },
-    {
       "name": "www.tmgm.com"
     },
     {
-      "name": "Monitor do Mercado"
-    },
-    {
-      "name": "Gazeta Mercantil"
-    },
-    {
       "name": "The Dark Side Of The Boom"
+    },
+    {
+      "name": "Portal do Agronegócio"
     }
   ],
   "sources_checked": [
@@ -545,6 +584,12 @@
       "name": "SpaceMoney"
     },
     {
+      "name": "Monitor do Mercado"
+    },
+    {
+      "name": "Gazeta Mercantil"
+    },
+    {
       "name": "BigGo Finance"
     },
     {
@@ -557,19 +602,13 @@
       "name": "Moneycontrol.com"
     },
     {
-      "name": "Business Recorder"
-    },
-    {
       "name": "www.tmgm.com"
     },
     {
-      "name": "Monitor do Mercado"
-    },
-    {
-      "name": "Gazeta Mercantil"
-    },
-    {
       "name": "The Dark Side Of The Boom"
+    },
+    {
+      "name": "Portal do Agronegócio"
     }
   ],
   "source_analysis": [
@@ -884,6 +923,38 @@
       ]
     },
     {
+      "title": "Câmbio: Dólar fica estável com liquidez baixa e espera por ata do Fed",
+      "source": "Monitor do Mercado",
+      "published": "29/12/2026 19:27",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGMxYnNUN2pmd1htWU56a1pzbEpxX05uQ1NEVUpOSEcxVjJvQzRhN1lxRHB4aFhJLV81Y2p3eU9zY3VUSC1qaldOS2NMRFZ2MWNaLUxrZW1GdmtZdWo1QkF0bE9fcGpKd0JPU3NoVnN0UE0tR01NSnpEQnlmU3NqZ2hKUlNoRTJ3alNRSGJtei1ZQlViRUFFN0Q0aVJlNm4yOGhnVXVHZ2ZfX0dvUFBVVXplaGlmaWhR?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
+      "title": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
+      "source": "Gazeta Mercantil",
+      "published": "30/12/2026 09:16",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "Fed Minutes Strengthen Rate-Hike Expectations; Dollar Index Headed for Biggest Annual Gain Since 2015",
       "source": "BigGo Finance",
       "published": "30/12/2026 18:35",
@@ -964,22 +1035,6 @@
       ]
     },
     {
-      "title": "Dollar perched near 22-month high ahead of Fed minutes",
-      "source": "Business Recorder",
-      "published": "30/12/2026 00:10",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yT2dwd1Zibzh6eG1hZndLb3hEOHdEb2JmSURFYnlhejByRk41dFVlWExER2ZBN2lwcjZza2lBcVFzY1Bmb184QUFTS2JkNDRjZzhYOFVR0gFWQVVfeXFMT3JPZ3B3VmJvOHp4bWFmd0tveEQ4d0RvYmZJREVieWF6MHJGTjV0VWVYTERHZkE3aXByNnNraUFxUXNjUGZvXzhBQVNLYmQ0NGNnOFg4VVE?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
       "title": "106.80 area: US Dollar Index (DXY) holds near 21-month high ahead of FOMC Minutes",
       "source": "www.tmgm.com",
       "published": "30/12/2026 04:49",
@@ -996,34 +1051,17 @@
       ]
     },
     {
-      "title": "Câmbio: Dólar fica estável com liquidez baixa e espera por ata do Fed",
-      "source": "Monitor do Mercado",
-      "published": "29/12/2026 19:27",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGMxYnNUN2pmd1htWU56a1pzbEpxX05uQ1NEVUpOSEcxVjJvQzRhN1lxRHB4aFhJLV81Y2p3eU9zY3VUSC1qaldOS2NMRFZ2MWNaLUxrZW1GdmtZdWo1QkF0bE9fcGpKd0JPU3NoVnN0UE0tR01NSnpEQnlmU3NqZ2hKUlNoRTJ3alNRSGJtei1ZQlViRUFFN0Q0aVJlNm4yOGhnVXVHZ2ZfX0dvUFBVVXplaGlmaWhR?oc=5",
+      "title": "Dollar, Treasury Yields and U.S. Stocks Rise in Lockstep as BTIG Warns Cross-Asset Resonance Is About to Turn",
+      "source": "BigGo Finance",
+      "published": "30/12/2026 04:25",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XRGpaRnFPbVhSZ2RUQkRMRl9OQ2k0ZzMzbTlRS2xmSmdncEZkSThYbTNyV0JGTTJlcUgwODFRS2pqOTdaV2RoXzNaRkJtVmtnQm1DOUs4WmhPeE9oSi1oY1dRMkd3SWRSb3VRSnBLOUdkS3B2amc?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
-      "impact": "neutro",
+      "impact": "alta",
       "horizon": "10d",
       "theme": "Dólar global / DXY / Treasuries",
       "factors": [
         "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
-      "source": "Gazeta Mercantil",
-      "published": "30/12/2026 09:16",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
         "Treasuries"
       ]
     }
