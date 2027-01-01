@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:25:49.696416+00:00",
+  "generated_at": "2027-01-01T02:04:38.697476+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 2.0,
   "market_move": {
@@ -11,7 +11,7 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 22 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Brasil — fiscal.",
+    "summary": "A leitura reuniu 29 evidência(s) em 23 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Brasil — fiscal.",
     "today_summary": "USD/BRL no último pregão: +0,00%; momento em 5 pregões: +0,35%. Pressões de alta: Treasuries, Dólar global / DXY, Fed / juros dos EUA.",
     "factors": [
       {
@@ -38,6 +38,7 @@
           "The Times of India",
           "Times Brasil | CNBC",
           "TradingView",
+          "www.stonex.com",
           "www.tmgm.com"
         ],
         "examples": [
@@ -70,6 +71,7 @@
           "The Times of India",
           "Times Brasil | CNBC",
           "TradingView",
+          "www.stonex.com",
           "www.tmgm.com"
         ],
         "examples": [
@@ -83,12 +85,11 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 1.4,
-        "evidence_count": 10,
+        "evidence_count": 8,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Estadão",
           "Federal Reserve",
           "Gazeta Mercantil",
           "Monitor do Mercado",
@@ -209,6 +210,7 @@
           "The Times of India",
           "Times Brasil | CNBC",
           "TradingView",
+          "www.stonex.com",
           "www.tmgm.com"
         ],
         "examples": [
@@ -241,6 +243,7 @@
           "The Times of India",
           "Times Brasil | CNBC",
           "TradingView",
+          "www.stonex.com",
           "www.tmgm.com"
         ],
         "examples": [
@@ -254,12 +257,11 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 1.4,
-        "evidence_count": 10,
+        "evidence_count": 8,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Estadão",
           "Federal Reserve",
           "Gazeta Mercantil",
           "Monitor do Mercado",
@@ -305,12 +307,12 @@
       "Agência Brasil",
       "Exame",
       "SpaceMoney",
+      "Gazeta Mercantil",
+      "Monitor do Mercado",
       "The New Indian Express",
       "Business Insider",
       "The Times of India",
       "BigGo Finance",
-      "Gazeta Mercantil",
-      "Monitor do Mercado",
       "CEO Economy",
       "TradingView",
       "The Dark Side Of The Boom",
@@ -318,7 +320,8 @@
       "Seoul Economic Daily",
       "Rediff MoneyWiz",
       "www.tmgm.com",
-      "LiteFinance"
+      "LiteFinance",
+      "www.stonex.com"
     ]
   },
   "future_outlook": {
@@ -349,6 +352,7 @@
           "The Times of India",
           "Times Brasil | CNBC",
           "TradingView",
+          "www.stonex.com",
           "www.tmgm.com"
         ],
         "examples": [
@@ -381,6 +385,7 @@
           "The Times of India",
           "Times Brasil | CNBC",
           "TradingView",
+          "www.stonex.com",
           "www.tmgm.com"
         ],
         "examples": [
@@ -394,12 +399,11 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 1.4,
-        "evidence_count": 10,
+        "evidence_count": 8,
         "quantitative_count": 1,
         "sources": [
           "BigGo Finance",
           "Bloomberg Línea Brasil",
-          "Estadão",
           "Federal Reserve",
           "Gazeta Mercantil",
           "Monitor do Mercado",
@@ -435,7 +439,7 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 13,
-    "raw_news_results": 192,
+    "raw_news_results": 191,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
@@ -445,12 +449,12 @@
       "Agência Brasil",
       "Exame",
       "SpaceMoney",
+      "Gazeta Mercantil",
+      "Monitor do Mercado",
       "The New Indian Express",
       "Business Insider",
       "The Times of India",
       "BigGo Finance",
-      "Gazeta Mercantil",
-      "Monitor do Mercado",
       "CEO Economy",
       "TradingView",
       "The Dark Side Of The Boom",
@@ -458,7 +462,8 @@
       "Seoul Economic Daily",
       "Rediff MoneyWiz",
       "www.tmgm.com",
-      "LiteFinance"
+      "LiteFinance",
+      "www.stonex.com"
     ],
     "fallback_used": false,
     "quantitative_coverage": 1,
@@ -493,6 +498,12 @@
       "name": "SpaceMoney"
     },
     {
+      "name": "Gazeta Mercantil"
+    },
+    {
+      "name": "Monitor do Mercado"
+    },
+    {
       "name": "The New Indian Express"
     },
     {
@@ -503,12 +514,6 @@
     },
     {
       "name": "BigGo Finance"
-    },
-    {
-      "name": "Gazeta Mercantil"
-    },
-    {
-      "name": "Monitor do Mercado"
     },
     {
       "name": "CEO Economy"
@@ -533,6 +538,9 @@
     },
     {
       "name": "LiteFinance"
+    },
+    {
+      "name": "www.stonex.com"
     }
   ],
   "sources_checked": [
@@ -564,6 +572,12 @@
       "name": "SpaceMoney"
     },
     {
+      "name": "Gazeta Mercantil"
+    },
+    {
+      "name": "Monitor do Mercado"
+    },
+    {
       "name": "The New Indian Express"
     },
     {
@@ -574,12 +588,6 @@
     },
     {
       "name": "BigGo Finance"
-    },
-    {
-      "name": "Gazeta Mercantil"
-    },
-    {
-      "name": "Monitor do Mercado"
     },
     {
       "name": "CEO Economy"
@@ -604,6 +612,9 @@
     },
     {
       "name": "LiteFinance"
+    },
+    {
+      "name": "www.stonex.com"
     }
   ],
   "source_analysis": [
@@ -616,10 +627,10 @@
     },
     {
       "source": "BigGo Finance",
-      "count": 4,
+      "count": 3,
       "score": 1.16,
       "status": "material",
-      "summary": "4 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+      "summary": "3 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
     {
       "source": "Reuters",
@@ -688,14 +699,14 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 21 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 22 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
     }
   ],
   "news": [
     {
       "title": "Dollar holds gains after Fed meeting minutes",
       "source": "Reuters",
-      "published": "30/12/2026 17:02",
+      "published": "30/12/2026 17:47",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
       "relevance": "alta",
       "credibility": 0.98,
@@ -753,21 +764,6 @@
       ]
     },
     {
-      "title": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
-      "source": "Estadão",
-      "published": "29/12/2026 05:00",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
-      "relevance": "alta",
-      "credibility": 0.88,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Fed / juros dos EUA",
-      "factors": [
-        "Fed / juros dos EUA",
-        "BCB / Selic / Copom"
-      ]
-    },
-    {
       "title": "Ibovespa vira para queda no último pregão de 2026 e perde os 168 mil pontos; dólar sobe a R$ 5,73",
       "source": "Estadão",
       "published": "30/12/2026 18:36",
@@ -779,6 +775,20 @@
       "theme": "Brasil — fiscal",
       "factors": [
         "Brasil — fiscal"
+      ]
+    },
+    {
+      "title": "Bolsa, dólar, Selic e bitcoin: o que o mercado acertou e errou nas previsões para 2026",
+      "source": "Estadão",
+      "published": "29/12/2026 05:00",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHdBQ2lFeElrWDJhT2VHd1BTMDlGTC1fQ1RObkxxZG1Ic1ozazZZNngwOFNva2pQNU95Q0ppSmZva0pfS0xqaG9nanRHWUV4anRDZFR2RDF5REN4bmhsLWJpQXNTNFRNRTVOMzRzbDFLSHlFWVU0dWxtcXpaaWxHMVBPQzZrV19zXy13MzdDdHNRMEJGbGVxN0haZDlHWGs2ZkhreVhYMjlreEk3MHMwSzhDOVVpbFQ1c1A2eWJPZ182azd0ekIzQkVnYzhIdUJXMS03Q1o3LVVQUdIB3wFBVV95cUxNRXFTdmRrdG93YWJ1eVRvQ0cxd1FZa0tKbGlIMmJqNnp6VHJpUktUdUViaW9kT1NpSEdnUEhFcE93NGNkSk43OU5TMWNyMzdneVl5dmNJd1dVQnA1bVB2OHZFV1FBbFZsY3JiTDFLR1pSX0hBNFVhNWNyc2toWHJsdktSenoxX2hudUpiOTRVbko2Y3RFV2NaMmFHYkNPOEg2LTdWSGMzT2swd0ZXM1pXVmZRX1ZqVi1ZdnVvUlZMUTdhZENYYWVZd0hBQVdVcmQzb0E3Zm5hSHV3aGVhNUpZ?oc=5",
+      "relevance": "alta",
+      "credibility": 0.88,
+      "impact": "neutro",
+      "horizon": "90d",
+      "theme": "BCB / Selic / Copom",
+      "factors": [
+        "BCB / Selic / Copom"
       ]
     },
     {
@@ -856,6 +866,38 @@
       ]
     },
     {
+      "title": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
+      "source": "Gazeta Mercantil",
+      "published": "30/12/2026 09:16",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
+      "title": "Câmbio: Dólar fica estável com liquidez baixa e espera por ata do Fed",
+      "source": "Monitor do Mercado",
+      "published": "29/12/2026 19:27",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGMxYnNUN2pmd1htWU56a1pzbEpxX05uQ1NEVUpOSEcxVjJvQzRhN1lxRHB4aFhJLV81Y2p3eU9zY3VUSC1qaldOS2NMRFZ2MWNaLUxrZW1GdmtZdWo1QkF0bE9fcGpKd0JPU3NoVnN0UE0tR01NSnpEQnlmU3NqZ2hKUlNoRTJ3alNRSGJtei1ZQlViRUFFN0Q0aVJlNm4yOGhnVXVHZ2ZfX0dvUFBVVXplaGlmaWhR?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge",
       "source": "The New Indian Express",
       "published": "31/12/2026 01:13",
@@ -904,58 +946,10 @@
       ]
     },
     {
-      "title": "Dollar Index Climbs to 22-Month Peak Near 107 as Fed Minutes Loom, Analyst Flags Overbought Risk",
-      "source": "BigGo Finance",
-      "published": "30/12/2026 12:35",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IWFV1ZmtjNENzNlFsTlVuOXkxUWludUNCa0J3NFNtMjhrNUx6VEVaSlUzWFpxMmttR1BhbHhqN0t0MVpCRFJqbnVuNWR5NnZJWl95YjJEZEl4ekxkUHBTSzhCaVBBRWVTay1KTlR2TzgzR29BTUE?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
       "title": "Fed Minutes Strengthen Rate-Hike Expectations; Dollar Index Headed for Biggest Annual Gain Since 2015",
       "source": "BigGo Finance",
       "published": "30/12/2026 18:35",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wQ01kN0JOa0xqbnl2MGE4M05XTTJ6Y3hadnFPR096bEJGZjA1YzM2U2lLLXhOczZRYVN6a3FjOHBSLWstYWVoOWJXSll5dFN4T0FNaFNNWFZZbENyVGFOTnpuQ21peGEwOEFueUNQQUNMelJCNEE?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Ata do Fed concentra atenções no último pregão de 2026 e pode movimentar dólar e Ibovespa",
-      "source": "Gazeta Mercantil",
-      "published": "30/12/2026 09:16",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUZXJDakZ5c1Z3Y1hwUHRlY1dRTlpBUmE2MUhZUnItZ0hUdlJBTFdGYi1rbXA5RkRfT2FuVkhqdnptN3V6ZUNORzFoZ0loSzZwcFNKQ3pDbkVGaGdCQUNkZWJfdHJHbGtyZmxhUmEtNWtuODNDYlhhcg?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "neutro",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Fed / juros dos EUA",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "Câmbio: Dólar fica estável com liquidez baixa e espera por ata do Fed",
-      "source": "Monitor do Mercado",
-      "published": "29/12/2026 19:27",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGMxYnNUN2pmd1htWU56a1pzbEpxX05uQ1NEVUpOSEcxVjJvQzRhN1lxRHB4aFhJLV81Y2p3eU9zY3VUSC1qaldOS2NMRFZ2MWNaLUxrZW1GdmtZdWo1QkF0bE9fcGpKd0JPU3NoVnN0UE0tR01NSnpEQnlmU3NqZ2hKUlNoRTJ3alNRSGJtei1ZQlViRUFFN0Q0aVJlNm4yOGhnVXVHZ2ZfX0dvUFBVVXplaGlmaWhR?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
@@ -1047,6 +1041,21 @@
       "source": "Seoul Economic Daily",
       "published": "30/12/2026 04:01",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGIzTjdKN2tjVVhzVzdCcmowVHdiajRpQWowaWVjQWlNVC1qUUNKSjRycmFnbjdlckZKNi1ORFdnTk1MSmUwOTFGQl9nWE9JWHRRNkZGeV9wRDlOSWh2QUtGamZXcmRhdXdDS2tCcEdJUENqaG1iZ1JxM3JvRHUxcHFHcGM2QVhvYVYzamRFNE93N3pka2Z2Zg?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Treasuries"
+      ]
+    },
+    {
+      "title": "Rupee Falls 14 Paise to 93.85 Against US Dollar",
+      "source": "Rediff MoneyWiz",
+      "published": "31/12/2026 01:12",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSlhkTkpjcHAzWlBxSEdkLUxRZXZQRndreXpiSHloNlBMZmxhMEgteHpfa0p5Q0lTQVFGelREUXgzVWlfLTVOb2gtRUxJTnRhbDVsUWZsTy11QUJqdHZnYjV2TTA0cThrVEhtTDJfVUJFRUFnUkVDZGZfdk10eDhQVXNSSVlLYVdRSFZTSWlBbXJwSEZiQWVjbE8wTklwSEdr0gGmAUFVX3lxTE5ySVFoa3ZUR3ZIZHl0QnJHeUdoeGtSSXJmcXJuY0VpYzlzU3htQ3M1UnJFLUR6dXJIdDRFQW5mSzgwS0dYa2Z2TUoyNEZBVUN3Z0ZNMGowM01KMnR4TU1TWFhKeFExMkJ5RWNsWV9lYjdZZWVid2w4ZUtSNEk4NUxpcTdsM2tyMFp2Vmc0bFNhbGVQekFMOElkU09GMm9kVERhUnYxX0E?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "neutro",
