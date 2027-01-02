@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:13:49.613344+00:00",
+  "generated_at": "2027-01-02T02:10:26.135507+00:00",
   "method": "Motor determinístico SEMIL V6 — descoberta dinâmica na web + fontes oficiais + análise causal quantitativa + custo zero",
   "score10": 2.0,
   "market_move": {
@@ -11,7 +11,7 @@
   },
   "market_explanation": {
     "status": "material",
-    "summary": "A leitura reuniu 29 evidência(s) em 18 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Brasil — fiscal.",
+    "summary": "A leitura reuniu 29 evidência(s) em 19 fonte(s) independente(s). Principais vetores de ALTA/risco: Treasuries, Dólar global / DXY, Fed / juros dos EUA, Brasil — fiscal.",
     "today_summary": "USD/BRL no último pregão: +0,00%; momento em 5 pregões: +0,35%. Pressões de alta: Treasuries, Dólar global / DXY, Fed / juros dos EUA.",
     "factors": [
       {
@@ -21,6 +21,7 @@
         "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
           "Business Insider",
@@ -49,6 +50,7 @@
         "evidence_count": 18,
         "quantitative_count": 0,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Business Insider",
           "CEO Economy",
@@ -73,9 +75,10 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 4.19,
-        "evidence_count": 11,
+        "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
           "Federal Reserve",
@@ -184,6 +187,7 @@
         "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
           "Business Insider",
@@ -212,6 +216,7 @@
         "evidence_count": 18,
         "quantitative_count": 0,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Business Insider",
           "CEO Economy",
@@ -236,9 +241,10 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 4.19,
-        "evidence_count": 11,
+        "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
           "Federal Reserve",
@@ -307,6 +313,7 @@
       "The New Indian Express",
       "Business Insider",
       "TradingView",
+      "Action Forex",
       "The Times of India",
       "Free Press Journal",
       "Gazeta Mercantil",
@@ -327,6 +334,7 @@
         "evidence_count": 19,
         "quantitative_count": 0,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
           "Business Insider",
@@ -355,6 +363,7 @@
         "evidence_count": 18,
         "quantitative_count": 0,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Business Insider",
           "CEO Economy",
@@ -379,9 +388,10 @@
         "factor": "Fed / juros dos EUA",
         "impact": "alta",
         "score": 4.19,
-        "evidence_count": 11,
+        "evidence_count": 12,
         "quantitative_count": 1,
         "sources": [
+          "Action Forex",
           "BigGo Finance",
           "Bloomberg Línea Brasil",
           "Federal Reserve",
@@ -437,7 +447,7 @@
   "collection_status": {
     "web_searches_total": 16,
     "web_searches_succeeded": 13,
-    "raw_news_results": 185,
+    "raw_news_results": 183,
     "material_news_results": 28,
     "dynamic_sources_used": [
       "Reuters",
@@ -450,6 +460,7 @@
       "The New Indian Express",
       "Business Insider",
       "TradingView",
+      "Action Forex",
       "The Times of India",
       "Free Press Journal",
       "Gazeta Mercantil",
@@ -498,6 +509,9 @@
     },
     {
       "name": "TradingView"
+    },
+    {
+      "name": "Action Forex"
     },
     {
       "name": "The Times of India"
@@ -559,6 +573,9 @@
       "name": "TradingView"
     },
     {
+      "name": "Action Forex"
+    },
+    {
       "name": "The Times of India"
     },
     {
@@ -582,13 +599,6 @@
   ],
   "source_analysis": [
     {
-      "source": "BigGo Finance",
-      "count": 5,
-      "score": 1.74,
-      "status": "material",
-      "summary": "5 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
-    },
-    {
       "source": "Reuters",
       "count": 4,
       "score": 1.69,
@@ -599,6 +609,13 @@
       "source": "Estadão",
       "count": 4,
       "score": 0.88,
+      "status": "material",
+      "summary": "4 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
+    },
+    {
+      "source": "BigGo Finance",
+      "count": 4,
+      "score": 1.74,
       "status": "material",
       "summary": "4 evidência(s) aproveitada(s); impacto predominante: alta do USD/BRL."
     },
@@ -662,7 +679,7 @@
     {
       "name": "Noticiário dinâmico",
       "score": 3.0,
-      "detail": "28 notícia(s) material(is), 17 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
+      "detail": "28 notícia(s) material(is), 18 fonte(s) aproveitada(s), 13/16 busca(s) com retorno."
     }
   ],
   "news": [
@@ -906,6 +923,22 @@
       ]
     },
     {
+      "title": "Dollar Index Breaks Out Ahead of FOMC Minutes, March Rate-Hike Bets Hold the Key to 107",
+      "source": "Action Forex",
+      "published": "30/12/2026 02:46",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM2ZfSW1XcHhnTHUtWXlPWHRJWkIxUXhoNlpDZ0hRS1Fid21kaHpIQVZMalJvY1lSVnl1Wm41dFcxQkNBLTd1RWtKeWFYTkVaVU5WUmhHak9tRTNIdFYwZnVJRUxhTGprZE9ySEFwTlFGUDByRVJmb3pjb2wzY1FhWm9VQzNURWNRME5YTHpGSjI0dFhDcXFwR0VYaXlQR0swV3lwX0pLNDkzQXg0ek1MNGY3bE9GTFlFU3lPM1c0Q1hUbWlTR3N4ZTZrc3BSSnBJTWxXUi10a01iLVc0YS1pREpQalRnZWpX?oc=5",
+      "relevance": "alta",
+      "credibility": 0.58,
+      "impact": "neutro",
+      "horizon": "10d",
+      "theme": "Dólar global / DXY / Treasuries",
+      "factors": [
+        "Dólar global / DXY",
+        "Fed / juros dos EUA",
+        "Treasuries"
+      ]
+    },
+    {
       "title": "Rupee falls 14 paise to 93.85 against US dollar as oil prices, dollar strength weigh",
       "source": "The Times of India",
       "published": "31/12/2026 02:45",
@@ -1005,21 +1038,6 @@
       "source": "BigGo Finance",
       "published": "30/12/2026 04:25",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XRGpaRnFPbVhSZ2RUQkRMRl9OQ2k0ZzMzbTlRS2xmSmdncEZkSThYbTNyV0JGTTJlcUgwODFRS2pqOTdaV2RoXzNaRkJtVmtnQm1DOUs4WmhPeE9oSi1oY1dRMkd3SWRSb3VRSnBLOUdkS3B2amc?oc=5",
-      "relevance": "alta",
-      "credibility": 0.58,
-      "impact": "alta",
-      "horizon": "10d",
-      "theme": "Dólar global / DXY / Treasuries",
-      "factors": [
-        "Dólar global / DXY",
-        "Treasuries"
-      ]
-    },
-    {
-      "title": "BTIG: The 2027 Pain Trade — Higher Yields, a Stronger Dollar and Lower Stocks",
-      "source": "The Dark Side Of The Boom",
-      "published": "30/12/2026 00:00",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa2pEUzlyYmw4MWVqbU1CaTlXemRGQ3VGYkpNMTFvc0FZcmExTWM5ZVUwMzBhcVZEOGpQN1dYNGlTNXlQZFBiVXN1QzJtQVEtYk9UVy1yWFlqYnpDM3ZGYnBTbEFKNHhfU3RlVU1qeHI1Q25yTllIODNWOUNiWHlCN2FYRFhWTTM3NVE?oc=5",
       "relevance": "alta",
       "credibility": 0.58,
       "impact": "alta",
